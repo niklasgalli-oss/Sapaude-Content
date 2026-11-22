@@ -10,6 +10,7 @@ on:
       - docs/pulse.json
       - docs/briefing.json
       - scripts/render-pages.mjs
+      - scripts/glossary-data.mjs
 
 permissions:
   contents: write
@@ -33,7 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/briefing docs/en/briefing docs/index.html docs/en/index.html docs/sitemap.xml
+          git add docs/briefing docs/en/briefing docs/pulse docs/en/pulse docs/glossar docs/en/glossary pulse-archive.json docs/index.html docs/en/index.html docs/sitemap.xml
           if git diff --cached --quiet; then
             echo "No rendered changes"
           else
