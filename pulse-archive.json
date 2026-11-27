@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-11-25-attackers-use-ai-agents",
+    "date": "2026-11-25T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Attackers misuse AI agents",
+    "hook": "Microsoft says state-backed and criminal hacking groups are using ARTEX, a publicly available AI framework built for penetration testing, to speed up their attacks.",
+    "de": {
+      "headline": "Hacker missbrauchen KI-Tool",
+      "hook": "Staatliche und kriminelle Hackergruppen nutzen ARTEX, ein frei verfügbares KI-Framework für Penetrationstests, um ihre Angriffe zu beschleunigen. Das berichtet Microsoft."
+    }
+  },
+  {
+    "id": "pulse-2026-11-25-claude-rewrote-its-api",
+    "date": "2026-11-25T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Claude ported its own API",
+    "hook": "Anthropic has moved its Messages API from Python to Rust, with Claude agents writing and fixing most of the new code. The hard part, the company says, was proving that the new version behaved like the old one.",
+    "de": {
+      "headline": "Claude schreibt API in Rust",
+      "hook": "Anthropic hat seine Messages API von Python auf Rust umgestellt, den Großteil des neuen Codes schrieben und reparierten Claude-Agents. Schwierig war laut dem Unternehmen etwas anderes: der Nachweis, dass sich die neue Version wie die alte verhält."
+    }
+  },
+  {
     "id": "pulse-2026-11-20-claude-computer-use",
     "date": "2026-11-20T12:00:00.000Z",
     "tag": "Autonomous Agent",
