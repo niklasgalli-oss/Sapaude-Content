@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-11-27-local-ai-agent-app",
+    "date": "2026-11-27T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Local AI agent edits files",
+    "hook": "Lablup has released AI:GO 2.0, a free desktop app that runs AI models on your own PC. Its new agent, Cowork, reads and edits files in a folder you hand it.",
+    "de": {
+      "headline": "Lokaler KI-Agent von Lablup",
+      "hook": "Lablup hat AI:GO 2.0 veröffentlicht, eine kostenlose Desktop-App, die KI-Modelle direkt auf dem PC ausführt. Der neue KI-Agent Cowork liest und bearbeitet Dateien in einem freigegebenen Ordner."
+    }
+  },
+  {
     "id": "pulse-2026-11-26-deepl-voice-faster",
     "date": "2026-11-26T12:00:00.000Z",
     "tag": "Model Release",
