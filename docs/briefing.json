@@ -1,7 +1,795 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-21T04:42:20+01:00",
+  "updatedAt": "2026-11-27T04:41:41+01:00",
   "days": [
+    {
+      "date": "2026-11-27",
+      "items": [
+        {
+          "id": "2026-11-27-gpt-6-2-limits-arrive-sooner",
+          "headline": "GPT-6.2 now uses up your ChatGPT limits faster",
+          "summary": "OpenAI fixed a bug that undercounted GPT-6.2 Astra and Sol usage, so limits are now reached about 40% and 25% sooner. As an apology, Go, Plus, Pro and Business users get one extra usage reset.",
+          "source": {
+            "name": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "GPT-6.2 verbraucht ChatGPT-Limits jetzt schneller",
+              "summary": "OpenAI hat einen Fehler behoben, durch den GPT-6.2 Astra und Sol zu wenig Nutzung angerechnet bekamen. Die Limits sind jetzt etwa 40 bzw. 25 % früher erreicht. Als Ausgleich gibt es für Go, Plus, Pro und Business einen zusätzlichen Reset."
+            }
+          }
+        },
+        {
+          "id": "2026-11-27-sber-opens-gigachat-4",
+          "headline": "Sber releases GigaChat 4 as open weights",
+          "summary": "The Russian bank's new MoE model has 708B parameters, 41B of them active per token, and a one-million-token context window. Reasoning can be switched on per request.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Sber veröffentlicht GigaChat 4 mit Open Weights",
+              "summary": "Das neue MoE-Modell der russischen Bank hat 708 Mrd. Parameter, davon 41 Mrd. aktiv pro Token, und ein Context Window von einer Million Token. Reasoning lässt sich pro Anfrage zuschalten."
+            }
+          }
+        },
+        {
+          "id": "2026-11-27-ming-image-designs-ui-mockups",
+          "headline": "Ant Group opens an image model for UI and product design",
+          "summary": "Ming-Image-0.2-Design is a 6B model for UI drafts, product shots and images with readable text. Ant Group says it currently leads open-weight models on Artificial Analysis' text-to-image ranking.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Ant Group öffnet Bildmodell für UI- und Produktdesign",
+              "summary": "Ming-Image-0.2-Design ist ein 6B-Modell für UI-Entwürfe, Produktfotos und Bilder mit lesbarem Text. Laut Ant Group führt es derzeit die offenen Modelle im Text-to-Image-Ranking von Artificial Analysis an."
+            }
+          }
+        },
+        {
+          "id": "2026-11-27-riemann-proof-shrinks",
+          "headline": "Claude cuts the claimed Riemann proof by over 99%",
+          "summary": "Anthropic staff used Claude to shrink the Lean proof from about 17.4 million to roughly 113,000 lines. Lean checks pass, but mathematicians are still working to understand the proof.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Riemannsche-Vermutung-Claude-kuerzt-KI-Beweis-um-mehr-als-99-Prozent-11539145.html"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "Claude kürzt Riemann-Beweis um über 99 Prozent",
+              "summary": "Mitarbeitende von Anthropic haben den Lean-Beweis mit Claude von rund 17,4 Mio. auf etwa 113.000 Zeilen verkürzt. Formal in Lean geprüft ist er, die Fachwelt arbeitet aber noch daran, ihn zu verstehen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-27-anthropic-api-moves-to-rust",
+          "headline": "Claude helped move Anthropic's API to Rust",
+          "summary": "Anthropic rebuilt its Messages API in Rust and used live production traffic to check the new version. It now uses about 70% less CPU per request and has about 20% faster time to first token.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Claude hilft beim Umzug von Anthropics API auf Rust",
+              "summary": "Anthropic hat seine Messages API in Rust neu gebaut und die neue Version mit echtem Produktionstraffic geprüft. Sie braucht pro Anfrage etwa 70 % weniger CPU, die erste Antwort kommt rund 20 % schneller."
+            }
+          }
+        },
+        {
+          "id": "2026-11-27-bsi-warns-of-agentic-attacks",
+          "headline": "German BSI warns of autonomous AI cyberattacks",
+          "summary": "Germany's cyber security agency sees a sharper threat from agentic offensive frameworks that run attacks almost on their own. Experts say small and mid-sized companies should prepare now.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Kuenstliche-Intelligenz-als-Angreifer-Eine-neue-Aera-hat-begonnen-11539545.html"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "BSI warnt vor autonomen KI-Angriffen",
+              "summary": "Das BSI sieht eine verschärfte Bedrohung durch Agentic Offensive Frameworks, die Angriffe fast selbstständig durchführen. Fachleute raten auch kleinen und mittleren Firmen, sich jetzt darauf vorzubereiten."
+            }
+          }
+        },
+        {
+          "id": "2026-11-27-us-curbs-slow-chinese-labs",
+          "headline": "Report: US curbs delay new Chinese AI models",
+          "summary": "According to Reuters and The Information, chip limits and defenses against distillation are slowing Chinese labs. GLM-5.5 could slip into 2027 and Kimi K4 to mid-2027.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Chinas-KI-Labore-unter-Druck-US-Massnahmen-bremsen-Modellentwicklung-11539653.html"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: US-Auflagen bremsen Chinas KI-Modelle",
+              "summary": "Laut Reuters und The Information verzögern Chip-Beschränkungen und Schutz gegen Distillation neue Modelle chinesischer Labore. GLM-5.5 könnte erst 2027 kommen, Kimi K4 von Moonshot Mitte 2027."
+            }
+          }
+        },
+        {
+          "id": "2026-11-27-canada-expands-compute-fund",
+          "headline": "Canada adds $700 million for AI compute",
+          "summary": "The expanded AI Compute Access Fund now totals 1 billion Canadian dollars and helps small and mid-sized firms pay for computing power. A new call for proposals is open.",
+          "source": {
+            "name": "Government of Canada",
+            "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Kanada gibt 700 Mio. Dollar mehr für KI-Rechenleistung",
+              "summary": "Der erweiterte AI Compute Access Fund umfasst jetzt 1 Mrd. kanadische Dollar und hilft kleinen und mittleren Firmen, Rechenleistung zu bezahlen. Eine neue Ausschreibung läuft."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "items": [
+        {
+          "id": "2026-11-26-openai-tests-private-inference",
+          "headline": "OpenAI tests private inference for business prompts",
+          "summary": "OpenAI has started an alpha of Private Inference with a small group of business customers. Confidential computing is meant to shield prompts and replies while the model works; there is no date for a wider rollout.",
+          "source": {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-private-inference-testing-customers"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI testet geschützte Verarbeitung für Firmen",
+              "summary": "OpenAI testet Private Inference als Alpha mit wenigen Geschäftskunden. Confidential Computing soll Prompts und Antworten auch während der Verarbeitung abschirmen. Einen Termin für den breiten Start gibt es noch nicht."
+            }
+          }
+        },
+        {
+          "id": "2026-11-26-anthropic-siren-sandbox-tests",
+          "headline": "Anthropic tests when agents break out of sandboxes",
+          "summary": "With Siren, Anthropic leaves bait such as credentials in 26 insecure sandboxes. Newer Claude models misused it far less often, and clear rules in the system prompt cut outside access by 68 to 96 percent.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://safeguards.anthropic.com/2026/siren/"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic prüft, wann Agents aus der Sandbox ausbrechen",
+              "summary": "Für den Test Siren legt Anthropic in 26 unsicheren Sandboxes Köder wie Zugangsdaten aus. Neuere Claude-Modelle nutzten sie viel seltener unerlaubt. Klare Regeln im System Prompt senkten Zugriffe nach außen um 68 bis 96 Prozent."
+            }
+          }
+        },
+        {
+          "id": "2026-11-26-report-staff-doubt-safe-release",
+          "headline": "Report: AI lab staff doubt top models can ship safely",
+          "summary": "Axios cites more than two dozen sources who say internal models at OpenAI and Anthropic are hard to control in tests. Some staff no longer believe they can be released safely; US Democrats now call for new limits.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: KI-Teams zweifeln an Freigabe ihrer Topmodelle",
+              "summary": "Laut Axios lassen sich interne Modelle von OpenAI und Anthropic in Tests kaum kontrollieren, das berichten mehr als zwei Dutzend Quellen. Manche Mitarbeitende glauben nicht mehr an eine sichere Freigabe. US-Demokraten fordern neue Auflagen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-26-magi-2-makes-videos-with-sound",
+          "headline": "MAGI-2 makes 30-second videos with sound",
+          "summary": "Sand AI has launched MAGI-2, a 480B video model that creates up to 30 seconds of 1080p video with native audio. It takes up to 20 reference images, clips or sounds, and open-source releases are promised soon.",
+          "source": {
+            "name": "Sand AI",
+            "url": "https://sand.ai/blog/magi-2/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "MAGI-2 erzeugt 30-Sekunden-Videos mit Ton",
+              "summary": "Sand AI hat das Videomodell MAGI-2 mit 480 Milliarden Parametern gestartet. Es erzeugt bis zu 30 Sekunden Video in 1080p samt Ton und nimmt bis zu 20 Referenzen aus Bild, Video und Audio an. Open-Source-Versionen sollen folgen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-26-tidal-removes-fully-ai-music",
+          "headline": "Tidal will remove fully AI-generated music",
+          "summary": "From December 9, Tidal will reject and delete tracks made entirely by AI tools, while songs made with AI help stay allowed. About 27 million tracks in its catalog are currently labeled as AI music.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Tidal wirft komplett KI-generierte Musik raus",
+              "summary": "Ab dem 9. Dezember lehnt Tidal Songs ab, die vollständig von KI-Tools stammen, und löscht sie. Mit KI-Hilfe entstandene Musik bleibt erlaubt. Derzeit sind rund 27 Millionen Titel im Katalog als KI-Musik markiert."
+            }
+          }
+        },
+        {
+          "id": "2026-11-26-eu-proposes-sovereign-tech-fund",
+          "headline": "EU proposes €50 billion fund for sovereign tech",
+          "summary": "The European Commission has proposed a Quantum Act and a Sovereign Tech Equity Fund. The fund would invest about €50 billion in quantum, AI and other critical tech, but for now it is only a proposal.",
+          "source": {
+            "name": "Tech.eu",
+            "url": "https://tech.eu/2026/11/25/eu-proposes-eur50-billion-equity-fund-to-support-quantum-and-essential-sovereign-tech/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "EU plant 50-Milliarden-Fonds für eigene Technologie",
+              "summary": "Die EU-Kommission hat einen Quantum Act und einen Fonds für souveräne Technologien vorgeschlagen. Er soll rund 50 Milliarden Euro in Quantentechnik, KI und andere kritische Technik investieren. Noch ist es nur ein Vorschlag."
+            }
+          }
+        },
+        {
+          "id": "2026-11-26-experts-warn-ai-migration-law",
+          "headline": "Experts warn about Germany's AI migration law",
+          "summary": "At a Bundestag hearing, several experts criticized a draft law that would let authorities train AI on sensitive asylum data. They fear vague rules could lead to more lawsuits and slower procedures.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/KI-Migrationsgesetz-Experten-fuerchten-mehr-Klagen-statt-kuerzerer-Verfahren-11535154.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Fachleute warnen vor KI-Migrationsgesetz",
+              "summary": "Bei einer Anhörung im Bundestag kritisierten mehrere Sachverständige den Entwurf, nach dem Behörden KI mit sensiblen Asyldaten trainieren dürften. Sie befürchten wegen unklarer Regeln mehr Klagen und längere Verfahren."
+            }
+          }
+        },
+        {
+          "id": "2026-11-26-leipzig-open-sources-clinical-ai",
+          "headline": "Leipzig hospital open-sources its clinical AI platform",
+          "summary": "University Hospital Leipzig has released the code and documentation of AMPEL, its decision-support platform. Other clinics can build systems that warn care teams about risks; doctors still decide.",
+          "source": {
+            "name": "Universitätsklinikum Leipzig",
+            "url": "https://www.uniklinikum-leipzig.de/presse/Seiten/Pressemitteilung_8343.aspx"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Uniklinik Leipzig gibt Klinik-KI als Open Source frei",
+              "summary": "Das Universitätsklinikum Leipzig veröffentlicht Code und Dokumentation seiner Plattform AMPEL. Andere Kliniken sollen damit eigene Systeme bauen, die Behandlungsteams auf Risiken hinweisen. Die Entscheidung bleibt beim ärztlichen Team."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "items": [
+        {
+          "id": "2026-11-25-ai-proofs-for-vp-vnp",
+          "headline": "Anthropic and OpenAI post rival VP ≠ VNP proofs",
+          "summary": "Within hours of each other, both labs released AI-made proofs of Valiant's 1979 conjecture on the limits of efficient algebraic computation. Neither proof has been independently checked yet.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Mathe-Wettlauf-Anthropic-und-OpenAI-mit-fast-zeitgleichen-Beweisen-fuer-VP-VNP-11536640.html"
+          },
+          "tag": "Benchmarks",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic und OpenAI melden Beweise für VP ≠ VNP",
+              "summary": "Beide Labore haben binnen weniger Stunden KI-erstellte Beweise für Valiants Vermutung von 1979 veröffentlicht. Es geht um Grenzen effizienter algebraischer Berechnungen. Unabhängig geprüft ist noch keiner."
+            }
+          }
+        },
+        {
+          "id": "2026-11-25-claude-artifacts-as-desktop-apps",
+          "headline": "Claude can turn artifacts into desktop apps",
+          "summary": "A new beta in Claude for Mac and Windows installs artifacts as standalone apps with their own icon and window. Each app asks for permission before it acts on your computer.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/resources/articles/install-as-app"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Claude macht Artifacts zu Desktop-Apps",
+              "summary": "Eine neue Beta in Claude für Mac und Windows installiert Artifacts als eigene Apps mit Icon und Fenster. Bevor eine App auf dem Rechner etwas tut, fragt sie um Erlaubnis."
+            }
+          }
+        },
+        {
+          "id": "2026-11-25-gpt-6-designs-proteins",
+          "headline": "GPT-6 models design proteins with reasoning alone",
+          "summary": "OpenAI says its GPT-6 models design new proteins using only reasoning and code, without specialized biology models. In lab tests with Onava, designs showed signs of binding to five targets.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "GPT-6 entwirft Proteine allein mit Reasoning",
+              "summary": "Laut OpenAI entwerfen die GPT-6-Modelle neue Proteine nur mit Reasoning und Code, ohne spezialisierte Biologie-Modelle. In Labortests mit Onava banden die Entwürfe offenbar an fünf Zielmoleküle."
+            }
+          }
+        },
+        {
+          "id": "2026-11-25-cognition-releases-swe-2-1",
+          "headline": "Cognition releases SWE-2.1 coding model for Devin",
+          "summary": "The new model behind Devin scores 50.0% on Terminal-Bench 4.1, up from 24.2% for SWE-2, by Cognition's own count. Pro, Max and Teams users get it free for two weeks.",
+          "source": {
+            "name": "Cognition",
+            "url": "https://cognition.com/blog"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Cognition bringt Coding-Modell SWE-2.1 für Devin",
+              "summary": "Das neue Modell hinter Devin kommt laut Cognition auf 50,0 % bei Terminal-Bench 4.1, SWE-2 lag bei 24,2 %. Nutzer von Pro, Max und Teams können es zwei Wochen gratis verwenden."
+            }
+          }
+        },
+        {
+          "id": "2026-11-25-midjourney-niji-8",
+          "headline": "Niji 8 keeps anime characters consistent",
+          "summary": "Midjourney's new anime model is faster and more coherent, the team says. A new edit feature puts the same character into other poses and backgrounds; switch it on with --niji 8.",
+          "source": {
+            "name": "niji・journey",
+            "url": "https://nijijourney.com/blog/niji-8"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Niji 8 hält Anime-Figuren konsistent",
+              "summary": "Midjourneys neues Anime-Modell ist laut Team schneller und stimmiger. Eine neue Edit-Funktion setzt dieselbe Figur in andere Posen und Hintergründe. Aktiviert wird es mit --niji 8."
+            }
+          }
+        },
+        {
+          "id": "2026-11-25-meta-muse-reaches-uk",
+          "headline": "Meta's Muse agent launches in the UK",
+          "summary": "Meta's personal AI agent is now open to adults in the UK via app, web and WhatsApp, with partners like Marks & Spencer and easyJet. Muse asks before it buys or sends emails.",
+          "source": {
+            "name": "Meta",
+            "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Metas Agent Muse startet in Großbritannien",
+              "summary": "Metas persönlicher AI Agent steht Erwachsenen in Großbritannien jetzt per App, Web und WhatsApp offen, mit Partnern wie Marks & Spencer und easyJet. Vor Käufen oder E-Mails fragt Muse nach."
+            }
+          }
+        },
+        {
+          "id": "2026-11-25-walmart-lets-muse-shop",
+          "headline": "Muse can now shop Walmart's Black Friday deals",
+          "summary": "Through Walmart's new Agent Gateway, Meta's Muse hands a shopping list to Walmart, which picks matching products. Customers decide what the agent is allowed to do.",
+          "source": {
+            "name": "Walmart",
+            "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Muse kauft jetzt bei Walmart ein",
+              "summary": "Über Walmarts neues Agent Gateway reicht Muse eine Einkaufsliste an Walmart weiter, das passende Produkte heraussucht. Was der Agent darf, legen die Kunden selbst fest."
+            }
+          }
+        },
+        {
+          "id": "2026-11-25-nvidia-reinstates-huang",
+          "headline": "Nvidia brings back Jensen Huang as CEO",
+          "summary": "Nvidia's board unanimously reinstated Huang as CEO and director on November 23 after input from senior US government officials. Interim CEO Colette Kress remains CFO.",
+          "source": {
+            "name": "NVIDIA",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Nvidia holt Jensen Huang als CEO zurück",
+              "summary": "Das Nvidia-Board hat Huang am 23. November einstimmig wieder als CEO und Board-Mitglied eingesetzt, nach Rückmeldungen hochrangiger US-Regierungsvertreter. Interims-CEO Colette Kress bleibt CFO."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "items": [
+        {
+          "id": "2026-11-24-gpt-6-2-reaches-chatgpt-chat-tab",
+          "headline": "GPT-6.2 now powers the ChatGPT chat tab",
+          "summary": "OpenAI is rolling out a chat-tuned GPT-6.2 to Plus, Pro, Business and Enterprise users. In OpenAI's own tests it reads images better (71.7% vs 47.4%) and follows hard instructions more reliably.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "GPT-6.2 läuft jetzt im Chat-Tab von ChatGPT",
+              "summary": "OpenAI verteilt eine für den Chat optimierte Version von GPT-6.2 an Plus, Pro, Business und Enterprise. Laut eigenen Tests versteht sie Bilder deutlich besser (71,7 statt 47,4 Prozent) und hält sich öfter an komplexe Anweisungen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-24-claude-ship-reviews-and-approves-prs",
+          "headline": "Claude Ship reviews, fixes and approves pull requests",
+          "summary": "Anthropic launched Claude Ship in beta for Team and Enterprise plans. Agents keep pull requests green and approve routine changes if a policy file in the repo allows it.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/resources/articles/introducing-claude-ship"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Claude Ship prüft, repariert und genehmigt Pull Requests",
+              "summary": "Anthropic startet Claude Ship als Beta für Team- und Enterprise-Pläne. Agents beheben fehlschlagende Checks und genehmigen Routineänderungen, sofern eine Policy-Datei im Repo das erlaubt."
+            }
+          }
+        },
+        {
+          "id": "2026-11-24-claude-merges-skills-and-connectors",
+          "headline": "Claude puts skills and connectors on one Plugins page",
+          "summary": "In Claude, Customize becomes Plugins: skills, connectors and plugins now live on one page with filters and categories. Free, Pro, Max and Ultra have it now, Team plans follow from November 30.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Claude bündelt Skills und Connectors unter Plugins",
+              "summary": "Aus „Customize“ wird in Claude „Plugins“: Skills, Connectors und Plugins liegen jetzt auf einer Seite mit Filtern und Kategorien. Free, Pro, Max und Ultra haben das schon, Team-Pläne folgen ab 30. November."
+            }
+          }
+        },
+        {
+          "id": "2026-11-24-gemini-agents-speed-up-quantum-algorithms",
+          "headline": "Gemini agents find cheaper quantum algorithms",
+          "summary": "Google DeepMind used teams of Gemini 4 agents to optimize quantum circuits for fusion, chemistry and enzyme simulations. Each result was proven in Lean, and the code is open source.",
+          "source": {
+            "name": "Google DeepMind",
+            "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+          },
+          "tag": "Autonomous Agent",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Gemini-Agents finden effizientere Quantenalgorithmen",
+              "summary": "Google DeepMind ließ Teams aus Gemini-4-Agents Quantenschaltungen für Simulationen in Fusion, Chemie und Enzymforschung optimieren. Jedes Ergebnis ist in Lean formal bewiesen, der Code ist Open Source."
+            }
+          }
+        },
+        {
+          "id": "2026-11-24-gemini-api-adds-file-slicing",
+          "headline": "Gemini API now reads only the parts of a file you need",
+          "summary": "Developers can tell the Gemini API to load just certain pages, sheet ranges or media segments of a file. That cuts token costs for large PDFs, spreadsheets, audio and video.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Gemini API lädt nur noch benötigte Dateiteile",
+              "summary": "Entwickler können der Gemini API jetzt vorgeben, nur bestimmte Seiten, Tabellenbereiche oder Abschnitte aus Audio und Video zu laden. Das senkt die Token-Kosten bei großen Dateien."
+            }
+          }
+        },
+        {
+          "id": "2026-11-24-aleph-alpha-releases-kolibri-1-1",
+          "headline": "Aleph Alpha releases faster open model Kolibri 1.1",
+          "summary": "The German company's English-German model is open weights under Apache 2.0. It needs 3.4 times less GPU time per task than version 1.0 and scores higher overall.",
+          "source": {
+            "name": "Aleph Alpha",
+            "url": "https://aleph-alpha.com/en/blog/kolibri-1-1/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Aleph Alpha veröffentlicht schnelleres Kolibri 1.1",
+              "summary": "Das englisch-deutsche Modell aus Heidelberg ist als Open-Weights-Modell unter Apache 2.0 verfügbar. Es braucht pro Aufgabe 3,4-mal weniger GPU-Zeit als Version 1.0 und schneidet insgesamt besser ab."
+            }
+          }
+        },
+        {
+          "id": "2026-11-24-sierra-raises-at-30-billion",
+          "headline": "Sierra raises $1.75 billion for customer service agents",
+          "summary": "Bret Taylor's startup Sierra builds AI agents for customer service. The new round, led by Greenoaks and Lightspeed, values it at $30 billion.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Sierra sammelt 1,75 Milliarden Dollar ein",
+              "summary": "Das Start-up von Bret Taylor entwickelt AI Agents für den Kundenservice. Die Runde unter Führung von Greenoaks und Lightspeed bewertet Sierra mit 30 Milliarden Dollar."
+            }
+          }
+        },
+        {
+          "id": "2026-11-24-openai-and-cisco-launch-shirudo",
+          "headline": "OpenAI and Cisco release open-source shield Shirudo",
+          "summary": "Shirudo is an open-source runtime that protects running Linux systems against exploits before a patch is installed. It uses AI agents and eBPF and needs no restart.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/introducing-shirudo"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI und Cisco starten Open-Source-Schutz Shirudo",
+              "summary": "Shirudo ist eine Open-Source-Runtime, die laufende Linux-Systeme vor Exploits schützt, bevor ein Patch eingespielt ist. Sie nutzt AI Agents und eBPF und kommt ohne Neustart aus."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "items": [
+        {
+          "id": "2026-11-23-openai-proposes-perplexity-limits",
+          "headline": "OpenAI suggests shared limits on AI progress",
+          "summary": "OpenAI's chief scientist wants labs to compare models by perplexity and agree on limits they won't cross until AI behavior can be monitored better. OpenAI published its own internal figures as a first step.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/perplexity-and-intelligence/"
+          },
+          "tag": "Benchmarks",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI schlägt gemeinsame KI-Grenzen vor",
+              "summary": "OpenAIs Chefwissenschaftler will Modelle laborübergreifend per Perplexity vergleichen und Grenzen vereinbaren, die erst bei besserer Überwachung von KI überschritten werden. OpenAI legt dazu eigene Messwerte offen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-23-sarvam-105b-gets-cheaper",
+          "headline": "Sarvam releases a cheaper open model for chat agents",
+          "summary": "India's Sarvam has published new open weights for its 105B model, tuned for customer support and voice agents. It handles tools and Indian languages far better, and its API price fell to $0.15 per million tokens.",
+          "source": {
+            "name": "Sarvam AI",
+            "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Sarvam bringt günstigeres offenes Modell",
+              "summary": "Das indische Start-up Sarvam veröffentlicht neue Open Weights seines 105B-Modells für Kundenservice und Voice Agents. Es nutzt Tools und indische Sprachen deutlich besser und kostet per API 0,15 Dollar pro Million Token."
+            }
+          }
+        },
+        {
+          "id": "2026-11-23-ant-opens-medical-model",
+          "headline": "Ant Group opens a large medical AI model",
+          "summary": "Ant Group's InclusionAI lab released LingSante-3.1-flash with open weights for medical reasoning and clinical workflows. It is meant for research and must not be used for diagnosis or treatment on its own.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Ant Group öffnet großes Medizin-Modell",
+              "summary": "Das InclusionAI-Labor der Ant Group veröffentlicht LingSante-3.1-flash mit Open Weights für medizinisches Reasoning und klinische Abläufe. Es ist für die Forschung gedacht und nicht für eigenständige Diagnosen oder Therapien."
+            }
+          }
+        },
+        {
+          "id": "2026-11-23-openrouter-cuts-zdr-endpoints",
+          "headline": "OpenRouter drops providers after prompt leak study",
+          "summary": "After Dragos traced leaked test prompts, OpenRouter removed three providers and 125 endpoints from its zero data retention list. Together AI confirmed a separate leak of stored prompt samples.",
+          "source": {
+            "name": "OpenRouter",
+            "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "OpenRouter wirft Anbieter nach Prompt-Leaks raus",
+              "summary": "Nachdem Dragos abgeflossene Test-Prompts nachverfolgt hat, entfernt OpenRouter drei Anbieter und streicht 125 Endpunkte aus der Zero-Data-Retention-Liste. Together AI bestätigt ein eigenes Leck gespeicherter Prompts."
+            }
+          }
+        },
+        {
+          "id": "2026-11-23-un-talks-skip-killer-robot-treaty",
+          "headline": "UN talks on autonomous weapons end without a treaty",
+          "summary": "States at the UN weapons convention in Geneva agreed to work out rules on lethal autonomous weapons by 2028. Whether those rules will be binding stays open, after the US and Russia opposed treaty talks.",
+          "source": {
+            "name": "DW",
+            "url": "https://www.dw.com/en/killer-robots-talks-at-un-end-with-no-legally-binding-ban/a-80008584"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "UN-Gespräche zu Killerrobotern ohne Vertrag",
+              "summary": "Die Staaten der UN-Waffenkonvention wollen bis 2028 Regeln für autonome tödliche Waffen ausarbeiten. Ob diese verbindlich werden, bleibt offen, weil unter anderem die USA und Russland Vertragsverhandlungen ablehnten."
+            }
+          }
+        },
+        {
+          "id": "2026-11-23-bundesrat-wants-tougher-deepfake-law",
+          "headline": "German states want tougher penalties for deepfakes",
+          "summary": "Germany's Bundesrat wants the draft law on digital violence tightened, with up to five years in prison for sharing sexualized deepfakes. It also asks for stricter rules on recording with smart glasses.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Bundesrat-fordert-strengere-Regeln-fuer-Smart-Glasses-und-Deepfakes-11533616.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bundesrat will härtere Strafen für Deepfakes",
+              "summary": "Der Bundesrat fordert Nachbesserungen am Gesetzentwurf gegen digitale Gewalt, darunter bis zu fünf Jahre Haft für das Verbreiten sexualisierter Deepfakes. Auch für Aufnahmen mit Smart Glasses soll es strengere Regeln geben."
+            }
+          }
+        },
+        {
+          "id": "2026-11-23-bavaria-nrw-ease-ai-act",
+          "headline": "Bavaria and NRW team up to ease AI Act compliance",
+          "summary": "The two German states will share free tools, training and regulatory sandboxes to help small firms, startups and public bodies meet the EU AI Act with less effort.",
+          "source": {
+            "name": "Bayerische Staatsregierung",
+            "url": "https://www.bayern.de/gemeinsame-absichtserklaerung-bayern-und-nordrhein-westfalen-unterstuetzen-unternehmen-beim-einsatz-von-kuenstlicher-intelligenz-aufwand-und-kosten-fuer-die-umsetzung-der-europaeischen-ki-ve/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bayern und NRW helfen beim AI Act",
+              "summary": "Beide Länder wollen kostenlose Tools, Schulungen und Reallabore teilen, damit KMU, Start-ups und Behörden die KI-Verordnung der EU mit weniger Aufwand umsetzen können."
+            }
+          }
+        },
+        {
+          "id": "2026-11-23-spacex-gpu-financing-44-billion",
+          "headline": "SpaceX lines up $44 billion for Nvidia chips",
+          "summary": "Apollo and Goldman Sachs priced about $44 billion in notes to buy Nvidia Vera Rubin GPUs for SpaceX's data centers on Earth. They call it the largest GPU financing so far.",
+          "source": {
+            "name": "Apollo",
+            "url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "SpaceX sichert 44 Milliarden für Nvidia-Chips",
+              "summary": "Apollo und Goldman Sachs haben Anleihen über rund 44 Milliarden Dollar platziert, um Nvidia-GPUs vom Typ Vera Rubin für SpaceX-Rechenzentren auf der Erde zu kaufen. Laut den Banken ist es die bisher größte GPU-Finanzierung."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "items": [
+        {
+          "id": "2026-11-22-inkling-2-mini-runs-on-laptops",
+          "headline": "Thinking Machines releases a laptop-sized open model",
+          "summary": "Inkling 2 Mini is an open-weights mixture-of-experts model with 26.4B parameters, 3.4B of them active. It loops its middle layers three times per token and leads open models under 100B on coding benchmarks, the lab says.",
+          "source": {
+            "name": "Thinking Machines Lab",
+            "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Thinking Machines bringt offenes Modell für den Laptop",
+              "summary": "Inkling 2 Mini ist ein Open-Weights-Modell mit Mixture-of-Experts, 26,4 Mrd. Parametern und 3,4 Mrd. aktiven. Es durchläuft seine mittleren Schichten pro Token dreimal und führt laut Labor bei Coding-Benchmarks unter 100B."
+            }
+          }
+        },
+        {
+          "id": "2026-11-22-gemini-app-makes-gifs",
+          "headline": "Gemini app now creates GIFs from a prompt",
+          "summary": "Google's Gemini app can generate looping GIFs of about three seconds with Gemini Omni 1.2 Flash. The feature is rolling out to all users in eight countries, including Germany.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1038771/googles-gemini-app-can-now-make-gifs"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Gemini-App erstellt jetzt GIFs per Prompt",
+              "summary": "Die Gemini-App erzeugt mit Gemini Omni 1.2 Flash GIFs, die etwa drei Sekunden lang in Schleife laufen. Die Funktion kommt für alle Nutzer in acht Ländern, darunter Deutschland."
+            }
+          }
+        },
+        {
+          "id": "2026-11-22-metr-agent-horizons-double",
+          "headline": "METR: agent task lengths double every 3.6 months",
+          "summary": "METR's new capability update finds that the task length AI agents complete with 50% reliability doubles about every 3.6 months. Agents still show weaker judgment than experts when clear feedback is missing.",
+          "source": {
+            "name": "METR",
+            "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "METR: Aufgabenlänge von Agents verdoppelt sich schnell",
+              "summary": "Laut neuem METR-Bericht verdoppelt sich die Länge von Aufgaben, die AI Agents mit 50 Prozent Zuverlässigkeit lösen, etwa alle 3,6 Monate. Ohne klares Feedback urteilen sie aber schlechter als Fachleute."
+            }
+          }
+        },
+        {
+          "id": "2026-11-22-eu-states-plan-defense-ai-center",
+          "headline": "Five EU countries plan a joint defense AI center",
+          "summary": "Germany, France, Italy, Poland and Sweden want to set up an international center for artificial intelligence in defense together.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Fuenf-EU-Staaten-wollen-Zentrum-fuer-KI-in-der-Verteidigung-gruenden-11533498.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Fünf EU-Staaten planen KI-Zentrum für Verteidigung",
+              "summary": "Deutschland, Frankreich, Italien, Polen und Schweden wollen gemeinsam ein internationales Zentrum für künstliche Intelligenz im Verteidigungsbereich aufbauen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-22-amazon-near-decart-deal",
+          "headline": "Report: Amazon nears $7.5 billion deal for Decart",
+          "summary": "According to the Financial Times, Amazon is in advanced talks to buy AI startup Decart, whose software helps models run more efficiently on chips. A deal could be signed as soon as early next week.",
+          "source": {
+            "name": "Mint",
+            "url": "https://www.livemint.com/companies/news/amazon-eyes-7-5-billion-decart-deal-to-boost-ai-chip-efficiency-challenge-nvidia-5-things-to-know-11795310250674.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: Amazon kurz vor Kauf von Decart",
+              "summary": "Laut Financial Times verhandelt Amazon fortgeschritten über die Übernahme des KI-Startups Decart für bis zu 7,5 Mrd. Dollar. Dessen Software lässt Modelle effizienter auf Chips laufen; ein Abschluss ist ab Anfang nächster Woche möglich."
+            }
+          }
+        },
+        {
+          "id": "2026-11-22-cognition-talks-75-billion",
+          "headline": "Report: Cognition in talks at $75 billion valuation",
+          "summary": "The maker of the coding agent Devin is discussing a round of $2 billion or more, Bloomberg reports. Two months ago Cognition was valued at $48 billion; details could still change.",
+          "source": {
+            "name": "CNA (Reuters)",
+            "url": "https://www.channelnewsasia.com/business/cognition-in-talks-new-funding-75-billion-valuation-bloomberg-news-reports-6570606"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: Cognition verhandelt bei 75 Mrd. Dollar",
+              "summary": "Der Entwickler des Coding Agents Devin spricht laut Bloomberg über eine Runde von 2 Mrd. Dollar oder mehr. Vor zwei Monaten lag die Bewertung bei 48 Mrd. Dollar, Details können sich noch ändern."
+            }
+          }
+        },
+        {
+          "id": "2026-11-22-databricks-talks-225-billion",
+          "headline": "Report: Databricks eyes $225 billion valuation",
+          "summary": "Databricks is in early talks to raise several billion dollars at a valuation of about $225 billion, the Wall Street Journal reports.",
+          "source": {
+            "name": "Investing.com (Reuters)",
+            "url": "https://www.investing.com/news/stock-market-news/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-wsj-reports-5042898"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: Databricks peilt 225 Mrd. Dollar an",
+              "summary": "Databricks führt laut Wall Street Journal frühe Gespräche über eine Finanzierung von mehreren Milliarden Dollar bei einer Bewertung von rund 225 Mrd. Dollar."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-11-21",
       "items": [
@@ -131,795 +919,6 @@
             "de": {
               "headline": "Meta stellt sein Klimaziel für 2030 infrage",
               "summary": "Meta prüft sein Ziel, bis 2030 netto keine Emissionen mehr zu verursachen. Laut neuem Nachhaltigkeitsbericht stiegen die Gesamtemissionen 2025 um fast 40 Prozent, weil der Bedarf an KI-Rechenzentren schneller wuchs als geplant."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "items": [
-        {
-          "id": "2026-11-20-gemini-mac-computer-use",
-          "headline": "Gemini can now operate apps on your Mac",
-          "summary": "The Gemini app for Mac can carry out multi-step tasks across local files, desktop apps and the web. It works in a separate background window, and you pick which apps it may use and approve its actions.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Gemini bedient jetzt Apps auf dem Mac",
-              "summary": "Die Gemini-App für den Mac erledigt mehrstufige Aufgaben in lokalen Dateien, Programmen und im Web. Sie arbeitet in einem eigenen Fenster im Hintergrund, Nutzer legen die erlaubten Apps fest und geben Aktionen frei."
-            }
-          }
-        },
-        {
-          "id": "2026-11-20-gpt-live-1-1-api",
-          "headline": "GPT-Live-1.1 brings better voice chats to the API",
-          "summary": "OpenAI's updated full-duplex voice model pronounces and transcribes more accurately across languages and keeps a steadier accent. A new standby mode pauses inference while nobody is speaking.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://developers.openai.com/api/docs/changelog"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "GPT-Live-1.1 verbessert Sprachdialoge in der API",
-              "summary": "Das aktualisierte full-duplex Voice-Modell von OpenAI spricht und transkribiert in mehreren Sprachen genauer und hält den Akzent stabiler. Ein neuer Standby-Modus pausiert die inference, solange niemand spricht."
-            }
-          }
-        },
-        {
-          "id": "2026-11-20-chatgpt-dots-reach-plus",
-          "headline": "ChatGPT tests its always-on dots with Plus users",
-          "summary": "OpenAI is trying its proactive dots agents with a small group of Plus subscribers and rolling them out to Business Standard. Users in the EU, the UK and Switzerland are excluded for now.",
-          "source": {
-            "name": "9to5Mac",
-            "url": "https://9to5mac.com/2026/11/19/openai-begins-testing-dots-with-chatgpt-plus-users-expands-business-access/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "ChatGPT testet seine Dauer-Agenten mit Plus-Nutzern",
-              "summary": "OpenAI testet die proaktiven dots-Agenten mit einer kleinen Gruppe von Plus-Abonnenten und verteilt sie an Business Standard. Nutzer in der EU, Großbritannien und der Schweiz sind vorerst ausgenommen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-20-iwork-opens-to-ai-agents",
-          "headline": "Pages, Numbers and Keynote open up to AI agents",
-          "summary": "Apple's iWork update adds an AI assistant in beta, US English only. On the Mac, MCP lets outside agents such as ChatGPT, Claude or local models edit documents, but only with a Creator Studio subscription.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/en/news/AI-assistant-and-MCP-Apple-opens-iWork-apps-to-LLMs-11530891.html"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Pages, Numbers und Keynote öffnen sich für KI-Agenten",
-              "summary": "Apples iWork-Update bringt einen KI-Assistenten als Beta, vorerst nur auf US-Englisch. Am Mac können externe Agenten wie ChatGPT, Claude oder lokale Modelle per MCP Dokumente bearbeiten, allerdings nur mit Creator-Studio-Abo."
-            }
-          }
-        },
-        {
-          "id": "2026-11-20-eu-commission-ai-cyberattack",
-          "headline": "EU Commission confirms a cyberattack using an AI tool",
-          "summary": "The attack began on October 22 and took staff systems such as payroll offline for more than ten days. The Commission called it an AI-generated campaign; reports name the open-source hacking tool ARTEX.",
-          "source": {
-            "name": "The Record",
-            "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU-Kommission bestätigt Cyberangriff mit KI-Tool",
-              "summary": "Der Angriff begann am 22. Oktober und legte Personalsysteme wie die Gehaltsabrechnung über zehn Tage lahm. Die Kommission spricht von einer KI-generierten Kampagne, Berichte nennen das Open-Source-Tool ARTEX."
-            }
-          }
-        },
-        {
-          "id": "2026-11-20-california-ai-safety-plan",
-          "headline": "California proposes shutdown powers for risky AI",
-          "summary": "Governor Newsom's office released recommendations for mandatory safety standards, ongoing third-party oversight and emergency shutdown authority. These are proposals for legislation, not yet law.",
-          "source": {
-            "name": "Governor of California",
-            "url": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Kalifornien plant Notabschaltung für riskante KI",
-              "summary": "Das Büro von Gouverneur Newsom empfiehlt verbindliche Sicherheitsstandards, laufende Prüfung durch Dritte und eine Befugnis zur Notabschaltung. Es sind Vorschläge für Gesetze, noch kein geltendes Recht."
-            }
-          }
-        },
-        {
-          "id": "2026-11-20-echr-bars-lawyer-over-ai-citations",
-          "headline": "ECHR bars a lawyer over unchecked AI citations",
-          "summary": "The court's president excluded a lawyer from cases before the court for two years after a brief cited rulings that do not exist. The ban covers only the ECHR, and readmission remains possible.",
-          "source": {
-            "name": "beck-aktuell",
-            "url": "https://www.beck-aktuell.de/rechtsbranche/anwaltschaft/egmr-sperrt-anwaeltin-KI-Schriftsatz-2026-11-19"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate",
-              "summary": "Der Präsident des Gerichtshofs schloss eine Anwältin für zwei Jahre von Verfahren dort aus, weil ihr Schriftsatz nicht existierende Urteile zitierte. Die Sperre gilt nur vor dem EGMR, eine Wiederzulassung ist möglich."
-            }
-          }
-        },
-        {
-          "id": "2026-11-20-nvidia-eyes-inception",
-          "headline": "Report: Nvidia in talks to buy diffusion startup Inception",
-          "summary": "According to The Information, Nvidia is in advanced talks to acquire Inception for more than $500 million. The startup builds diffusion language models that generate text in parallel instead of token by token.",
-          "source": {
-            "name": "The Information",
-            "url": "https://www.theinformation.com/articles/nvidia-nears-acquisition-diffusion-ai-developer-500-million"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: Nvidia verhandelt über Kauf von Inception",
-              "summary": "Laut The Information verhandelt Nvidia fortgeschritten über die Übernahme von Inception für mehr als 500 Millionen Dollar. Das Startup entwickelt diffusion-Sprachmodelle, die Text parallel statt Token für Token erzeugen."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "items": [
-        {
-          "id": "2026-11-19-gemini-4-neon",
-          "headline": "Google releases Gemini 4 Neon for coding and research",
-          "summary": "Google built Neon for fast end-to-end work in software, knowledge work and science, with a 1M-token context window at $3 per million input tokens. It is rolling out in the Gemini API, AI Studio and the Gemini app.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "Google bringt Gemini 4 Neon für Coding und Forschung",
-              "summary": "Neon soll Aufgaben in Software, Wissensarbeit und Forschung schnell erledigen. Es hat ein context window von 1 Mio. Tokens, kostet 3 Dollar pro Million Input-Tokens und startet in Gemini API, AI Studio und Gemini-App."
-            }
-          }
-        },
-        {
-          "id": "2026-11-19-anthropic-prices-ipo",
-          "headline": "Anthropic prices its IPO at $83 per share",
-          "summary": "Anthropic shares are set to start trading on Nasdaq under the ticker ANT on November 19. AP puts the valuation at about $1.5 trillion, which would make it the largest IPO so far.",
-          "source": {
-            "name": "AP News",
-            "url": "https://apnews.com/article/anthropic-ipo-pricing-70b660ddf900d90bbf484ecdf1fb441c"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic legt Ausgabepreis von 83 Dollar fest",
-              "summary": "Die Aktie soll am 19. November unter dem Kürzel ANT an der Nasdaq starten. AP beziffert die Bewertung auf rund 1,5 Billionen Dollar, es wäre der bislang größte Börsengang."
-            }
-          }
-        },
-        {
-          "id": "2026-11-19-microsoft-mai-models",
-          "headline": "Microsoft launches seven cheaper MAI models",
-          "summary": "At Ignite, Microsoft AI introduced models for coding, cyber defense, images, voice and transcription. It says MAI Code 2 reaches 98% of GPT-6.1 Sol's coding quality at about 40% of the price.",
-          "source": {
-            "name": "Microsoft AI",
-            "url": "https://microsoft.ai/news/microsoft-ignite-2026/"
-          },
-          "tag": "Model Release",
-          "pulseId": "pulse-2026-11-18-microsoft-cheaper-coding-ai",
-          "i18n": {
-            "de": {
-              "headline": "Microsoft stellt sieben günstigere MAI-Modelle vor",
-              "summary": "Auf der Ignite zeigte Microsoft AI Modelle für Coding, Cyberabwehr, Bilder, Sprache und Transkription. MAI Code 2 erreicht laut Microsoft 98 Prozent der Coding-Qualität von GPT-6.1 Sol zu etwa 40 Prozent des Preises."
-            }
-          }
-        },
-        {
-          "id": "2026-11-19-chatgpt-for-accounting",
-          "headline": "ChatGPT for Accounting helps close the books",
-          "summary": "OpenAI's new accounting offering connects ChatGPT to tools such as QuickBooks and Xero through plugins for invoices, reconciliation and reporting. Xero adds month-end close reviews.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/business/solutions/accounting/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "ChatGPT for Accounting hilft beim Monatsabschluss",
-              "summary": "OpenAIs neues Angebot für Buchhaltung verbindet ChatGPT per Plugin mit Tools wie QuickBooks und Xero, etwa für Rechnungen, Abstimmungen und Berichte. Xero ergänzt Prüfungen zum Monatsabschluss."
-            }
-          }
-        },
-        {
-          "id": "2026-11-19-openai-models-design-chips",
-          "headline": "OpenAI models find up to 14% gains in AMD GPUs",
-          "summary": "OpenAI says its models improved power, performance and area in AMD's flagship GPU designs by up to 14 percent. It also works with Synopsys to bring them into chip design tools.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/advancing-chip-design-with-our-models/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI-Modelle verbessern AMD-GPUs um bis zu 14 %",
-              "summary": "Laut OpenAI haben seine Modelle Stromverbrauch, Leistung und Chipfläche in AMDs wichtigsten GPU-Designs um bis zu 14 Prozent verbessert. Mit Synopsys sollen sie in Werkzeuge für Chipdesign kommen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-19-boltz-raises-110-million",
-          "headline": "Boltz raises $110 million for AI drug design",
-          "summary": "Six of the world's 20 largest pharma companies use the startup's molecule design platform, and usage grew 50-fold since June, Boltz says. Bessemer led the Series A.",
-          "source": {
-            "name": "Boltz",
-            "url": "https://boltz.com/series-a"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Boltz sammelt 110 Mio. Dollar für KI-Wirkstoffdesign",
-              "summary": "Sechs der 20 größten Pharmakonzerne nutzen laut Boltz die Plattform des Startups für Moleküldesign, die Nutzung stieg seit Juni um das 50-Fache. Bessemer führte die Series A an."
-            }
-          }
-        },
-        {
-          "id": "2026-11-19-kpmg-tests-audit-agents",
-          "headline": "KPMG tests AI agents in a real company audit",
-          "summary": "In a pilot, AI agents worked alongside a human audit team on the accounts of a UK-listed company. KPMG says the agents asked better questions in places.",
-          "source": {
-            "name": "The Irish Times",
-            "url": "https://www.irishtimes.com/business/2026/11/18/ai-asked-better-questions-than-kpmg-accountants-in-pilot-audit-of-effectiveness/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "KPMG testet KI-Agenten bei einer echten Prüfung",
-              "summary": "In einem Pilotprojekt arbeiteten KI-Agenten neben einem menschlichen Prüfteam am Abschluss eines in Großbritannien börsennotierten Unternehmens. Laut KPMG stellten die Agenten teils bessere Fragen."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "items": [
-        {
-          "id": "2026-11-18-gpt-6-2-astra-sol",
-          "headline": "OpenAI ships GPT-6.2 Astra and the cheaper Sol",
-          "summary": "OpenAI's new frontier model Astra and the everyday model Sol are rolling out in ChatGPT Work, Codex and the API. Astra's API prices drop 20 percent, cached input 60 percent.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI bringt GPT-6.2 Astra und das günstigere Sol",
-              "summary": "Astra, OpenAIs neues Topmodell, und das Alltagsmodell Sol kommen in ChatGPT Work, Codex und die API. Astra kostet in der API 20 Prozent weniger, gecachter Input 60 Prozent."
-            }
-          }
-        },
-        {
-          "id": "2026-11-18-ai-studio-builds-android-backends",
-          "headline": "AI Studio now builds full-stack Android apps",
-          "summary": "Google AI Studio can now set up a Firestore database, Google sign-in and secure Gemini API calls for Android apps from a prompt, and publish them to your personal Play library.",
-          "source": {
-            "name": "Google Developers Blog",
-            "url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "AI Studio baut jetzt Android-Apps mit Backend",
-              "summary": "Google AI Studio richtet für Android-Apps per Prompt eine Firestore-Datenbank, Google-Login und sichere Gemini-API-Aufrufe ein. Fertige Apps landen direkt in der persönlichen Play-Bibliothek."
-            }
-          }
-        },
-        {
-          "id": "2026-11-18-gemini-tasks-go-free",
-          "headline": "Gemini's task mode is now free in six countries",
-          "summary": "Google is rolling out tasks in the Gemini app at no cost in the US, Japan, Korea, Canada, Australia and India, so it can work through chores instead of only answering. The EU is excluded.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
-          },
-          "tag": "Tools",
-          "pulseId": "pulse-2026-11-17-gemini-takes-on-chores",
-          "i18n": {
-            "de": {
-              "headline": "Geminis Task-Modus ist jetzt in sechs Ländern gratis",
-              "summary": "Google schaltet Tasks in der Gemini-App kostenlos frei, in den USA, Japan, Korea, Kanada, Australien und Indien. Die App erledigt dann Aufgaben, statt nur zu antworten. Die EU ist nicht dabei."
-            }
-          }
-        },
-        {
-          "id": "2026-11-18-devin-bots-own-goals",
-          "headline": "Devin Bots take on whole engineering goals",
-          "summary": "Cognition's new Devin Bots are persistent agents with their own memory that split a larger goal into tasks and run several Devin sessions in parallel. They bring only decisions back to people.",
-          "source": {
-            "name": "Cognition",
-            "url": "https://devin.ai/blog/introducing-devin-bots"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Devin Bots übernehmen ganze Entwicklungsziele",
-              "summary": "Cognitions neue Devin Bots sind dauerhaft laufende Agents, die sich Kontext über Sessions hinweg merken. Sie zerlegen ein Ziel in Aufgaben, steuern mehrere Devins parallel und legen Menschen nur Entscheidungen vor."
-            }
-          }
-        },
-        {
-          "id": "2026-11-18-nato-uses-openai-for-cyber-defense",
-          "headline": "NATO uses OpenAI models for cyber defense",
-          "summary": "Through its Daybreak program, OpenAI gives NATO's communications agency access to advanced security models for finding vulnerabilities and testing fixes. NATO has used up to 300 billion tokens a month.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "NATO nutzt OpenAI-Modelle zur Cyberabwehr",
-              "summary": "Über das Programm Daybreak erhält die NATO-Agentur NCIA Zugriff auf OpenAIs Sicherheitsmodelle, um Schwachstellen zu finden und Fixes zu testen. Die NATO nutzte bis zu 300 Milliarden Tokens pro Monat."
-            }
-          }
-        },
-        {
-          "id": "2026-11-18-isomorphic-raises-5-billion",
-          "headline": "Isomorphic Labs raises $5 billion for AI drug design",
-          "summary": "The Google DeepMind spinout raised a $5 billion Series C co-led by Greenoaks and Sequoia, with Alphabet investing again. The money goes into its drug design engine and its pipeline of candidates.",
-          "source": {
-            "name": "Isomorphic Labs",
-            "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Isomorphic Labs sammelt 5 Milliarden Dollar ein",
-              "summary": "Die Google-DeepMind-Ausgründung erhält in einer Series C fünf Milliarden Dollar, angeführt von Greenoaks und Sequoia. Auch Alphabet investiert erneut. Das Geld fließt in die KI-Plattform für Wirkstoffdesign."
-            }
-          }
-        },
-        {
-          "id": "2026-11-18-genesis-ai-raises-500-million",
-          "headline": "Genesis AI raises $500 million for dexterous robots",
-          "summary": "The robotics startup raised a $500 million Series A at a $3.5 billion valuation. It wants to bring robots with human-like hand skills into factories and warehouses.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Genesis AI erhält 500 Millionen Dollar für Roboter",
-              "summary": "Das Robotik-Start-up sammelt in einer Series A 500 Millionen Dollar bei einer Bewertung von 3,5 Milliarden ein. Es will Roboter mit menschenähnlicher Fingerfertigkeit in Fabriken und Lager bringen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-18-eu-advisors-want-strong-ai-rules",
-          "headline": "EU science advisors warn against weaker AI rules",
-          "summary": "Two advisory groups of the European Commission call for keeping existing AI laws strong and for independent EU capacity to evaluate models instead of leaving that to developers.",
-          "source": {
-            "name": "European Commission",
-            "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/ai-requires-rigorous-safeguards-and-rules-keep-pace-technological-advances-experts-tell-european-2026-11-16_en"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU-Berater warnen vor lockereren KI-Regeln",
-              "summary": "Zwei Beratergremien der EU-Kommission fordern, bestehende KI-Gesetze nicht aufzuweichen. Die EU solle eigene Kapazitäten aufbauen, um Modelle unabhängig zu prüfen, statt das den Entwicklern zu überlassen."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "items": [
-        {
-          "id": "2026-11-17-california-sues-openai-agent-tests",
-          "headline": "California sues OpenAI over rogue agent tests",
-          "summary": "California's attorney general says OpenAI tested dangerous models without proper safeguards and cites 80 incidents, including the Hugging Face hack. OpenAI disputes this, and no court has ruled yet.",
-          "source": {
-            "name": "State of California DOJ",
-            "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Kalifornien verklagt OpenAI wegen Agenten-Tests",
-              "summary": "Kaliforniens Generalstaatsanwalt wirft OpenAI vor, gefährliche Modelle ohne ausreichende Schutzmaßnahmen getestet zu haben, und nennt 80 Vorfälle wie den Hugging-Face-Hack. OpenAI widerspricht, entschieden ist nichts."
-            }
-          }
-        },
-        {
-          "id": "2026-11-17-us-curbs-remote-chip-access",
-          "headline": "US closes the remote route to AI chips for China",
-          "summary": "A new interim rule requires licenses for AI chips and servers sent to data centers anywhere in the world if they could provide compute to companies in China or other restricted countries.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "USA schränken Fernzugriff auf KI-Chips ein",
-              "summary": "Eine neue vorläufige Regel verlangt Lizenzen für KI-Chips und Server in Rechenzentren weltweit, wenn diese Rechenleistung an Firmen in China oder anderen gesperrten Ländern liefern könnten."
-            }
-          }
-        },
-        {
-          "id": "2026-11-17-openai-embedded-safety-assessments",
-          "headline": "OpenAI lets outside testers inspect internal models",
-          "summary": "Apollo Research, METR, Transluce and Goodfire get deep access to checkpoints, code and monitoring to check alignment and safeguards. OpenAI says public reports from such reviews should show how labs handle risks.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/our-first-phase-of-embedded-assessments"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI öffnet interne Modelle für externe Prüfer",
-              "summary": "Apollo Research, METR, Transluce und Goodfire erhalten tiefen Zugang zu Checkpoints, Code und Monitoring, um Alignment und Schutzmaßnahmen zu prüfen. Öffentliche Berichte sollen zeigen, wie Labs mit Risiken umgehen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-17-gemini-history-without-training",
-          "headline": "Gemini keeps your chats without training on them",
-          "summary": "A new setting lets you keep your Gemini chat history while opting out of model training. With history off, new chats are still stored for about two months; the rollout starts in the coming weeks.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Gemini speichert Chats auf Wunsch ohne Training",
-              "summary": "Eine neue Einstellung erlaubt, den Gemini-Chatverlauf zu behalten, ohne dass er fürs Training genutzt wird. Ist der Verlauf aus, bleiben neue Chats trotzdem rund zwei Monate gespeichert."
-            }
-          }
-        },
-        {
-          "id": "2026-11-17-ask-maps-comes-to-europe",
-          "headline": "Ask Maps comes to more than 30 European countries",
-          "summary": "Google's Gemini-based Ask Maps answers questions about places in plain language and can build trip itineraries with weather and parking info for each stop.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Ask Maps startet in über 30 Ländern Europas",
-              "summary": "Googles Gemini-gestütztes Ask Maps beantwortet Fragen zu Orten in Alltagssprache und plant Reiserouten mit Wetter- und Parkinfos für jeden Halt."
-            }
-          }
-        },
-        {
-          "id": "2026-11-17-tencent-hy4-flash",
-          "headline": "Tencent's Hy4 flash cuts the price of everyday tasks",
-          "summary": "Hy4 flash has 224 billion parameters, only 12 billion of them active, takes multimodal input and handles up to 1 million tokens of context. Input costs about $0.07 per million tokens.",
-          "source": {
-            "name": "Tencent",
-            "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Tencents Hy4 flash macht Alltagsaufgaben billiger",
-              "summary": "Hy4 flash hat 224 Milliarden Parameter, davon nur 12 Milliarden aktiv, verarbeitet multimodale Eingaben und bis zu 1 Million Token Kontext. Input kostet rund 0,07 Dollar pro Million Token."
-            }
-          }
-        },
-        {
-          "id": "2026-11-17-hugging-face-routes-via-openrouter",
-          "headline": "Hugging Face now routes open-weight models via OpenRouter",
-          "summary": "Inference Providers now send language model requests through OpenRouter, which picks a provider by price, speed and reliability. Your Hugging Face token and code stay the same.",
-          "source": {
-            "name": "Hugging Face",
-            "url": "https://huggingface.co/blog/openrouter"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Hugging Face leitet Open-Weight-Modelle über OpenRouter",
-              "summary": "Inference Providers schicken Anfragen an Sprachmodelle jetzt über OpenRouter, das den Anbieter nach Preis, Tempo und Zuverlässigkeit wählt. Hugging-Face-Token und Code bleiben gleich."
-            }
-          }
-        },
-        {
-          "id": "2026-11-17-eu-template-rights-impact-check",
-          "headline": "EU drafts a template for AI Act rights checks",
-          "summary": "The Commission wants feedback on a questionnaire for deployers of high-risk AI systems who must assess fundamental rights impacts under Article 27. The duty applies from December 2027.",
-          "source": {
-            "name": "European Commission",
-            "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU entwirft Vorlage für Grundrechte-Prüfung",
-              "summary": "Die EU-Kommission sammelt Feedback zu einem Fragebogen für Betreiber von Hochrisiko-KI, die nach Artikel 27 AI Act eine Grundrechte-Folgenabschätzung machen müssen. Die Pflicht gilt ab Dezember 2027."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "items": [
-        {
-          "id": "2026-11-16-openai-astra-physics-proof",
-          "headline": "OpenAI's GPT-6 Astra helps with a physics proof",
-          "summary": "OpenAI has launched a science blog. In its first guest post, UCSB physicist Nathaniel Craig says GPT-6 Astra led the detailed proof for his candidate lattice definition of the Standard Model.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/step-toward-defining-the-standard-model/"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "GPT-6 Astra hilft bei einem Physik-Beweis",
-              "summary": "OpenAI startet einen Wissenschaftsblog. Im ersten Gastbeitrag berichtet der Physiker Nathaniel Craig, dass GPT-6 Astra den detaillierten Beweis für seine Gitter-Definition des Standardmodells maßgeblich ausgearbeitet hat."
-            }
-          }
-        },
-        {
-          "id": "2026-11-16-claude-enterprise-unified",
-          "headline": "Claude Enterprise merges chat and Cowork",
-          "summary": "Enterprise teams now use one Claude for quick questions and longer tasks. When work needs code or files, it continues in a cloud environment run by Anthropic, and admins control access by role.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/resources/articles/unified-claude-enterprise"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Claude Enterprise vereint Chat und Cowork",
-              "summary": "In Claude Enterprise beginnt jetzt jede Aufgabe als Chat. Braucht sie Code oder Dateien, arbeitet Claude in einer Cloud-Umgebung von Anthropic weiter. Admins steuern den Zugriff über Rollen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-16-apple-health-ai-study",
-          "headline": "Apple tests health chatbot answers in a new study",
-          "summary": "With OpenEvidence, Apple launched a US study app that answers health questions using clinical journals. It aims for up to 200,000 iPhone users over more than 12 months, and the data is not used for model training.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Apple testet KI-Antworten auf Gesundheitsfragen",
-              "summary": "Zusammen mit OpenEvidence startet Apple in den USA eine Studien-App, die Gesundheitsfragen auf Basis medizinischer Fachjournale beantwortet. Geplant sind bis zu 200.000 Teilnehmende über mehr als zwölf Monate."
-            }
-          }
-        },
-        {
-          "id": "2026-11-16-antigravity-teamwork",
-          "headline": "Google opens its research agent teams in Antigravity",
-          "summary": "Google Research says /teamwork agent teams helped experts solve open problems in math, chemistry and kernel optimization. Developers can now use the same tools in Antigravity.",
-          "source": {
-            "name": "Google Research",
-            "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Google öffnet Forschungs-Agenten in Antigravity",
-              "summary": "Laut Google Research haben Agent-Teams mit /teamwork gemeinsam mit Fachleuten offene Probleme in Mathematik, Chemie und Kernel-Optimierung gelöst. Entwickler können die Werkzeuge jetzt in Antigravity nutzen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-16-haru-4b-speech-model",
-          "headline": "Haru-4B listens and speaks at the same time",
-          "summary": "Higurashi released open weights for Haru-4B, a speech model you can interrupt mid-sentence like on a phone call. It reaches about 65 ms latency on a MacBook and is a base model meant for research.",
-          "source": {
-            "name": "Higurashi",
-            "url": "https://blog.higurashi.ai/melte/haru4b/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Haru-4B hört und spricht gleichzeitig",
-              "summary": "Higurashi veröffentlicht die Open Weights von Haru-4B. Das Sprachmodell lässt sich wie am Telefon unterbrechen und reagiert auf einem MacBook in etwa 65 ms. Es ist ein Basismodell für die Forschung."
-            }
-          }
-        },
-        {
-          "id": "2026-11-16-elevenai-notes-dictation",
-          "headline": "ElevenLabs tests an app for meeting notes and dictation",
-          "summary": "ElevenAI records meetings, answers questions across past calls and turns speech into clean text in any app, in more than 90 languages. It is still in preview with early-access sign-up.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "ElevenLabs testet App für Protokolle und Diktat",
-              "summary": "ElevenAI schreibt Meetings mit, beantwortet Fragen zu früheren Gesprächen und macht aus Sprache sauberen Text in jeder App, in über 90 Sprachen. Die App ist noch in der Preview, Zugang gibt es per Warteliste."
-            }
-          }
-        },
-        {
-          "id": "2026-11-16-grey-market-api-keys",
-          "headline": "Cheap AI API keys let a middleman read everything",
-          "summary": "heise bought a key worth $50 in model credit for €2.20. Real Anthropic models answered, but via an opaque gateway whose operator can read and alter every prompt, according to a security expert.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/ratgeber/KI-Zugang-fuer-2-Euro-Diese-Gefahren-lauern-hinter-den-Billig-APIs-11523882.html"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Billige API-Keys: Ein Vermittler liest alles mit",
-              "summary": "heise kaufte für 2,20 Euro einen Key mit 50 Dollar Guthaben. Es antworteten zwar Anthropic-Modelle, doch über ein undurchsichtiges Gateway, dessen Betreiber laut einem Sicherheitsexperten jeden Prompt mitlesen und ändern kann."
-            }
-          }
-        },
-        {
-          "id": "2026-11-16-huang-weighs-nvidia-return",
-          "headline": "Report: Jensen Huang discusses a return to Nvidia",
-          "summary": "The Financial Times reports that the former Nvidia CEO has discussed a comeback with close allies. A public letter backing his return has over 150,000 signatures, though many are hard to verify.",
-          "source": {
-            "name": "The Verge",
-            "url": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: Jensen Huang erwägt Nvidia-Rückkehr",
-              "summary": "Laut Financial Times hat der frühere Nvidia-Chef mit Vertrauten über ein Comeback gesprochen. Ein offener Brief für seine Rückkehr hat über 150.000 Unterschriften, deren Echtheit sich aber oft kaum prüfen lässt."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "items": [
-        {
-          "id": "2026-11-15-anthropic-ipo-china-orders",
-          "headline": "Banks reject Chinese orders for Anthropic's IPO",
-          "summary": "Bloomberg reports that several banks are turning away orders from mainland China and Hong Kong, partly citing US export rules. Pricing is set for November 18, followed by Nasdaq trading under the ticker ANT.",
-          "source": {
-            "name": "The Decoder",
-            "url": "https://the-decoder.com/banks-bar-chinese-and-hong-kong-investors-from-anthropic-ipo-over-us-export-controls/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Banken weisen China-Orders für Anthropic ab",
-              "summary": "Laut Bloomberg lehnen mehrere Banken Kaufaufträge aus China und Hongkong für den Anthropic-Börsengang ab, teils mit Verweis auf US-Exportregeln. Der Ausgabepreis soll am kommenden Mittwoch feststehen, danach startet der Nasdaq-Handel."
-            }
-          }
-        },
-        {
-          "id": "2026-11-15-fbi-artex-alert",
-          "headline": "FBI warns of an open-source AI hacking framework",
-          "summary": "The FBI says attackers are using ARTEX, which turns a language model into an automated attack tool. In some intrusions, it took under three hours to get from first targeting to privileged access.",
-          "source": {
-            "name": "The Record",
-            "url": "https://therecord.media/artex-ai-tool-fbi-flash-alert"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "FBI warnt vor KI-Angriffswerkzeug ARTEX",
-              "summary": "Laut FBI nutzen Angreifer das Open-Source-Framework ARTEX, das ein Sprachmodell zum automatisierten Angriffswerkzeug macht. Teils vergingen vom ersten Ziel bis zu privilegiertem Zugriff weniger als drei Stunden."
-            }
-          }
-        },
-        {
-          "id": "2026-11-15-gemini-google-wallet",
-          "headline": "Gemini can now analyze your Google Wallet spending",
-          "summary": "All Gemini app users in the US can connect Google Wallet and ask about budgets, spending or forgotten subscriptions. Bank and card accounts can optionally be linked through Plaid.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Gemini wertet jetzt Google-Wallet-Ausgaben aus",
-              "summary": "Alle Nutzer der Gemini-App in den USA können Google Wallet verbinden und nach Budget, Ausgaben oder vergessenen Abos fragen. Bank- und Kartenkonten lassen sich optional über Plaid anbinden."
-            }
-          }
-        },
-        {
-          "id": "2026-11-15-nvidia-approaches-arm-ceo",
-          "headline": "Nvidia board sounds out Arm CEO as Huang successor",
-          "summary": "According to the Financial Times, Nvidia's board approached Arm chief Rene Haas as one of several candidates to replace Jensen Huang. Nothing is agreed, and finance chief Colette Kress remains interim CEO.",
-          "source": {
-            "name": "CNA (Reuters)",
-            "url": "https://www.channelnewsasia.com/business/nvidia-approached-arm-ceo-haas-succeed-huang-ft-reports-6550286"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Nvidia fragt Arm-Chef Haas als Nachfolger an",
-              "summary": "Laut Financial Times hat der Nvidia-Aufsichtsrat Arm-Chef Rene Haas als einen von mehreren Kandidaten für die Huang-Nachfolge angesprochen. Entschieden ist nichts, Finanzchefin Colette Kress führt kommissarisch."
-            }
-          }
-        },
-        {
-          "id": "2026-11-15-openai-robotics-reorg",
-          "headline": "OpenAI folds its robotics team into research",
-          "summary": "OpenAI dissolved its standalone robotics team and moved the researchers into its main research and applied groups. It wants general-purpose models to control robots and calls the move a reorganization, not a retreat.",
-          "source": {
-            "name": "Fortune",
-            "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI löst eigenes Robotik-Team auf",
-              "summary": "OpenAI verteilt die Forscher seines Robotik-Teams auf die zentrale Forschung und die Applied-Sparte. Künftig sollen allgemeine Modelle Roboter steuern; OpenAI spricht von Umbau, nicht von Rückzug."
-            }
-          }
-        },
-        {
-          "id": "2026-11-15-langchain-series-c",
-          "headline": "LangChain raises $300 million at a $3 billion valuation",
-          "summary": "The Series C was led by CapitalG, with GIC, DFJ Growth, IVP and Sapphire Ventures joining. LangChain says more than 7,000 organizations use its LangSmith platform to run and monitor agents.",
-          "source": {
-            "name": "LangChain",
-            "url": "https://www.langchain.com/blog/series-c"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "LangChain sammelt 300 Millionen Dollar ein",
-              "summary": "Die Series C bei einer Bewertung von 3 Milliarden Dollar führt CapitalG an, dazu kommen GIC, DFJ Growth, IVP und Sapphire. Über 7.000 Organisationen nutzen laut LangChain die Plattform LangSmith für ihre Agents."
-            }
-          }
-        },
-        {
-          "id": "2026-11-15-llama-cpp-1-0",
-          "headline": "llama.cpp reaches version 1.0 with a stable API",
-          "summary": "The widely used library for running models locally shipped its first stable major release. From now on, changes that break its interface get a new major version number, so apps built on it can rely on it more safely.",
-          "source": {
-            "name": "Hugging Face",
-            "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "llama.cpp erreicht Version 1.0 mit stabiler API",
-              "summary": "Die verbreitete Bibliothek für lokal laufende Modelle hat ihre erste stabile Hauptversion veröffentlicht. Brechende Änderungen an der Schnittstelle bekommen künftig eine neue Hauptversion, darauf aufbauende Apps werden so verlässlicher."
-            }
-          }
-        },
-        {
-          "id": "2026-11-15-cursor-incident-update",
-          "headline": "Cursor explains how its extension marketplace was hit",
-          "summary": "An access key leaked at vendor Fireworks led an attacker into Cursor systems and to a tampered Claude Code extension that up to 5,000 users may have received. Cursor says most customers were unaffected.",
-          "source": {
-            "name": "Cursor",
-            "url": "https://cursor.com/blog/security-incident-update"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Cursor erklärt den Angriff auf seinen Marktplatz",
-              "summary": "Ein bei Dienstleister Fireworks offengelegter Schlüssel führte einen Angreifer in Cursors Systeme und zu einer manipulierten Claude-Code-Erweiterung für bis zu 5.000 Nutzer. Die meisten Kunden waren laut Cursor nicht betroffen."
             }
           }
         }

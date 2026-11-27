@@ -1,5 +1,38 @@
 [
   {
+    "id": "pulse-2026-11-20-claude-computer-use",
+    "date": "2026-11-20T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Teams can let Claude click",
+    "hook": "Anthropic has opened its computer use beta to Claude's Team and Enterprise plans. Claude can see a user's screen and work in the desktop apps they allow.",
+    "de": {
+      "headline": "Teams lassen Claude klicken",
+      "hook": "Anthropic öffnet die Beta von Computer use für die Team- und Enterprise-Pläne von Claude. Claude sieht dann den Bildschirm und arbeitet in freigegebenen Desktop-Apps."
+    }
+  },
+  {
+    "id": "pulse-2026-11-20-signal-screen-block",
+    "date": "2026-11-20T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Signal restricts phone AI",
+    "hook": "Signal is restricting the AI agents built into iOS 27 and Android from capturing its chats. Meredith Whittaker calls the fix incomplete.",
+    "de": {
+      "headline": "Signal bremst Handy-KI aus",
+      "hook": "Signal hindert die in iOS 27 und Android eingebauten KI-Agents daran, Chats mitzuschneiden. Meredith Whittaker nennt die Lösung selbst unvollständig."
+    }
+  },
+  {
+    "id": "pulse-2026-11-19-gemini-runs-mac-apps",
+    "date": "2026-11-19T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Gemini runs your Mac apps",
+    "hook": "Computer use is a new feature in the Gemini app for Mac that clicks and types through your files, desktop apps and the web, while your own screen stays free.",
+    "de": {
+      "headline": "Gemini bedient deine Apps",
+      "hook": "Computer Use ist eine neue Funktion in der Gemini-App für den Mac: Du beschreibst eine mehrstufige Aufgabe, und Gemini klickt und tippt durch Dateien, Programme und Webseiten, während dein eigener Bildschirm frei bleibt."
+    }
+  },
+  {
     "id": "pulse-2026-11-18-chatgpt-accounting-plugin",
     "date": "2026-11-18T21:39:36.000Z",
     "tag": "Tools",
@@ -63,6 +96,39 @@
     "de": {
       "headline": "RTX-Spark-PCs sind da",
       "hook": "Kompakte Windows-Desktops mit NVIDIAs RTX-Spark-Plattform sind ab sofort bei ASUS, Dell und MSI erhältlich. NVIDIA bewirbt sie als Rechner, die lokale KI-Modelle und Agents rund um die Uhr laufen lassen."
+    }
+  },
+  {
+    "id": "pulse-2026-11-18-hermes-works-in-teams",
+    "date": "2026-11-18T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Hermes Agent comes to Teams",
+    "hook": "Nous Research is bringing its open-source Hermes Agent to Microsoft Teams, the Microsoft Store and Azure, so employees can hand it work in chat and get the finished result back in the same conversation.",
+    "de": {
+      "headline": "Hermes Agent kommt in Teams",
+      "hook": "Nous Research bringt seinen Open-Source-Agenten Hermes in Microsoft Teams, den Microsoft Store und Azure. Beschäftigte sollen ihm im Chat Aufgaben geben und das fertige Ergebnis im selben Gespräch zurückbekommen."
+    }
+  },
+  {
+    "id": "pulse-2026-11-18-models-rewrote-amd-gpu",
+    "date": "2026-11-18T12:00:00.000Z",
+    "tag": "Hardware",
+    "headline": "OpenAI's AI tunes AMD chips",
+    "hook": "OpenAI says its models improved power, performance and area on AMD's flagship GPU design by up to 14 percent, and some of the changes are already in a chip AMD sent for manufacturing.",
+    "de": {
+      "headline": "OpenAI-KI optimiert AMD-GPU",
+      "hook": "OpenAI zufolge haben seine Modelle das Design von AMDs Spitzen-GPU bei Leistungsaufnahme, Rechenleistung und Fläche um bis zu 14 Prozent verbessert. Einige Änderungen stecken schon in einem Chip, den AMD in die Fertigung gegeben hat."
+    }
+  },
+  {
+    "id": "pulse-2026-11-18-perplexity-writes-skills",
+    "date": "2026-11-18T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Your agent writes skills",
+    "hook": "Brain is the self-improvement system inside Perplexity Computer, and it now writes reusable skills from your past sessions so a recurring procedure does not have to be explained from scratch every time.",
+    "de": {
+      "headline": "Dein Agent schreibt Skills",
+      "hook": "Brain ist das System zur Selbstverbesserung in Perplexity Computer. Es schreibt jetzt wiederverwendbare Skills aus deinen bisherigen Sitzungen, damit ein wiederkehrender Ablauf nicht jedes Mal von vorn erklärt werden muss."
     }
   },
   {
