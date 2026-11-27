@@ -77,6 +77,10 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-11-26-deepl-voice-faster/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-11-25-claude-rewrote-its-api/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
@@ -121,10 +125,6 @@
     <lastmod>2026-11-18</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-11-17-hy4-flash-open-weights/</loc>
-    <lastmod>2026-11-17</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/tag/2026-11-27/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
@@ -151,6 +151,10 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-11-21/</loc>
     <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-11-26-deepl-voice-faster/</loc>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-25-claude-rewrote-its-api/</loc>
@@ -197,10 +201,6 @@
     <lastmod>2026-11-18</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/en/briefing/2026-11-17-hy4-flash-open-weights/</loc>
-    <lastmod>2026-11-17</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-27/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -345,6 +345,10 @@
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-11-17-hy4-flash-open-weights/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-11-17-lumo-works-on-your-files/</loc>
     <lastmod>2026-11-17</lastmod>
   </url>
@@ -442,7 +446,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -557,6 +561,10 @@
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-11-17-hy4-flash-open-weights/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/2026-11-17-lumo-works-on-your-files/</loc>
     <lastmod>2026-11-17</lastmod>
   </url>
@@ -651,6 +659,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-20/</loc>
     <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-11-26/</loc>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-11-25/</loc>
@@ -870,7 +882,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-11-26/</loc>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-11-25/</loc>
@@ -1090,7 +1106,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>

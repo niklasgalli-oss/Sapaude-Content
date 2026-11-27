@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-11-26-deepl-voice-faster",
+    "date": "2026-11-26T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "DeepL Voice gets faster",
+    "hook": "DeepL has launched Aure v2, a speech-to-speech model for DeepL Voice. In its own tests, the company says, the median translation delay is half that of the first Aure.",
+    "de": {
+      "headline": "DeepL Voice wird schneller",
+      "hook": "DeepL hat Aure v2 vorgestellt, ein Speech-to-Speech-Modell für DeepL Voice. Nach eigenen Tests halbiert es die mediane Verzögerung gegenüber dem ersten Aure."
+    }
+  },
+  {
     "id": "pulse-2026-11-25-attackers-use-ai-agents",
     "date": "2026-11-25T12:00:00.000Z",
     "tag": "Autonomous Agent",
