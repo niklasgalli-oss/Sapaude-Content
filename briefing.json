@@ -1,7 +1,124 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T04:41:41+01:00",
+  "updatedAt": "2026-11-28T04:48:39+01:00",
   "days": [
+    {
+      "date": "2026-11-28",
+      "items": [
+        {
+          "id": "2026-11-28-openai-countersues-apple",
+          "headline": "OpenAI countersues Apple over trade secrets",
+          "summary": "In a filing in California federal court, OpenAI accuses Apple of getting device plans via a rehired employee and of pressuring shared suppliers. Apple rejects the claims; no court has ruled yet.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI verklagt Apple im Gegenzug",
+              "summary": "OpenAI wirft Apple vor einem US-Bundesgericht in Kalifornien vor, über einen zurückgeholten Mitarbeiter an Gerätepläne gelangt zu sein und Zulieferer unter Druck gesetzt zu haben. Apple bestreitet das, entschieden ist nichts."
+            }
+          }
+        },
+        {
+          "id": "2026-11-28-germany-proposes-ai-output-levy",
+          "headline": "Germany proposes a levy on AI-generated content",
+          "summary": "In its response to the EU copyright consultation, the German government suggests that generative AI providers pay when their output competes with human work. The money would go to creators via collecting societies.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Bundesregierung-will-KI-Anbieter-zur-Kasse-bitten-11540057.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bund schlägt Abgabe auf KI-Inhalte vor",
+              "summary": "In ihrer Stellungnahme zur EU-Konsultation zum Urheberrecht schlägt die Bundesregierung vor, dass Anbieter generativer KI zahlen, wenn ihre Inhalte mit menschlichen Werken konkurrieren. Das Geld soll über Verwertungsgesellschaften fließen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-28-sap-weighs-ai-job-cuts",
+          "headline": "Report: SAP weighs cutting 10,000 jobs for AI",
+          "summary": "According to Bloomberg, every SAP department has to list roles that could go under its AI-first strategy, mainly in development, product support and sales. SAP did not deny the report.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/SAP-AI-First-10-000-Mitarbeiter-weniger-11539781.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: SAP erwägt Abbau von 10.000 Stellen",
+              "summary": "Laut Bloomberg sollen alle SAP-Abteilungen melden, welche Stellen im Zuge der AI-first-Strategie wegfallen können, vor allem in Entwicklung, Produktbetreuung und Vertrieb. SAP hat den Bericht nicht dementiert."
+            }
+          }
+        },
+        {
+          "id": "2026-11-28-blackwell-racks-found-in-shanghai",
+          "headline": "Report: Nvidia Blackwell racks show up in Shanghai",
+          "summary": "Bloomberg found filings by two Chinese firms that list GB300 and GB200 server racks at a Shanghai data center project. These systems need a US export license for China, and how they got there is unclear.",
+          "source": {
+            "name": "Engadget",
+            "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: Nvidia-Blackwell-Racks in Shanghai entdeckt",
+              "summary": "Bloomberg fand Unterlagen zweier chinesischer Firmen, die GB300- und GB200-Server-Racks in einem Rechenzentrumsprojekt in Shanghai nennen. Für China brauchen solche Systeme eine US-Exportlizenz; wie sie dorthin kamen, ist offen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-28-nvidia-pauses-southeast-asia-servers",
+          "headline": "Nvidia pauses server shipments to Southeast Asia",
+          "summary": "After a new US export rule, Nvidia told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia, the FT reports. How long the pause lasts is unclear.",
+          "source": {
+            "name": "DCD",
+            "url": "https://www.datacenterdynamics.com/en/news/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-in-wake-of-new-dept-of-commerce-export-rule-report/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Nvidia stoppt Serverlieferungen nach Südostasien",
+              "summary": "Nach einer neuen US-Exportregel hat Nvidia Partner wie Dell und Supermicro angewiesen, keine Server mehr nach Malaysia, Singapur, Thailand und Indonesien zu liefern, berichtet die FT. Wie lange der Stopp gilt, ist offen."
+            }
+          }
+        },
+        {
+          "id": "2026-11-28-liquid-d1-3-ultra-tops-decision-index",
+          "headline": "Liquid AI's d1.3-ultra tops a decision benchmark",
+          "summary": "Liquid AI released d1.3-ultra. It shares first place on the Artificial Analysis Decision Index with a score of 76 and costs roughly 60% less per million tasks than the model it ties with.",
+          "source": {
+            "name": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/decision-models/d1-3-ultra"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Liquid AI führt Decision-Index mit d1.3-ultra an",
+              "summary": "Liquid AI hat d1.3-ultra veröffentlicht. Das Modell teilt sich mit 76 Punkten Platz eins im Decision Index von Artificial Analysis und kostet pro Million Aufgaben rund 60 % weniger als das gleichauf liegende Modell."
+            }
+          }
+        },
+        {
+          "id": "2026-11-28-codex-pulls-less-data",
+          "headline": "Codex now downloads about 80% less data",
+          "summary": "An OpenAI engineer says Codex pulls roughly 80% less data from the Responses API, partly because the tool catalog is no longer sent back several times. One thread shrank from 7.48 MB to 930 KB.",
+          "source": {
+            "name": "X",
+            "url": "https://x.com/charliermarsh/status/2126381983945400542"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Codex lädt rund 80 % weniger Daten",
+              "summary": "Laut einem OpenAI-Entwickler zieht Codex etwa 80 % weniger Daten aus der Responses API, unter anderem weil der Tool-Katalog nicht mehr mehrfach zurückgeschickt wird. Ein Thread schrumpfte von 7,48 MB auf 930 KB."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "items": [
@@ -785,140 +902,6 @@
             "de": {
               "headline": "Bericht: Databricks peilt 225 Mrd. Dollar an",
               "summary": "Databricks führt laut Wall Street Journal frühe Gespräche über eine Finanzierung von mehreren Milliarden Dollar bei einer Bewertung von rund 225 Mrd. Dollar."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "items": [
-        {
-          "id": "2026-11-21-riemann-proof-claim-with-claude",
-          "headline": "Mathematician claims Riemann proof made with Claude",
-          "summary": "An Anthropic mathematician says he proved the Riemann hypothesis with help from Claude and formalized it in Lean. The claim has not been independently verified, and Anthropic has not commented.",
-          "source": {
-            "name": "The Verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "Mathematiker meldet Riemann-Beweis mit Claude",
-              "summary": "Ein Mathematiker von Anthropic gibt an, die Riemann-Vermutung mithilfe von Claude bewiesen und den Beweis in Lean formalisiert zu haben. Unabhängig geprüft ist das noch nicht, Anthropic äußert sich bisher nicht."
-            }
-          }
-        },
-        {
-          "id": "2026-11-21-claude-computer-use-for-teams",
-          "headline": "Claude can now use desktop apps in Team plans",
-          "summary": "Computer use is now in beta for Claude Team and Enterprise plans. Claude can see the screen and work in desktop apps that users allow, and the feature is rolling out to organizations gradually.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://support.claude.com/en/articles/12138966-release-notes"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Claude bedient Desktop-Apps jetzt auch im Team-Tarif",
-              "summary": "Computer use ist für die Tarife Claude Team und Enterprise jetzt als Beta verfügbar. Claude sieht den Bildschirm und arbeitet in freigegebenen Desktop-Apps, Organisationen erhalten die Funktion schrittweise."
-            }
-          }
-        },
-        {
-          "id": "2026-11-21-signal-blocks-ai-screen-reading",
-          "headline": "Signal stops AI assistants from reading your chats",
-          "summary": "Signal now blocks screenshots and on-device assistants like Gemini and Siri from reading its screen. On iPhone the protection is on by default, and it can be adjusted in the privacy settings.",
-          "source": {
-            "name": "Signal",
-            "url": "https://support.signal.org/hc/en-us/articles/11338514641306-Screen-security-blocking-Google-Gemini-and-Siri-AI"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Signal sperrt KI-Assistenten aus den Chats aus",
-              "summary": "Signal verhindert jetzt Screenshots und das Mitlesen des Bildschirms durch Assistenten wie Gemini und Siri. Auf dem iPhone ist der Schutz standardmäßig aktiv und lässt sich in den Datenschutz-Einstellungen anpassen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-21-google-fake-web-tests-agents",
-          "headline": "Google tests its agents on a fake internet",
-          "summary": "Google built a sealed-off test web with thousands of artificial websites to expose its AI agents to realistic attacks. The goal is to find prompt injection weaknesses without agents taking real actions online.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Google-baut-ein-kuenstliches-Internet-fuer-seine-KI-Agenten-11532191.html"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Google testet seine Agenten in einem Schein-Internet",
-              "summary": "Google hat ein abgeschottetes Test-Web mit Tausenden künstlichen Websites gebaut, um seine KI-Agenten realistischen Angriffen auszusetzen. So sollen Schwachstellen für prompt injection auffallen, ohne dass Agenten echte Aktionen auslösen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-21-openai-guards-against-distillation",
-          "headline": "OpenAI tightens defenses against model copying",
-          "summary": "OpenAI explains how it detects attempts to train rival models on its outputs without permission. In internal tests, attacks to extract hidden reasoning from GPT-6.2 Astra succeeded only 0.2% of the time.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/combatting-adversarial-distillation/"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI schützt Modelle besser vor dem Abkupfern",
-              "summary": "OpenAI beschreibt, wie es Versuche erkennt, mit seinen Antworten unerlaubt Konkurrenzmodelle zu trainieren. In internen Tests gelang es Angriffen nur noch in 0,2 Prozent der Fälle, verborgenes Reasoning aus GPT-6.2 Astra auszulesen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-21-medchembench-tests-drug-reasoning",
-          "headline": "New benchmark tests AI on drug discovery tasks",
-          "summary": "OpenAI's MedChemBench has 99 problems from medicinal chemistry research, such as choosing which compounds to test next. GPT-6.2 Astra scored 84.5% of the available credit.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/introducing-medchembench/"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "Neuer Benchmark prüft KI bei der Wirkstoffsuche",
-              "summary": "MedChemBench von OpenAI umfasst 99 Aufgaben aus der medizinischen Chemie, etwa die Wahl der nächsten zu testenden Verbindungen. GPT-6.2 Astra erreichte 84,5 Prozent der möglichen Punkte."
-            }
-          }
-        },
-        {
-          "id": "2026-11-21-trump-threatens-data-center-tax",
-          "headline": "Trump threatens tax on AI data centers abroad",
-          "summary": "President Trump said US tech firms that build AI data centers in other countries will face a heavy tax. He gave no details and said his own officials had not yet been told about the plan.",
-          "source": {
-            "name": "AP News",
-            "url": "https://apnews.com/article/trump-artificial-intelligence-data-centers-f1ac03b73d13445400eeed8631d9d879"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Trump droht mit Steuer auf KI-Rechenzentren im Ausland",
-              "summary": "US-Präsident Trump kündigte eine hohe Steuer für US-Techfirmen an, die KI-Rechenzentren im Ausland bauen. Details nannte er nicht, seine eigenen Mitarbeiter wussten nach seinen Worten noch nichts davon."
-            }
-          }
-        },
-        {
-          "id": "2026-11-21-meta-rethinks-net-zero-goal",
-          "headline": "Meta rethinks its 2030 climate goal as AI grows",
-          "summary": "Meta is reevaluating its goal of net-zero emissions by 2030. Its new sustainability report shows total emissions rose almost 40% in 2025, as AI data center demand grew faster than planned.",
-          "source": {
-            "name": "Ars Technica",
-            "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Meta stellt sein Klimaziel für 2030 infrage",
-              "summary": "Meta prüft sein Ziel, bis 2030 netto keine Emissionen mehr zu verursachen. Laut neuem Nachhaltigkeitsbericht stiegen die Gesamtemissionen 2025 um fast 40 Prozent, weil der Bedarf an KI-Rechenzentren schneller wuchs als geplant."
             }
           }
         }
