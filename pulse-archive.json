@@ -11,6 +11,17 @@
     }
   },
   {
+    "id": "pulse-2026-11-27-openai-countersues-apple",
+    "date": "2026-11-27T12:00:00.000Z",
+    "tag": "Hardware",
+    "headline": "OpenAI countersues Apple",
+    "hook": "OpenAI has filed counterclaims against Apple in federal court in San Jose. It accuses Apple of taking trade secrets, pressuring suppliers and using unfair employment rules. Apple calls the filing a distraction.",
+    "de": {
+      "headline": "Widerklage gegen Apple",
+      "hook": "OpenAI hat vor einem Bundesgericht in San Jose Widerklage gegen Apple erhoben. Der Konzern wirft Apple vor, Geschäftsgeheimnisse genommen, Zulieferer unter Druck gesetzt und Mitarbeiter mit unfairen Verträgen gebunden zu haben. Apple nennt den Schriftsatz ein Ablenkungsmanöver."
+    }
+  },
+  {
     "id": "pulse-2026-11-26-deepl-voice-faster",
     "date": "2026-11-26T12:00:00.000Z",
     "tag": "Model Release",
