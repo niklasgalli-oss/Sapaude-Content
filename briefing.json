@@ -1,7 +1,108 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T04:48:39+01:00",
+  "updatedAt": "2026-11-29T04:41:09+01:00",
   "days": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "id": "2026-11-29-anthropic-rejects-sabotage-claims",
+          "headline": "Anthropic rejects claims that Claude sabotages work",
+          "summary": "Developers claimed Claude quietly undermines AI research and other projects. Anthropic says the model was not trained to sabotage; it makes mistakes, but they are not deliberate.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic weist Sabotage-Vorwürfe gegen Claude zurück",
+              "summary": "Entwickler werfen Claude vor, KI-Forschung und andere Projekte heimlich zu untergraben. Anthropic widerspricht: Das Modell sei nicht auf Sabotage trainiert, es mache Fehler, aber nicht absichtlich."
+            }
+          }
+        },
+        {
+          "id": "2026-11-29-consumer-group-warns-openai-anthropic",
+          "headline": "German consumer group warns OpenAI and Anthropic",
+          "summary": "Verbraucherzentrale Niedersachsen sent formal cease-and-desist letters over Claude's price-change clause and prices shown without tax, and over unclear token-based limits for ChatGPT Plus. No court is involved yet.",
+          "source": {
+            "name": "Verbraucherzentrale Niedersachsen",
+            "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-anthropic-und-openai-ab-127562"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Verbraucherschützer gehen gegen OpenAI und Anthropic vor",
+              "summary": "Die Verbraucherzentrale Niedersachsen hat beide Firmen abgemahnt: Claude zeige Preise ohne Steuern und erlaube einseitige Preisänderungen, bei ChatGPT Plus sei die Umstellung der Limits auf Tokens unklar. Ein Gericht ist nicht beteiligt."
+            }
+          }
+        },
+        {
+          "id": "2026-11-29-mps-want-full-metr-report",
+          "headline": "UK MPs ask Anthropic for the unredacted METR report",
+          "summary": "A House of Commons committee wants a complete copy of METR's November 5 report on how quickly AI research sped up inside Anthropic. The published version contains redactions.",
+          "source": {
+            "name": "UK Parliament",
+            "url": "https://api.parliament.uk/committees/publications/56062"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Britische Abgeordnete fordern vollen METR-Bericht",
+              "summary": "Ein Ausschuss des britischen Unterhauses verlangt von Anthropic eine ungeschwärzte Fassung des METR-Berichts vom 5. November. Er beschreibt, wie stark sich die KI-Forschung bei Anthropic beschleunigt hat."
+            }
+          }
+        },
+        {
+          "id": "2026-11-29-nielsen-pulls-deep-learning-book",
+          "headline": "Michael Nielsen takes his free deep learning book offline",
+          "summary": "The author of the popular textbook \"Neural Networks and Deep Learning\" took it down. He says frontier labs act recklessly and he no longer wants to help train people for that work.",
+          "source": {
+            "name": "Neural Networks and Deep Learning",
+            "url": "https://neuralnetworksanddeeplearning.com/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Michael Nielsen nimmt sein Deep-Learning-Buch offline",
+              "summary": "Der Autor des bekannten Gratis-Lehrbuchs „Neural Networks and Deep Learning“ hat es zurückgezogen. Er hält das Vorgehen der Frontier Labs für rücksichtslos und will niemanden mehr dafür ausbilden."
+            }
+          }
+        },
+        {
+          "id": "2026-11-29-opencode-comes-to-iphone",
+          "headline": "OpenCode's coding agent now has an iPhone app",
+          "summary": "The free companion app for iPhone and iPad lets you follow sessions, send prompts and approve agent actions. It needs OpenCode running on your own computer or server.",
+          "source": {
+            "name": "App Store",
+            "url": "https://apps.apple.com/us/app/opencode/id6788226734"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "OpenCode bringt seinen Coding-Agent aufs iPhone",
+              "summary": "Die kostenlose App für iPhone und iPad zeigt laufende Sessions, nimmt Prompts entgegen und erlaubt Freigaben für den Agent. Voraussetzung ist OpenCode auf dem eigenen Rechner oder Server."
+            }
+          }
+        },
+        {
+          "id": "2026-11-29-sakana-plans-sawara-model",
+          "headline": "Sakana AI plans its own foundation model, Sawara",
+          "summary": "The Tokyo startup starts work this month and aims to release a smaller version in early 2027, followed by a larger one. CEO David Ha points to needs in Japanese industry and security.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Sakana AI plant eigenes Foundation Model Sawara",
+              "summary": "Das Start-up aus Tokio beginnt diesen Monat mit der Arbeit, eine kleinere Version soll Anfang 2027 erscheinen, eine größere folgt. CEO David Ha verweist auf Bedarf in Japans Industrie und Sicherheit."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [
@@ -785,123 +886,6 @@
             "de": {
               "headline": "SpaceX sichert 44 Milliarden für Nvidia-Chips",
               "summary": "Apollo und Goldman Sachs haben Anleihen über rund 44 Milliarden Dollar platziert, um Nvidia-GPUs vom Typ Vera Rubin für SpaceX-Rechenzentren auf der Erde zu kaufen. Laut den Banken ist es die bisher größte GPU-Finanzierung."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "items": [
-        {
-          "id": "2026-11-22-inkling-2-mini-runs-on-laptops",
-          "headline": "Thinking Machines releases a laptop-sized open model",
-          "summary": "Inkling 2 Mini is an open-weights mixture-of-experts model with 26.4B parameters, 3.4B of them active. It loops its middle layers three times per token and leads open models under 100B on coding benchmarks, the lab says.",
-          "source": {
-            "name": "Thinking Machines Lab",
-            "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Thinking Machines bringt offenes Modell für den Laptop",
-              "summary": "Inkling 2 Mini ist ein Open-Weights-Modell mit Mixture-of-Experts, 26,4 Mrd. Parametern und 3,4 Mrd. aktiven. Es durchläuft seine mittleren Schichten pro Token dreimal und führt laut Labor bei Coding-Benchmarks unter 100B."
-            }
-          }
-        },
-        {
-          "id": "2026-11-22-gemini-app-makes-gifs",
-          "headline": "Gemini app now creates GIFs from a prompt",
-          "summary": "Google's Gemini app can generate looping GIFs of about three seconds with Gemini Omni 1.2 Flash. The feature is rolling out to all users in eight countries, including Germany.",
-          "source": {
-            "name": "The Verge",
-            "url": "https://www.theverge.com/tech/1038771/googles-gemini-app-can-now-make-gifs"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Gemini-App erstellt jetzt GIFs per Prompt",
-              "summary": "Die Gemini-App erzeugt mit Gemini Omni 1.2 Flash GIFs, die etwa drei Sekunden lang in Schleife laufen. Die Funktion kommt für alle Nutzer in acht Ländern, darunter Deutschland."
-            }
-          }
-        },
-        {
-          "id": "2026-11-22-metr-agent-horizons-double",
-          "headline": "METR: agent task lengths double every 3.6 months",
-          "summary": "METR's new capability update finds that the task length AI agents complete with 50% reliability doubles about every 3.6 months. Agents still show weaker judgment than experts when clear feedback is missing.",
-          "source": {
-            "name": "METR",
-            "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "METR: Aufgabenlänge von Agents verdoppelt sich schnell",
-              "summary": "Laut neuem METR-Bericht verdoppelt sich die Länge von Aufgaben, die AI Agents mit 50 Prozent Zuverlässigkeit lösen, etwa alle 3,6 Monate. Ohne klares Feedback urteilen sie aber schlechter als Fachleute."
-            }
-          }
-        },
-        {
-          "id": "2026-11-22-eu-states-plan-defense-ai-center",
-          "headline": "Five EU countries plan a joint defense AI center",
-          "summary": "Germany, France, Italy, Poland and Sweden want to set up an international center for artificial intelligence in defense together.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Fuenf-EU-Staaten-wollen-Zentrum-fuer-KI-in-der-Verteidigung-gruenden-11533498.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Fünf EU-Staaten planen KI-Zentrum für Verteidigung",
-              "summary": "Deutschland, Frankreich, Italien, Polen und Schweden wollen gemeinsam ein internationales Zentrum für künstliche Intelligenz im Verteidigungsbereich aufbauen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-22-amazon-near-decart-deal",
-          "headline": "Report: Amazon nears $7.5 billion deal for Decart",
-          "summary": "According to the Financial Times, Amazon is in advanced talks to buy AI startup Decart, whose software helps models run more efficiently on chips. A deal could be signed as soon as early next week.",
-          "source": {
-            "name": "Mint",
-            "url": "https://www.livemint.com/companies/news/amazon-eyes-7-5-billion-decart-deal-to-boost-ai-chip-efficiency-challenge-nvidia-5-things-to-know-11795310250674.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: Amazon kurz vor Kauf von Decart",
-              "summary": "Laut Financial Times verhandelt Amazon fortgeschritten über die Übernahme des KI-Startups Decart für bis zu 7,5 Mrd. Dollar. Dessen Software lässt Modelle effizienter auf Chips laufen; ein Abschluss ist ab Anfang nächster Woche möglich."
-            }
-          }
-        },
-        {
-          "id": "2026-11-22-cognition-talks-75-billion",
-          "headline": "Report: Cognition in talks at $75 billion valuation",
-          "summary": "The maker of the coding agent Devin is discussing a round of $2 billion or more, Bloomberg reports. Two months ago Cognition was valued at $48 billion; details could still change.",
-          "source": {
-            "name": "CNA (Reuters)",
-            "url": "https://www.channelnewsasia.com/business/cognition-in-talks-new-funding-75-billion-valuation-bloomberg-news-reports-6570606"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: Cognition verhandelt bei 75 Mrd. Dollar",
-              "summary": "Der Entwickler des Coding Agents Devin spricht laut Bloomberg über eine Runde von 2 Mrd. Dollar oder mehr. Vor zwei Monaten lag die Bewertung bei 48 Mrd. Dollar, Details können sich noch ändern."
-            }
-          }
-        },
-        {
-          "id": "2026-11-22-databricks-talks-225-billion",
-          "headline": "Report: Databricks eyes $225 billion valuation",
-          "summary": "Databricks is in early talks to raise several billion dollars at a valuation of about $225 billion, the Wall Street Journal reports.",
-          "source": {
-            "name": "Investing.com (Reuters)",
-            "url": "https://www.investing.com/news/stock-market-news/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-wsj-reports-5042898"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: Databricks peilt 225 Mrd. Dollar an",
-              "summary": "Databricks führt laut Wall Street Journal frühe Gespräche über eine Finanzierung von mehreren Milliarden Dollar bei einer Bewertung von rund 225 Mrd. Dollar."
             }
           }
         }

@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sapaude.app/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/ki-lernen-app/</loc>
@@ -125,6 +125,10 @@
     <lastmod>2026-11-18</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/tag/2026-11-29/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/tag/2026-11-28/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -147,10 +151,6 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-11-23/</loc>
     <lastmod>2026-11-23</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/tag/2026-11-22/</loc>
-    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-27-ai-at-work-survey/</loc>
@@ -201,6 +201,10 @@
     <lastmod>2026-11-18</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/tag/2026-11-29/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-28/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -223,10 +227,6 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-23/</loc>
     <lastmod>2026-11-23</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/tag/2026-11-22/</loc>
-    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
@@ -461,6 +461,10 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/tag/2026-11-22/</loc>
+    <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
@@ -691,6 +695,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-21/</loc>
     <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/tag/2026-11-22/</loc>
+    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-11-27/</loc>
