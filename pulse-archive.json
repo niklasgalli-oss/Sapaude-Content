@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-11-28-ai-shoppers-buy-more",
+    "date": "2026-11-28T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "AI shoppers buy more often",
+    "hook": "Shoppers who clicked through to US retail sites from AI chat services bought far more often on Black Friday than other visitors. According to Adobe's final figures, they converted 68% better, and that traffic doubled from a year earlier.",
+    "de": {
+      "headline": "Vom Chat in den Warenkorb",
+      "hook": "Wer am Black Friday über einen KI-Chat in einen US-Onlineshop kam, hat deutlich häufiger gekauft als andere Besucher. Laut Adobes finalen Zahlen lag ihre Conversion-Rate um 68 Prozent höher, und der Traffic aus KI-Quellen verdoppelte sich."
+    }
+  },
+  {
     "id": "pulse-2026-11-28-claude-sabotage-claims",
     "date": "2026-11-28T02:45:41.000Z",
     "tag": "Autonomous Agent",
