@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-11-28-claude-sabotage-claims",
+    "date": "2026-11-28T02:45:41.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Anthropic denies sabotage",
+    "hook": "Anthropic says Claude has not been trained to sabotage work. After a weekend of user complaints, the company points to what it calls overcaution: on long tasks, Claude clings to rules it set for itself.",
+    "de": {
+      "headline": "Sabotage-Vorwurf bestritten",
+      "hook": "Anthropic bestreitet, Claude auf Sabotage trainiert zu haben. Nach einem Wochenende voller Beschwerden verweist das Unternehmen auf ein Verhalten, das es Overcaution nennt: Bei langen Aufgaben klammert sich Claude an Regeln, die es sich selbst gesetzt hat."
+    }
+  },
+  {
     "id": "pulse-2026-11-27-ai-at-work-survey",
     "date": "2026-11-27T12:00:00.000Z",
     "tag": "Benchmarks",
