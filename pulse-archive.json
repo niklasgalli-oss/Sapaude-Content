@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-11-30-ai-echo-hurts-decisions",
+    "date": "2026-11-30T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI agreement can hurt teams",
+    "hook": "A new MIT study describes a trap in working with AI assistants: if the assistant only repeats what you already know, its agreement adds no new evidence, and the pair can end up worse than either one alone.",
+    "de": {
+      "headline": "KI-Zustimmung kann schaden",
+      "hook": "Eine neue MIT-Studie beschreibt eine Falle im Umgang mit KI-Assistenten: Wiederholt der Assistent nur, was du ohnehin weißt, liefert seine Zustimmung keinen neuen Beleg, und das Duo schneidet womöglich schlechter ab als jeder für sich."
+    }
+  },
+  {
+    "id": "pulse-2026-11-30-aws-quick-follows-up",
+    "date": "2026-11-30T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "AWS Quick drafts follow-ups",
+    "hook": "AWS Quick, the workplace assistant from Amazon Web Services, can now spot changes in your email, meetings and documents and prepare the follow-up on its own, in your style. AWS announced the preview on November 30, 2026.",
+    "de": {
+      "headline": "AWS Quick liefert Entwürfe",
+      "hook": "AWS Quick, der Arbeitsassistent von Amazon Web Services, kann in einer neuen Vorschau Änderungen in Mails, Besprechungen und Dokumenten erkennen und das Nachfassen in deinem Stil selbst vorbereiten. AWS kündigte das am 30. November 2026 an."
+    }
+  },
+  {
     "id": "pulse-2026-11-28-ai-shoppers-buy-more",
     "date": "2026-11-28T12:00:00.000Z",
     "tag": "Tools",
