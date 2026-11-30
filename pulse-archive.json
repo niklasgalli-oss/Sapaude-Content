@@ -11,6 +11,17 @@
     }
   },
   {
+    "id": "pulse-2026-11-28-ai-reviewer-missed-attack",
+    "date": "2026-11-28T10:15:23.804Z",
+    "tag": "Tools",
+    "headline": "AI review missed data theft",
+    "hook": "The attacker who broke into Todoist submitted pull requests containing \"extreme data-exfiltration code\", and the company's internal AI code reviewer reviewed them like completely normal changes. CEO Amir Salihefendić made that public on X on November 28.",
+    "de": {
+      "headline": "KI-Prüfer übersah Datenklau",
+      "hook": "Der Angreifer, der kürzlich bei Todoist eingedrungen ist, hat Pull Requests mit „extremem Code zur Datenexfiltration“ eingereicht. Der hauseigene KI-Code-Reviewer prüfte sie wie ganz normale Änderungen. Das hat Todoist-Chef Amir Salihefendić am 28. November auf X öffentlich gemacht."
+    }
+  },
+  {
     "id": "pulse-2026-11-28-claude-sabotage-claims",
     "date": "2026-11-28T02:45:41.000Z",
     "tag": "Autonomous Agent",
