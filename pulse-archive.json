@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-11-30-claude-tests-quantum-safe-crypto",
+    "date": "2026-11-30T23:01:32.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI probes quantum-safe math",
+    "hook": "Unreleased Claude models found a theoretical quantum attack on the math behind two post-quantum encryption standards, Anthropic says. The company and outside cryptographers see no practical threat today.",
+    "de": {
+      "headline": "Claude testet Quantenschutz",
+      "hook": "Unveröffentlichte Claude-Modelle haben laut Anthropic einen theoretischen Quantenangriff auf die Mathematik hinter zwei Post-Quanten-Standards gefunden. Eine praktische Gefahr sehen weder das Unternehmen noch externe Kryptografen."
+    }
+  },
+  {
     "id": "pulse-2026-11-30-claude-projects-for-teams",
     "date": "2026-11-30T21:08:42.000Z",
     "tag": "Tools",
@@ -52,6 +63,17 @@
     "de": {
       "headline": "Berater legt EU-KI-Plan vor",
       "hook": "Der Sonderbeauftragte der EU für industrielle KI hat Ursula von der Leyen eine Blaupause mit zehn Vorschlägen übergeben. Es ist ein Rat, kein Gesetz."
+    }
+  },
+  {
+    "id": "pulse-2026-11-30-search-history-no-ai-training",
+    "date": "2026-11-30T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Search history, no training",
+    "hook": "Google will let you keep your search history and still opt future Search, Maps and Shopping activity out of AI training. The setting rolls out globally over the coming months.",
+    "de": {
+      "headline": "Suchen ohne KI-Training",
+      "hook": "Google trennt den Suchverlauf vom KI-Training: Wer den Verlauf behält, kann künftige Aktivität in Suche, Maps und Shopping trotzdem aus dem Training nehmen. Die Einstellung kommt in den nächsten Monaten weltweit."
     }
   },
   {
