@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-01-ai-predicts-drug-effects",
+    "date": "2026-12-01T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "AI predicts how cells react",
+    "hook": "Google DeepMind has released CellGemma, an open model that predicts how human cells respond to drugs and gene edits. In a lab test with academic partners, it pointed to drugs that made resistant tumor cells vulnerable to CAR T therapy.",
+    "de": {
+      "headline": "KI sagt Zellreaktion voraus",
+      "hook": "Google DeepMind hat CellGemma veröffentlicht, ein offenes Modell, das vorhersagt, wie menschliche Zellen auf Wirkstoffe und Genveränderungen reagieren. In einem Labortest mit akademischen Partnern half es, Medikamente zu finden, die resistente Tumorzellen für eine CAR-T-Therapie angreifbar machten."
+    }
+  },
+  {
+    "id": "pulse-2026-12-01-eu-hosted-ai-at-hetzner",
+    "date": "2026-12-01T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "AI models hosted in Europe",
+    "hook": "Hetzner has launched a paid API for four models with open weights. The German hosting company says they run only in its EU data centers and that it stores neither prompts nor answers.",
+    "de": {
+      "headline": "Hetzner hostet KI in Europa",
+      "hook": "Hetzner bietet vier Modelle mit Open Weights jetzt als kostenpflichtige API an. Laut dem Hosting-Anbieter laufen sie nur in seinen EU-Rechenzentren, Prompts und Antworten speichert er nicht."
+    }
+  },
+  {
     "id": "pulse-2026-11-30-claude-tests-quantum-safe-crypto",
     "date": "2026-11-30T23:01:32.000Z",
     "tag": "Benchmarks",

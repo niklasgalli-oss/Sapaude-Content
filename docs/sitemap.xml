@@ -77,6 +77,14 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-01-eu-hosted-ai-at-hetzner/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-01-ai-predicts-drug-effects/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-11-30-claude-tests-quantum-safe-crypto/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
@@ -117,14 +125,6 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-11-27-ai-at-work-survey/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/2026-11-27-openai-countersues-apple/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-01/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -151,6 +151,14 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-11-25/</loc>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-01-eu-hosted-ai-at-hetzner/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-01-ai-predicts-drug-effects/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-30-claude-tests-quantum-safe-crypto/</loc>
@@ -193,14 +201,6 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/en/briefing/2026-11-27-ai-at-work-survey/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-11-27-openai-countersues-apple/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-01/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -441,7 +441,15 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-11-27-ai-at-work-survey/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-11-27-local-ai-agent-app/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-11-27-openai-countersues-apple/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
@@ -514,7 +522,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -725,7 +733,15 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-11-27-ai-at-work-survey/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/2026-11-27-local-ai-agent-app/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-11-27-openai-countersues-apple/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
@@ -795,6 +811,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-24/</loc>
     <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-12-01/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-11-30/</loc>
@@ -1030,7 +1050,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-12-01/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-11-30/</loc>
@@ -1266,7 +1290,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>
