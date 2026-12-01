@@ -1,7 +1,125 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T04:49:25+01:00",
+  "updatedAt": "2026-12-01T04:43:36+01:00",
   "days": [
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "id": "2026-12-01-codex-cloud-gets-browser",
+          "headline": "Codex can now use a browser and desktop in the cloud",
+          "summary": "OpenAI's coding agent can now open a browser and a virtual desktop in Codex Cloud to build features, test apps and reproduce bugs. Users can watch, take over or connect via SSH.",
+          "source": {
+            "name": "ORIENS",
+            "url": "https://ai-oriens.com/en/news/openai-codex-cloud-browser-desktop/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Codex bedient in der Cloud jetzt Browser und Desktop",
+              "summary": "Der Coding Agent von OpenAI kann in Codex Cloud nun Browser und virtuellen Desktop nutzen, um Features zu bauen, Apps zu testen und Bugs nachzustellen. Nutzer können zusehen, übernehmen oder per SSH zugreifen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-01-claude-projects-for-teams",
+          "headline": "Claude projects now run parallel threads for teams",
+          "summary": "Anthropic brings its redesigned projects to Team and Enterprise plans in beta. A coordinator chat splits each request into threads that run in parallel and build on earlier decisions.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Claude-Projekte arbeiten jetzt auch im Team parallel",
+              "summary": "Anthropic bringt die neuen Projects als Beta in die Team- und Enterprise-Pläne. Ein Coordinator-Chat verteilt jede Anfrage auf parallele Threads, die auf früheren Entscheidungen aufbauen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-01-anthropic-delays-next-model",
+          "headline": "Anthropic delays its next frontier model",
+          "summary": "CEO Dario Amodei says the extra time goes to securing model weights and to alignment, not to any incident. His essay also proposes five principles for AI laws, such as mandatory outside testing.",
+          "source": {
+            "name": "Dario Amodei",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          },
+          "tag": "Framework",
+          "pulseId": "pulse-2026-11-30-anthropic-delays-next-model",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic verschiebt sein nächstes Frontier-Modell",
+              "summary": "CEO Dario Amodei begründet die Pause mit besserem Schutz der Model Weights und mehr Alignment, nicht mit einem Vorfall. Im Essay schlägt er zudem fünf Grundsätze für KI-Gesetze vor, etwa Pflichttests durch Dritte."
+            }
+          }
+        },
+        {
+          "id": "2026-12-01-eu-envoy-industrial-ai-plan",
+          "headline": "EU envoy presents a blueprint for industrial AI",
+          "summary": "Siemens chairman Jim Hagemann Snabe handed the Commission his industrial AI report, calling for simpler rules, faster certification and more investment. These are recommendations, not law.",
+          "source": {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/30/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-envoy"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "EU-Sonderbeauftragter legt Plan für industrielle KI vor",
+              "summary": "Siemens-Aufsichtsratschef Jim Hagemann Snabe hat der EU-Kommission seinen Bericht übergeben. Er fordert einfachere Regeln, schnellere Zertifizierung und mehr Investitionen. Es sind Empfehlungen, kein Gesetz."
+            }
+          }
+        },
+        {
+          "id": "2026-12-01-nvidia-israel-ai-factories",
+          "headline": "Nvidia plans over 200,000 GPUs for Israel by 2030",
+          "summary": "Partners including Crusoe and Nebius will build AI factories with Blackwell and Rubin GPUs in phases through 2030, for local startups, companies and researchers.",
+          "source": {
+            "name": "NVIDIA",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Nvidia plant über 200.000 GPUs für Israel bis 2030",
+              "summary": "Partner wie Crusoe und Nebius bauen dort schrittweise bis 2030 AI Factories mit Blackwell- und Rubin-GPUs auf, für Start-ups, Unternehmen und Forschung im Land."
+            }
+          }
+        },
+        {
+          "id": "2026-12-01-nuvacore-raises-for-cpus",
+          "headline": "Ex-Apple chip team's Nuvacore raises over $200 million",
+          "summary": "The CPU startup from the Nuvia founders is valued above $2.2 billion in a Coatue-led round. It bets that AI agents will need efficient CPUs, but its chip is still early in design.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Nuvacore sammelt über 200 Mio. Dollar für neue CPUs",
+              "summary": "Das CPU-Start-up der Nuvia-Gründer wird in der von Coatue geführten Runde mit über 2,2 Mrd. Dollar bewertet. Es setzt darauf, dass AI Agents effiziente CPUs brauchen; der Chip ist noch früh im Design."
+            }
+          }
+        },
+        {
+          "id": "2026-12-01-amazon-to-sell-trainium",
+          "headline": "Report: Amazon will sell Trainium chips to outside firms",
+          "summary": "According to Bloomberg, Amazon plans to ship turnkey Trainium systems to customers' own data centers from late 2027. Until now the chips are only rented out through AWS.",
+          "source": {
+            "name": "Quartz",
+            "url": "https://qz.com/amazon-ai-chips-sales-outside-companies-nvidia-113026"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: Amazon will Trainium-Chips direkt verkaufen",
+              "summary": "Laut Bloomberg will Amazon ab Ende 2027 fertige Trainium-Systeme in die Rechenzentren von Kunden liefern. Bisher vermietet Amazon die Chips nur über AWS."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [
@@ -735,141 +853,6 @@
             "de": {
               "headline": "Nvidia holt Jensen Huang als CEO zurück",
               "summary": "Das Nvidia-Board hat Huang am 23. November einstimmig wieder als CEO und Board-Mitglied eingesetzt, nach Rückmeldungen hochrangiger US-Regierungsvertreter. Interims-CEO Colette Kress bleibt CFO."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "items": [
-        {
-          "id": "2026-11-24-gpt-6-2-reaches-chatgpt-chat-tab",
-          "headline": "GPT-6.2 now powers the ChatGPT chat tab",
-          "summary": "OpenAI is rolling out a chat-tuned GPT-6.2 to Plus, Pro, Business and Enterprise users. In OpenAI's own tests it reads images better (71.7% vs 47.4%) and follows hard instructions more reliably.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "GPT-6.2 läuft jetzt im Chat-Tab von ChatGPT",
-              "summary": "OpenAI verteilt eine für den Chat optimierte Version von GPT-6.2 an Plus, Pro, Business und Enterprise. Laut eigenen Tests versteht sie Bilder deutlich besser (71,7 statt 47,4 Prozent) und hält sich öfter an komplexe Anweisungen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-24-claude-ship-reviews-and-approves-prs",
-          "headline": "Claude Ship reviews, fixes and approves pull requests",
-          "summary": "Anthropic launched Claude Ship in beta for Team and Enterprise plans. Agents keep pull requests green and approve routine changes if a policy file in the repo allows it.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/resources/articles/introducing-claude-ship"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Claude Ship prüft, repariert und genehmigt Pull Requests",
-              "summary": "Anthropic startet Claude Ship als Beta für Team- und Enterprise-Pläne. Agents beheben fehlschlagende Checks und genehmigen Routineänderungen, sofern eine Policy-Datei im Repo das erlaubt."
-            }
-          }
-        },
-        {
-          "id": "2026-11-24-claude-merges-skills-and-connectors",
-          "headline": "Claude puts skills and connectors on one Plugins page",
-          "summary": "In Claude, Customize becomes Plugins: skills, connectors and plugins now live on one page with filters and categories. Free, Pro, Max and Ultra have it now, Team plans follow from November 30.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Claude bündelt Skills und Connectors unter Plugins",
-              "summary": "Aus „Customize“ wird in Claude „Plugins“: Skills, Connectors und Plugins liegen jetzt auf einer Seite mit Filtern und Kategorien. Free, Pro, Max und Ultra haben das schon, Team-Pläne folgen ab 30. November."
-            }
-          }
-        },
-        {
-          "id": "2026-11-24-gemini-agents-speed-up-quantum-algorithms",
-          "headline": "Gemini agents find cheaper quantum algorithms",
-          "summary": "Google DeepMind used teams of Gemini 4 agents to optimize quantum circuits for fusion, chemistry and enzyme simulations. Each result was proven in Lean, and the code is open source.",
-          "source": {
-            "name": "Google DeepMind",
-            "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-          },
-          "tag": "Autonomous Agent",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Gemini-Agents finden effizientere Quantenalgorithmen",
-              "summary": "Google DeepMind ließ Teams aus Gemini-4-Agents Quantenschaltungen für Simulationen in Fusion, Chemie und Enzymforschung optimieren. Jedes Ergebnis ist in Lean formal bewiesen, der Code ist Open Source."
-            }
-          }
-        },
-        {
-          "id": "2026-11-24-gemini-api-adds-file-slicing",
-          "headline": "Gemini API now reads only the parts of a file you need",
-          "summary": "Developers can tell the Gemini API to load just certain pages, sheet ranges or media segments of a file. That cuts token costs for large PDFs, spreadsheets, audio and video.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Gemini API lädt nur noch benötigte Dateiteile",
-              "summary": "Entwickler können der Gemini API jetzt vorgeben, nur bestimmte Seiten, Tabellenbereiche oder Abschnitte aus Audio und Video zu laden. Das senkt die Token-Kosten bei großen Dateien."
-            }
-          }
-        },
-        {
-          "id": "2026-11-24-aleph-alpha-releases-kolibri-1-1",
-          "headline": "Aleph Alpha releases faster open model Kolibri 1.1",
-          "summary": "The German company's English-German model is open weights under Apache 2.0. It needs 3.4 times less GPU time per task than version 1.0 and scores higher overall.",
-          "source": {
-            "name": "Aleph Alpha",
-            "url": "https://aleph-alpha.com/en/blog/kolibri-1-1/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Aleph Alpha veröffentlicht schnelleres Kolibri 1.1",
-              "summary": "Das englisch-deutsche Modell aus Heidelberg ist als Open-Weights-Modell unter Apache 2.0 verfügbar. Es braucht pro Aufgabe 3,4-mal weniger GPU-Zeit als Version 1.0 und schneidet insgesamt besser ab."
-            }
-          }
-        },
-        {
-          "id": "2026-11-24-sierra-raises-at-30-billion",
-          "headline": "Sierra raises $1.75 billion for customer service agents",
-          "summary": "Bret Taylor's startup Sierra builds AI agents for customer service. The new round, led by Greenoaks and Lightspeed, values it at $30 billion.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Sierra sammelt 1,75 Milliarden Dollar ein",
-              "summary": "Das Start-up von Bret Taylor entwickelt AI Agents für den Kundenservice. Die Runde unter Führung von Greenoaks und Lightspeed bewertet Sierra mit 30 Milliarden Dollar."
-            }
-          }
-        },
-        {
-          "id": "2026-11-24-openai-and-cisco-launch-shirudo",
-          "headline": "OpenAI and Cisco release open-source shield Shirudo",
-          "summary": "Shirudo is an open-source runtime that protects running Linux systems against exploits before a patch is installed. It uses AI agents and eBPF and needs no restart.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/introducing-shirudo"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI und Cisco starten Open-Source-Schutz Shirudo",
-              "summary": "Shirudo ist eine Open-Source-Runtime, die laufende Linux-Systeme vor Exploits schützt, bevor ein Patch eingespielt ist. Sie nutzt AI Agents und eBPF und kommt ohne Neustart aus."
             }
           }
         }
