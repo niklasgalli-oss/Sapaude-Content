@@ -1,7 +1,141 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T04:43:36+01:00",
+  "updatedAt": "2026-12-02T04:42:49+01:00",
   "days": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "id": "2026-12-02-amazon-releases-ergo",
+          "headline": "Amazon releases Ergo as a free open-weights model",
+          "summary": "Amazon's first open-weights model targets coding and agent work. It has 1.1 trillion parameters, 55 billion active per token and a 1M-token context window, and may be used commercially for free.",
+          "source": {
+            "name": "Amazon",
+            "url": "https://www.aboutamazon.com/amazon-ergo"
+          },
+          "tag": "Model Release",
+          "priority": "breaking",
+          "i18n": {
+            "de": {
+              "headline": "Amazon veröffentlicht Ergo als offenes Modell",
+              "summary": "Amazons erstes Open-Weights-Modell ist auf Coding und Agenten-Aufgaben ausgelegt. Es hat 1,1 Billionen Parameter, davon 55 Milliarden aktiv pro Token, und ein Context Window von 1 Mio. Tokens. Kommerzielle Nutzung ist kostenlos."
+            }
+          }
+        },
+        {
+          "id": "2026-12-02-cursor-becomes-grok-build",
+          "headline": "Cursor is now called Grok Build",
+          "summary": "SpaceXSI is merging Cursor and its own coding tools under the Grok Build name. The editor, existing agent sessions and third-party models keep working; a rebuilt agents window starts as a public beta.",
+          "source": {
+            "name": "Grok",
+            "url": "https://grok.com/news/cursor-is-now-grok-build"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Cursor heißt jetzt Grok Build",
+              "summary": "SpaceXSI führt Cursor und die eigenen Coding-Tools unter dem Namen Grok Build zusammen. Editor, laufende Agent-Sessions und Modelle anderer Anbieter bleiben nutzbar; ein neu gebautes Agents Window startet als Public Beta."
+            }
+          }
+        },
+        {
+          "id": "2026-12-02-nvidia-announces-nemotron-4",
+          "headline": "Nvidia announces Nemotron 4 open models for agents",
+          "summary": "At GTC in Washington, Nvidia said Nemotron 4 Super will arrive in early 2027 and aims to generate tokens five times faster for agent tasks. It also showed open models for robotics, health and self-driving.",
+          "source": {
+            "name": "NVIDIA",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Nvidia kündigt offene Nemotron-4-Modelle an",
+              "summary": "Auf der GTC in Washington kündigte Nvidia Nemotron 4 Super für Anfang 2027 an; es soll Tokens für Agenten-Aufgaben fünfmal schneller erzeugen. Dazu kamen offene Modelle für Robotik, Medizin und autonomes Fahren."
+            }
+          }
+        },
+        {
+          "id": "2026-12-02-nvidia-plans-orbital-compute",
+          "headline": "Nvidia and SpaceX plan AI computers in orbit",
+          "summary": "Nvidia presented Kyber Galaxy, hardware for AI data centers on solar-powered satellites built with SpaceX. They would answer AI requests from Earth and analyze Earth observation data.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Nvidia-und-SpaceX-planen-Hardware-fuer-KI-Rechenzentren-im-All-11544907.html"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Nvidia und SpaceX planen KI-Rechner im Orbit",
+              "summary": "Nvidia stellte mit Kyber Galaxy Hardware für KI-Rechenzentren auf solarbetriebenen Satelliten vor, entwickelt mit SpaceX. Sie sollen KI-Anfragen von der Erde bearbeiten und Erdbeobachtungsdaten auswerten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-02-openai-wants-limits-on-superintelligence",
+          "headline": "OpenAI calls for limits on superintelligence",
+          "summary": "On ChatGPT's fourth birthday, OpenAI published principles saying people must stay in control. It proposes shared industry limits on how far AI may outpace humans, to be relaxed as safety improves.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI fordert Grenzen für Superintelligenz",
+              "summary": "Zum vierten Geburtstag von ChatGPT veröffentlichte OpenAI Grundsätze, nach denen Menschen die Kontrolle behalten sollen. Vorgeschlagen werden gemeinsame Grenzen dafür, wie weit KI den Menschen überlegen sein darf."
+            }
+          }
+        },
+        {
+          "id": "2026-12-02-gemini-2-5-calls-rerouted",
+          "headline": "Old Gemini 2.5 API calls now go to newer models",
+          "summary": "Since December 1, requests to gemini-2.5-pro are routed to Gemini 3.8 Flash and gemini-2.5-flash to Gemini 3.5 Flash-Lite, billed at the new rates. Google advises updating model names.",
+          "source": {
+            "name": "Google AI Studio",
+            "url": "https://aistudio.google.com/docs/changelog"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Gemini-2.5-Aufrufe landen jetzt bei neuen Modellen",
+              "summary": "Seit 1. Dezember leitet die Gemini API Anfragen an gemini-2.5-pro auf Gemini 3.8 Flash und gemini-2.5-flash auf Gemini 3.5 Flash-Lite um, zu deren Preisen. Google rät, die Modellnamen anzupassen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-02-siri-ai-cites-news-partners",
+          "headline": "Siri AI gets news from publisher partners",
+          "summary": "Apple signed deals with outlets including AP, BBC, CNN and The Guardian so Siri AI can use their reporting in answers. Responses link to the sources so users can read on.",
+          "source": {
+            "name": "Apple",
+            "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Siri AI nutzt Inhalte von Partner-Medien",
+              "summary": "Apple hat Verträge mit Medien wie AP, BBC, CNN und The Guardian geschlossen, damit Siri AI deren Berichte in Antworten einbeziehen kann. Die Antworten verlinken auf die Quellen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-02-parents-sue-over-gemini-in-schools",
+          "headline": "US parents sue Google over Gemini in schools",
+          "summary": "Parents filed a proposed class action in a Texas federal court asking that Gemini be removed from school Chromebooks and tools. The case has just been filed; no court has ruled on it.",
+          "source": {
+            "name": "Engadget",
+            "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "US-Eltern verklagen Google wegen Gemini an Schulen",
+              "summary": "Eltern haben vor einem Bundesgericht in Texas eine geplante Sammelklage eingereicht: Gemini soll von Schul-Chromebooks und -Tools entfernt werden. Die Klage ist frisch eingereicht, ein Gericht hat noch nicht entschieden."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "items": [
@@ -719,140 +853,6 @@
             "de": {
               "headline": "Uniklinik Leipzig gibt Klinik-KI als Open Source frei",
               "summary": "Das Universitätsklinikum Leipzig veröffentlicht Code und Dokumentation seiner Plattform AMPEL. Andere Kliniken sollen damit eigene Systeme bauen, die Behandlungsteams auf Risiken hinweisen. Die Entscheidung bleibt beim ärztlichen Team."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "items": [
-        {
-          "id": "2026-11-25-ai-proofs-for-vp-vnp",
-          "headline": "Anthropic and OpenAI post rival VP ≠ VNP proofs",
-          "summary": "Within hours of each other, both labs released AI-made proofs of Valiant's 1979 conjecture on the limits of efficient algebraic computation. Neither proof has been independently checked yet.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Mathe-Wettlauf-Anthropic-und-OpenAI-mit-fast-zeitgleichen-Beweisen-fuer-VP-VNP-11536640.html"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic und OpenAI melden Beweise für VP ≠ VNP",
-              "summary": "Beide Labore haben binnen weniger Stunden KI-erstellte Beweise für Valiants Vermutung von 1979 veröffentlicht. Es geht um Grenzen effizienter algebraischer Berechnungen. Unabhängig geprüft ist noch keiner."
-            }
-          }
-        },
-        {
-          "id": "2026-11-25-claude-artifacts-as-desktop-apps",
-          "headline": "Claude can turn artifacts into desktop apps",
-          "summary": "A new beta in Claude for Mac and Windows installs artifacts as standalone apps with their own icon and window. Each app asks for permission before it acts on your computer.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/resources/articles/install-as-app"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Claude macht Artifacts zu Desktop-Apps",
-              "summary": "Eine neue Beta in Claude für Mac und Windows installiert Artifacts als eigene Apps mit Icon und Fenster. Bevor eine App auf dem Rechner etwas tut, fragt sie um Erlaubnis."
-            }
-          }
-        },
-        {
-          "id": "2026-11-25-gpt-6-designs-proteins",
-          "headline": "GPT-6 models design proteins with reasoning alone",
-          "summary": "OpenAI says its GPT-6 models design new proteins using only reasoning and code, without specialized biology models. In lab tests with Onava, designs showed signs of binding to five targets.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "GPT-6 entwirft Proteine allein mit Reasoning",
-              "summary": "Laut OpenAI entwerfen die GPT-6-Modelle neue Proteine nur mit Reasoning und Code, ohne spezialisierte Biologie-Modelle. In Labortests mit Onava banden die Entwürfe offenbar an fünf Zielmoleküle."
-            }
-          }
-        },
-        {
-          "id": "2026-11-25-cognition-releases-swe-2-1",
-          "headline": "Cognition releases SWE-2.1 coding model for Devin",
-          "summary": "The new model behind Devin scores 50.0% on Terminal-Bench 4.1, up from 24.2% for SWE-2, by Cognition's own count. Pro, Max and Teams users get it free for two weeks.",
-          "source": {
-            "name": "Cognition",
-            "url": "https://cognition.com/blog"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Cognition bringt Coding-Modell SWE-2.1 für Devin",
-              "summary": "Das neue Modell hinter Devin kommt laut Cognition auf 50,0 % bei Terminal-Bench 4.1, SWE-2 lag bei 24,2 %. Nutzer von Pro, Max und Teams können es zwei Wochen gratis verwenden."
-            }
-          }
-        },
-        {
-          "id": "2026-11-25-midjourney-niji-8",
-          "headline": "Niji 8 keeps anime characters consistent",
-          "summary": "Midjourney's new anime model is faster and more coherent, the team says. A new edit feature puts the same character into other poses and backgrounds; switch it on with --niji 8.",
-          "source": {
-            "name": "niji・journey",
-            "url": "https://nijijourney.com/blog/niji-8"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Niji 8 hält Anime-Figuren konsistent",
-              "summary": "Midjourneys neues Anime-Modell ist laut Team schneller und stimmiger. Eine neue Edit-Funktion setzt dieselbe Figur in andere Posen und Hintergründe. Aktiviert wird es mit --niji 8."
-            }
-          }
-        },
-        {
-          "id": "2026-11-25-meta-muse-reaches-uk",
-          "headline": "Meta's Muse agent launches in the UK",
-          "summary": "Meta's personal AI agent is now open to adults in the UK via app, web and WhatsApp, with partners like Marks & Spencer and easyJet. Muse asks before it buys or sends emails.",
-          "source": {
-            "name": "Meta",
-            "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Metas Agent Muse startet in Großbritannien",
-              "summary": "Metas persönlicher AI Agent steht Erwachsenen in Großbritannien jetzt per App, Web und WhatsApp offen, mit Partnern wie Marks & Spencer und easyJet. Vor Käufen oder E-Mails fragt Muse nach."
-            }
-          }
-        },
-        {
-          "id": "2026-11-25-walmart-lets-muse-shop",
-          "headline": "Muse can now shop Walmart's Black Friday deals",
-          "summary": "Through Walmart's new Agent Gateway, Meta's Muse hands a shopping list to Walmart, which picks matching products. Customers decide what the agent is allowed to do.",
-          "source": {
-            "name": "Walmart",
-            "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Muse kauft jetzt bei Walmart ein",
-              "summary": "Über Walmarts neues Agent Gateway reicht Muse eine Einkaufsliste an Walmart weiter, das passende Produkte heraussucht. Was der Agent darf, legen die Kunden selbst fest."
-            }
-          }
-        },
-        {
-          "id": "2026-11-25-nvidia-reinstates-huang",
-          "headline": "Nvidia brings back Jensen Huang as CEO",
-          "summary": "Nvidia's board unanimously reinstated Huang as CEO and director on November 23 after input from senior US government officials. Interim CEO Colette Kress remains CFO.",
-          "source": {
-            "name": "NVIDIA",
-            "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Nvidia holt Jensen Huang als CEO zurück",
-              "summary": "Das Nvidia-Board hat Huang am 23. November einstimmig wieder als CEO und Board-Mitglied eingesetzt, nach Rückmeldungen hochrangiger US-Regierungsvertreter. Interims-CEO Colette Kress bleibt CFO."
             }
           }
         }
