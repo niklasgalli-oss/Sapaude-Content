@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-01-ai-hacks-hardened-network",
+    "date": "2026-12-01T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI solves hardened network",
+    "hook": "The UK AI Security Institute says two OpenAI models, GPT-6 Astra and GPT-6.2 Astra, solved Zero Energy, its hardest simulated company network, which has no deliberately planted way in.",
+    "de": {
+      "headline": "KI löst gehärtetes Netzwerk",
+      "hook": "Das britische AI Security Institute meldet, dass zwei OpenAI-Modelle, GPT-6 Astra und GPT-6.2 Astra, Zero Energy gelöst haben – sein bisher härtestes simuliertes Firmennetz, ohne absichtlich eingebauten Angriffsweg."
+    }
+  },
+  {
     "id": "pulse-2026-12-01-ai-predicts-drug-effects",
     "date": "2026-12-01T12:00:00.000Z",
     "tag": "Model Release",
@@ -19,6 +30,17 @@
     "de": {
       "headline": "Amazons offenes Modell Ergo",
       "hook": "Amazon hat Ergo veröffentlicht, sein erstes selbst entwickeltes Modell mit Open Weights. Es ist für lange Coding- und Agent-Aufgaben gedacht und läuft auf eigener Hardware oder über Amazon Bedrock."
+    }
+  },
+  {
+    "id": "pulse-2026-12-01-claude-on-apple-watch",
+    "date": "2026-12-01T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Claude comes to Apple Watch",
+    "hook": "Anthropic has released Claude for Apple Watch. You can hold voice conversations with Claude from your wrist, on every plan including the free one.",
+    "de": {
+      "headline": "Claude für die Apple Watch",
+      "hook": "Anthropic hat Claude for Apple Watch veröffentlicht. Man kann mit Claude per Sprache vom Handgelenk aus sprechen, in jedem Tarif, auch im kostenlosen."
     }
   },
   {
