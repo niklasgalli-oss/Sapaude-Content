@@ -11,6 +11,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-01-amazon-open-ai-model",
+    "date": "2026-12-01T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "Amazon's open AI model Ergo",
+    "hook": "Amazon has released Ergo, its first in-house model with open weights, built for long coding and agent tasks. Companies can run it on their own hardware or call it through Amazon Bedrock.",
+    "de": {
+      "headline": "Amazons offenes Modell Ergo",
+      "hook": "Amazon hat Ergo veröffentlicht, sein erstes selbst entwickeltes Modell mit Open Weights. Es ist für lange Coding- und Agent-Aufgaben gedacht und läuft auf eigener Hardware oder über Amazon Bedrock."
+    }
+  },
+  {
     "id": "pulse-2026-12-01-eu-hosted-ai-at-hetzner",
     "date": "2026-12-01T12:00:00.000Z",
     "tag": "Tools",
