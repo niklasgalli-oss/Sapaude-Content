@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-02-chatgpt-dots-reach-europe",
+    "date": "2026-12-02T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "ChatGPT's dots reach Europe",
+    "hook": "OpenAI is bringing dots, its proactive assistants in ChatGPT, to Plus users worldwide. Paid plans in the European Economic Area, the UK and Switzerland get them too.",
+    "de": {
+      "headline": "ChatGPT-Dots in Europa",
+      "hook": "OpenAI bringt Dots, seine proaktiven Assistenten in ChatGPT, weltweit in den Plus-Tarif. Auch Bezahltarife im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz bekommen sie."
+    }
+  },
+  {
+    "id": "pulse-2026-12-02-how-you-use-ai-matters",
+    "date": "2026-12-02T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI study: how, not how much",
+    "hook": "Anthropic surveyed about 2,000 Claude users on their wellbeing. Those who used AI deliberately reported higher scores, while how much they used Claude.ai showed almost no link.",
+    "de": {
+      "headline": "Studie: Wie, nicht wie viel",
+      "hook": "Anthropic hat rund 2.000 Claude-Nutzer zu ihrem Wohlbefinden befragt. Wer KI bewusst einsetzte, gab höhere Werte an; wie viel jemand Claude.ai nutzte, hing damit kaum zusammen."
+    }
+  },
+  {
     "id": "pulse-2026-12-01-ai-hacks-hardened-network",
     "date": "2026-12-01T12:00:00.000Z",
     "tag": "Benchmarks",
