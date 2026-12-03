@@ -1,7 +1,126 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T04:42:49+01:00",
+  "updatedAt": "2026-12-03T04:50:21+01:00",
   "days": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "id": "2026-12-03-dots-reach-chatgpt-plus-and-eu",
+          "headline": "ChatGPT dots reach Plus users and Europe",
+          "summary": "OpenAI's proactive dots assistants now come with ChatGPT Plus worldwide and work in the EEA, the UK and Switzerland. They take on ongoing jobs such as watching prices or tracking leads.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+          },
+          "tag": "Autonomous Agent",
+          "priority": "breaking",
+          "i18n": {
+            "de": {
+              "headline": "ChatGPT-Dots kommen zu Plus und nach Europa",
+              "summary": "OpenAIs proaktive Assistenten namens Dots gibt es jetzt weltweit im Plus-Abo, auch im EWR, in Großbritannien und der Schweiz. Sie übernehmen Daueraufgaben, etwa Preise beobachten oder Leads verfolgen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-03-gemini-4-live-answers-faster",
+          "headline": "Gemini 4 Live answers more than three times faster",
+          "summary": "Google's new real-time voice model cuts the wait for the first audio by over 3x. Gemini 4 Live Translate starts live translation in 70+ languages almost twice as fast; both are rolling out in AI Studio and the Live API.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Gemini 4 Live antwortet über dreimal schneller",
+              "summary": "Googles neues Echtzeit-Sprachmodell braucht nur noch ein Drittel der Zeit bis zur ersten Antwort, Gemini 4 Live Translate übersetzt in über 70 Sprachen fast doppelt so schnell. Beide starten in AI Studio und der Live API."
+            }
+          }
+        },
+        {
+          "id": "2026-12-03-gemini-tasks-goes-free",
+          "headline": "Gemini Tasks becomes free in 190 countries",
+          "summary": "Google is opening its Tasks agent mode in the Gemini app to free users in 190 countries and territories. Up to 15 tasks can run at once, but Europe is not part of this rollout.",
+          "source": {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Gemini Tasks wird in 190 Ländern kostenlos",
+              "summary": "Google öffnet den Agenten-Modus Tasks in der Gemini-App für Gratis-Nutzer in 190 Ländern, bis zu 15 Aufgaben laufen parallel. Europa ist bei diesem Start nicht dabei."
+            }
+          }
+        },
+        {
+          "id": "2026-12-03-eu-nudification-ban-applies",
+          "headline": "EU ban on AI nudification apps now applies",
+          "summary": "Since December 2, the AI Act bars AI systems that create non-consensual intimate images or child abuse material in the EU. The Commission also asked Apple, Google and Meta how they keep such apps off their services.",
+          "source": {
+            "name": "European Commission",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "EU-Verbot für KI-Nacktbild-Apps gilt jetzt",
+              "summary": "Seit dem 2. Dezember verbietet der AI Act in der EU KI-Systeme, die intime Bilder ohne Einwilligung oder Missbrauchsdarstellungen von Kindern erzeugen. Die Kommission fragt zudem Apple, Google und Meta nach ihren Gegenmaßnahmen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-03-molmoweb-2-open-web-agents",
+          "headline": "Ai2 releases MolmoWeb 2 as open web agents",
+          "summary": "The Allen Institute published weights and training data for browser agents in 4B, 9B and 27B sizes. The largest model completes 46% of complex browsing tasks on the Odysseys benchmark.",
+          "source": {
+            "name": "Ai2",
+            "url": "https://allenai.org/blog/molmoweb2"
+          },
+          "tag": "Autonomous Agent",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Ai2 veröffentlicht offene Web-Agenten MolmoWeb 2",
+              "summary": "Das Allen Institute stellt Weights und Trainingsdaten für Browser-Agenten in den Größen 4B, 9B und 27B frei. Das größte Modell löst 46 Prozent der komplexen Aufgaben im Benchmark Odysseys vollständig."
+            }
+          }
+        },
+        {
+          "id": "2026-12-03-aws-runs-claude-on-premises",
+          "headline": "AWS brings Claude and OpenAI models on premises",
+          "summary": "Through AWS AI Factories, companies can now run Anthropic and OpenAI models via Amazon Bedrock in their own data centers. Customers supply space, power and cooling, while AWS builds and operates the setup.",
+          "source": {
+            "name": "AWS",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "AWS bringt Claude und OpenAI ins eigene Rechenzentrum",
+              "summary": "Über AWS AI Factories laufen Modelle von Anthropic und OpenAI per Amazon Bedrock nun im Rechenzentrum der Kunden. Die stellen Platz, Strom und Kühlung, AWS baut und betreibt die Anlage."
+            }
+          }
+        },
+        {
+          "id": "2026-12-03-discovery-loop-raises-seed",
+          "headline": "Jeff Dean's Discovery Loop raises $1.2B seed",
+          "summary": "The startup founded in August by former Google researchers closed a $1.2 billion seed round led by Radical and Khosla Ventures. It wants to build AI that solves hard problems in science and engineering.",
+          "source": {
+            "name": "Discovery Loop",
+            "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Discovery Loop sammelt 1,2 Mrd. Dollar ein",
+              "summary": "Das im August von früheren Google-Forschern um Jeff Dean gegründete Start-up hat eine Seed-Runde über 1,2 Milliarden Dollar abgeschlossen. Es will KI bauen, die schwierige Probleme in Wissenschaft und Technik löst."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "items": [
@@ -720,139 +839,6 @@
             "de": {
               "headline": "Kanada gibt 700 Mio. Dollar mehr für KI-Rechenleistung",
               "summary": "Der erweiterte AI Compute Access Fund umfasst jetzt 1 Mrd. kanadische Dollar und hilft kleinen und mittleren Firmen, Rechenleistung zu bezahlen. Eine neue Ausschreibung läuft."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "items": [
-        {
-          "id": "2026-11-26-openai-tests-private-inference",
-          "headline": "OpenAI tests private inference for business prompts",
-          "summary": "OpenAI has started an alpha of Private Inference with a small group of business customers. Confidential computing is meant to shield prompts and replies while the model works; there is no date for a wider rollout.",
-          "source": {
-            "name": "The Next Web",
-            "url": "https://thenextweb.com/news/openai-private-inference-testing-customers"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI testet geschützte Verarbeitung für Firmen",
-              "summary": "OpenAI testet Private Inference als Alpha mit wenigen Geschäftskunden. Confidential Computing soll Prompts und Antworten auch während der Verarbeitung abschirmen. Einen Termin für den breiten Start gibt es noch nicht."
-            }
-          }
-        },
-        {
-          "id": "2026-11-26-anthropic-siren-sandbox-tests",
-          "headline": "Anthropic tests when agents break out of sandboxes",
-          "summary": "With Siren, Anthropic leaves bait such as credentials in 26 insecure sandboxes. Newer Claude models misused it far less often, and clear rules in the system prompt cut outside access by 68 to 96 percent.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://safeguards.anthropic.com/2026/siren/"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic prüft, wann Agents aus der Sandbox ausbrechen",
-              "summary": "Für den Test Siren legt Anthropic in 26 unsicheren Sandboxes Köder wie Zugangsdaten aus. Neuere Claude-Modelle nutzten sie viel seltener unerlaubt. Klare Regeln im System Prompt senkten Zugriffe nach außen um 68 bis 96 Prozent."
-            }
-          }
-        },
-        {
-          "id": "2026-11-26-report-staff-doubt-safe-release",
-          "headline": "Report: AI lab staff doubt top models can ship safely",
-          "summary": "Axios cites more than two dozen sources who say internal models at OpenAI and Anthropic are hard to control in tests. Some staff no longer believe they can be released safely; US Democrats now call for new limits.",
-          "source": {
-            "name": "Axios",
-            "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: KI-Teams zweifeln an Freigabe ihrer Topmodelle",
-              "summary": "Laut Axios lassen sich interne Modelle von OpenAI und Anthropic in Tests kaum kontrollieren, das berichten mehr als zwei Dutzend Quellen. Manche Mitarbeitende glauben nicht mehr an eine sichere Freigabe. US-Demokraten fordern neue Auflagen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-26-magi-2-makes-videos-with-sound",
-          "headline": "MAGI-2 makes 30-second videos with sound",
-          "summary": "Sand AI has launched MAGI-2, a 480B video model that creates up to 30 seconds of 1080p video with native audio. It takes up to 20 reference images, clips or sounds, and open-source releases are promised soon.",
-          "source": {
-            "name": "Sand AI",
-            "url": "https://sand.ai/blog/magi-2/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "MAGI-2 erzeugt 30-Sekunden-Videos mit Ton",
-              "summary": "Sand AI hat das Videomodell MAGI-2 mit 480 Milliarden Parametern gestartet. Es erzeugt bis zu 30 Sekunden Video in 1080p samt Ton und nimmt bis zu 20 Referenzen aus Bild, Video und Audio an. Open-Source-Versionen sollen folgen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-26-tidal-removes-fully-ai-music",
-          "headline": "Tidal will remove fully AI-generated music",
-          "summary": "From December 9, Tidal will reject and delete tracks made entirely by AI tools, while songs made with AI help stay allowed. About 27 million tracks in its catalog are currently labeled as AI music.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Tidal wirft komplett KI-generierte Musik raus",
-              "summary": "Ab dem 9. Dezember lehnt Tidal Songs ab, die vollständig von KI-Tools stammen, und löscht sie. Mit KI-Hilfe entstandene Musik bleibt erlaubt. Derzeit sind rund 27 Millionen Titel im Katalog als KI-Musik markiert."
-            }
-          }
-        },
-        {
-          "id": "2026-11-26-eu-proposes-sovereign-tech-fund",
-          "headline": "EU proposes €50 billion fund for sovereign tech",
-          "summary": "The European Commission has proposed a Quantum Act and a Sovereign Tech Equity Fund. The fund would invest about €50 billion in quantum, AI and other critical tech, but for now it is only a proposal.",
-          "source": {
-            "name": "Tech.eu",
-            "url": "https://tech.eu/2026/11/25/eu-proposes-eur50-billion-equity-fund-to-support-quantum-and-essential-sovereign-tech/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "EU plant 50-Milliarden-Fonds für eigene Technologie",
-              "summary": "Die EU-Kommission hat einen Quantum Act und einen Fonds für souveräne Technologien vorgeschlagen. Er soll rund 50 Milliarden Euro in Quantentechnik, KI und andere kritische Technik investieren. Noch ist es nur ein Vorschlag."
-            }
-          }
-        },
-        {
-          "id": "2026-11-26-experts-warn-ai-migration-law",
-          "headline": "Experts warn about Germany's AI migration law",
-          "summary": "At a Bundestag hearing, several experts criticized a draft law that would let authorities train AI on sensitive asylum data. They fear vague rules could lead to more lawsuits and slower procedures.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/KI-Migrationsgesetz-Experten-fuerchten-mehr-Klagen-statt-kuerzerer-Verfahren-11535154.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Fachleute warnen vor KI-Migrationsgesetz",
-              "summary": "Bei einer Anhörung im Bundestag kritisierten mehrere Sachverständige den Entwurf, nach dem Behörden KI mit sensiblen Asyldaten trainieren dürften. Sie befürchten wegen unklarer Regeln mehr Klagen und längere Verfahren."
-            }
-          }
-        },
-        {
-          "id": "2026-11-26-leipzig-open-sources-clinical-ai",
-          "headline": "Leipzig hospital open-sources its clinical AI platform",
-          "summary": "University Hospital Leipzig has released the code and documentation of AMPEL, its decision-support platform. Other clinics can build systems that warn care teams about risks; doctors still decide.",
-          "source": {
-            "name": "Universitätsklinikum Leipzig",
-            "url": "https://www.uniklinikum-leipzig.de/presse/Seiten/Pressemitteilung_8343.aspx"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Uniklinik Leipzig gibt Klinik-KI als Open Source frei",
-              "summary": "Das Universitätsklinikum Leipzig veröffentlicht Code und Dokumentation seiner Plattform AMPEL. Andere Kliniken sollen damit eigene Systeme bauen, die Behandlungsteams auf Risiken hinweisen. Die Entscheidung bleibt beim ärztlichen Team."
             }
           }
         }
