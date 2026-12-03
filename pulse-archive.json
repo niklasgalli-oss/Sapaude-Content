@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-02-claude-math-counterexample",
+    "date": "2026-12-02T18:08:15.000Z",
+    "tag": "Benchmarks",
+    "headline": "Claude's claimed math proof",
+    "hook": "Anthropic says an internal Claude model has answered one of the best-known open questions in operator theory, the invariant subspace problem, with a counterexample and a Lean proof that a computer can check.",
+    "de": {
+      "headline": "Claude beansprucht Beweis",
+      "hook": "Anthropic sagt, ein internes Claude-Modell habe eine der bekanntesten offenen Fragen der Operatortheorie beantwortet, das Problem der invarianten Unterräume, mit einem Gegenbeispiel und einem Lean-Beweis, den ein Computer prüfen kann."
+    }
+  },
+  {
     "id": "pulse-2026-12-02-ai-cant-improve-itself-yet",
     "date": "2026-12-02T12:00:00.000Z",
     "tag": "Benchmarks",
