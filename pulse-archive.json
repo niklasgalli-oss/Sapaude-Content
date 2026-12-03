@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-02-ai-cant-improve-itself-yet",
+    "date": "2026-12-02T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI improving AI? Not yet",
+    "hook": "Scale Labs has built a benchmark that asks AI agents to improve real AI research. The best of 13 models closed 29.7 percent of the gap, and Scale says recursive self-improvement isn't here yet.",
+    "de": {
+      "headline": "KI verbessert KI? Noch nicht",
+      "hook": "Scale Labs hat einen Benchmark gebaut, bei dem KI-Agents echte KI-Forschung voranbringen sollen. Das beste von 13 Modellen schloss 29,7 Prozent der Lücke. Sich selbst verbessernde KI gebe es noch nicht, schreibt Scale."
+    }
+  },
+  {
     "id": "pulse-2026-12-02-chatgpt-dots-reach-europe",
     "date": "2026-12-02T12:00:00.000Z",
     "tag": "Autonomous Agent",
