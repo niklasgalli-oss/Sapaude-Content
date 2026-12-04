@@ -11,6 +11,28 @@
     }
   },
   {
+    "id": "pulse-2026-12-03-eu-targets-ai-scam-ads",
+    "date": "2026-12-03T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "EU faults Meta on scam ads",
+    "hook": "The European Commission has preliminarily found that Meta breached the Digital Services Act by failing to protect Facebook and Instagram users from scam ads, including ads with AI-generated celebrities who promise investment profits. Meta rejects the findings.",
+    "de": {
+      "headline": "Betrugswerbung: EU rügt Meta",
+      "hook": "Die EU-Kommission wirft Meta vorläufig einen Verstoß gegen den Digital Services Act vor: Facebook und Instagram schützten ihre Nutzer nicht ausreichend vor Betrugsanzeigen, etwa mit KI-generierten Prominenten, die Anlagegewinne versprechen. Meta weist die Vorwürfe zurück."
+    }
+  },
+  {
+    "id": "pulse-2026-12-03-tv-labels-ai-content",
+    "date": "2026-12-03T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "Broadcasters set AI labels",
+    "hook": "ARD, ZDF and the private media association VAUNET have agreed on joint guidelines for labeling AI content. A three-tier model decides whether a piece needs no label, a general notice or a label directly on the content.",
+    "de": {
+      "headline": "Sender regeln KI-Hinweise",
+      "hook": "ARD, ZDF und der Privatsenderverband VAUNET haben gemeinsame Leitlinien zur Kennzeichnung von KI-Inhalten vorgelegt. Ein dreistufiges Modell entscheidet, ob ein Beitrag keinen Hinweis, einen allgemeinen Hinweis oder eine Kennzeichnung direkt am Inhalt braucht."
+    }
+  },
+  {
     "id": "pulse-2026-12-02-claude-math-counterexample",
     "date": "2026-12-02T18:08:15.000Z",
     "tag": "Benchmarks",
@@ -41,6 +63,17 @@
     "de": {
       "headline": "KI verbessert KI? Noch nicht",
       "hook": "Scale Labs hat einen Benchmark gebaut, bei dem KI-Agents echte KI-Forschung voranbringen sollen. Das beste von 13 Modellen schloss 29,7 Prozent der Lücke. Sich selbst verbessernde KI gebe es noch nicht, schreibt Scale."
+    }
+  },
+  {
+    "id": "pulse-2026-12-02-bavaria-lets-ai-decide",
+    "date": "2026-12-02T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "Bavaria allows AI discretion",
+    "hook": "Bavaria's state parliament has passed a law that lets authorities use AI even for decisions where officials have room to judge. The head of the state chancellery cites public safety and risks to a child's welfare as examples of such decisions.",
+    "de": {
+      "headline": "Bayern erlaubt KI-Ermessen",
+      "hook": "Bayerns Landtag hat ein Gesetz beschlossen, nach dem Behörden KI auch bei Ermessensentscheidungen einsetzen dürfen. Als Beispiele nennt Staatskanzleichef Florian Herrmann Fragen der öffentlichen Sicherheit und der Kindeswohlgefährdung."
     }
   },
   {
