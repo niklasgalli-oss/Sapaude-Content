@@ -1,7 +1,142 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T04:50:21+01:00",
+  "updatedAt": "2026-12-04T04:44:52+01:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "id": "2026-12-04-qwen-4-runs-on-your-device",
+          "headline": "Qwen 4 arrives as an open model for local use",
+          "summary": "Alibaba's Qwen team released Qwen4-35B-A3B under Apache 2.0. It reads text, images and video, handles 1M tokens of context and uses only about 3.8B active parameters per token, so it can run on local hardware.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/blog/qwen4"
+          },
+          "tag": "Model Release",
+          "priority": "breaking",
+          "i18n": {
+            "de": {
+              "headline": "Qwen 4 erscheint als offenes Modell für lokale Nutzung",
+              "summary": "Alibabas Qwen-Team hat Qwen4-35B-A3B unter Apache 2.0 veröffentlicht. Das Modell versteht Text, Bilder und Video, hat 1M Token Kontext und nutzt pro Token nur rund 3,8B aktive Parameter, läuft also auch lokal."
+            }
+          }
+        },
+        {
+          "id": "2026-12-04-minimax-m4-launches",
+          "headline": "MiniMax launches M4 with open weights promised",
+          "summary": "The Shanghai lab calls M4 its most capable model: 2.74T total parameters, 66B active, multimodal and with a 1M-token context window. It starts via API; MiniMax says the weights will follow.",
+          "source": {
+            "name": "MiniMax",
+            "url": "https://www.minimax.io/blog/m4"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "MiniMax startet M4, offene Gewichte sollen folgen",
+              "summary": "Das Labor aus Shanghai nennt M4 sein bisher stärkstes Modell: 2,74 Billionen Parameter, davon 66 Milliarden aktiv, multimodal und mit 1M Token Kontext. Zum Start gibt es M4 per API, die Gewichte sollen später kommen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-04-medgemma-2-calls-medical-tools",
+          "headline": "MedGemma 2 can now call medical tools",
+          "summary": "Google Research released MedGemma 2, an open health model built on Gemma 4. It adds tool calling and grounding for clinical workflows and comes in one size for servers and one for edge devices.",
+          "source": {
+            "name": "Google Research",
+            "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "MedGemma 2 kann medizinische Tools aufrufen",
+              "summary": "Google Research hat MedGemma 2 veröffentlicht, ein offenes Gesundheitsmodell auf Basis von Gemma 4. Neu sind tool calling und grounding für klinische Abläufe, dazu je eine Größe für Server und für Edge-Geräte."
+            }
+          }
+        },
+        {
+          "id": "2026-12-04-mistral-marks-ai-output",
+          "headline": "Mistral can now mark AI output as generated",
+          "summary": "Mistral added two marking layers: a hidden watermark in generated text and signed C2PA metadata for supported files. In the API, marking is off by default and is switched on per request.",
+          "source": {
+            "name": "Mistral AI",
+            "url": "https://mistral.ai/news/content-authenticity/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Mistral kann KI-Ausgaben jetzt kennzeichnen",
+              "summary": "Mistral kennzeichnet Ausgaben auf zwei Wegen: mit einem unsichtbaren Wasserzeichen im Text und mit signierten C2PA-Metadaten bei unterstützten Dateien. In der API ist das standardmäßig aus und wird pro Anfrage aktiviert."
+            }
+          }
+        },
+        {
+          "id": "2026-12-04-claude-platform-gets-terraform",
+          "headline": "Claude Platform can now be managed with Terraform",
+          "summary": "Anthropic launched a Terraform provider in beta. Teams can define workspaces, service accounts and Claude Managed Agents resources such as agents, vaults and skills as code.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Claude Platform lässt sich jetzt per Terraform steuern",
+              "summary": "Anthropic bietet einen Terraform-Provider als Beta an. Teams können damit Workspaces, Service-Accounts und Ressourcen der Claude Managed Agents wie Agents, Vaults und Skills als Code verwalten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-04-eu-drafts-rights-assessment-template",
+          "headline": "EU drafts a template for AI rights assessments",
+          "summary": "The European Commission published a draft template for the fundamental rights impact assessment that some deployers of high-risk AI must do from December 2027. Feedback is open until January 15, 2027.",
+          "source": {
+            "name": "Addleshaw Goddard",
+            "url": "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/technology/eu-ai-act-commission-publishes-draft-fundamental-rights-impact-assessment-template/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "EU legt Vorlage für Grundrechte-Prüfung bei KI vor",
+              "summary": "Die EU-Kommission hat den Entwurf einer Vorlage für die Grundrechte-Folgenabschätzung veröffentlicht, die manche Betreiber von Hochrisiko-KI ab Dezember 2027 brauchen. Feedback ist bis 15. Januar 2027 möglich."
+            }
+          }
+        },
+        {
+          "id": "2026-12-04-cognition-valued-at-78b",
+          "headline": "Devin maker Cognition is now valued at $78B",
+          "summary": "The AI coding startup raised more than $3B, three months after a round at $48B. Cognition says its annualized revenue grew from almost $900M in September to over $1.4B.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Devin-Entwickler Cognition jetzt 78 Mrd. Dollar wert",
+              "summary": "Das KI-Coding-Startup hat über 3 Mrd. Dollar eingesammelt, drei Monate nach einer Runde bei 48 Mrd. Dollar. Laut Cognition stieg der hochgerechnete Jahresumsatz seit September von knapp 900 Mio. auf über 1,4 Mrd. Dollar."
+            }
+          }
+        },
+        {
+          "id": "2026-12-04-tech-firms-urge-quantum-safe-crypto",
+          "headline": "Nine tech firms urge a fast move to quantum-safe crypto",
+          "summary": "Anthropic, OpenAI, Google, Apple, Microsoft and four others back US guidance to switch to NIST's post-quantum algorithms as soon as possible. Organizations should plan the move now.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Neun Techfirmen drängen auf quantensichere Verschlüsselung",
+              "summary": "Anthropic, OpenAI, Google, Apple, Microsoft und vier weitere Firmen unterstützen die US-Empfehlung, möglichst bald auf die post-quantum Verfahren des NIST umzusteigen. Firmen sollen den Wechsel jetzt planen."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
@@ -704,141 +839,6 @@
             "de": {
               "headline": "Codex lädt rund 80 % weniger Daten",
               "summary": "Laut einem OpenAI-Entwickler zieht Codex etwa 80 % weniger Daten aus der Responses API, unter anderem weil der Tool-Katalog nicht mehr mehrfach zurückgeschickt wird. Ein Thread schrumpfte von 7,48 MB auf 930 KB."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "items": [
-        {
-          "id": "2026-11-27-gpt-6-2-limits-arrive-sooner",
-          "headline": "GPT-6.2 now uses up your ChatGPT limits faster",
-          "summary": "OpenAI fixed a bug that undercounted GPT-6.2 Astra and Sol usage, so limits are now reached about 40% and 25% sooner. As an apology, Go, Plus, Pro and Business users get one extra usage reset.",
-          "source": {
-            "name": "BleepingComputer",
-            "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "GPT-6.2 verbraucht ChatGPT-Limits jetzt schneller",
-              "summary": "OpenAI hat einen Fehler behoben, durch den GPT-6.2 Astra und Sol zu wenig Nutzung angerechnet bekamen. Die Limits sind jetzt etwa 40 bzw. 25 % früher erreicht. Als Ausgleich gibt es für Go, Plus, Pro und Business einen zusätzlichen Reset."
-            }
-          }
-        },
-        {
-          "id": "2026-11-27-sber-opens-gigachat-4",
-          "headline": "Sber releases GigaChat 4 as open weights",
-          "summary": "The Russian bank's new MoE model has 708B parameters, 41B of them active per token, and a one-million-token context window. Reasoning can be switched on per request.",
-          "source": {
-            "name": "Hugging Face",
-            "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Sber veröffentlicht GigaChat 4 mit Open Weights",
-              "summary": "Das neue MoE-Modell der russischen Bank hat 708 Mrd. Parameter, davon 41 Mrd. aktiv pro Token, und ein Context Window von einer Million Token. Reasoning lässt sich pro Anfrage zuschalten."
-            }
-          }
-        },
-        {
-          "id": "2026-11-27-ming-image-designs-ui-mockups",
-          "headline": "Ant Group opens an image model for UI and product design",
-          "summary": "Ming-Image-0.2-Design is a 6B model for UI drafts, product shots and images with readable text. Ant Group says it currently leads open-weight models on Artificial Analysis' text-to-image ranking.",
-          "source": {
-            "name": "Hugging Face",
-            "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Ant Group öffnet Bildmodell für UI- und Produktdesign",
-              "summary": "Ming-Image-0.2-Design ist ein 6B-Modell für UI-Entwürfe, Produktfotos und Bilder mit lesbarem Text. Laut Ant Group führt es derzeit die offenen Modelle im Text-to-Image-Ranking von Artificial Analysis an."
-            }
-          }
-        },
-        {
-          "id": "2026-11-27-riemann-proof-shrinks",
-          "headline": "Claude cuts the claimed Riemann proof by over 99%",
-          "summary": "Anthropic staff used Claude to shrink the Lean proof from about 17.4 million to roughly 113,000 lines. Lean checks pass, but mathematicians are still working to understand the proof.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Riemannsche-Vermutung-Claude-kuerzt-KI-Beweis-um-mehr-als-99-Prozent-11539145.html"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "Claude kürzt Riemann-Beweis um über 99 Prozent",
-              "summary": "Mitarbeitende von Anthropic haben den Lean-Beweis mit Claude von rund 17,4 Mio. auf etwa 113.000 Zeilen verkürzt. Formal in Lean geprüft ist er, die Fachwelt arbeitet aber noch daran, ihn zu verstehen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-27-anthropic-api-moves-to-rust",
-          "headline": "Claude helped move Anthropic's API to Rust",
-          "summary": "Anthropic rebuilt its Messages API in Rust and used live production traffic to check the new version. It now uses about 70% less CPU per request and has about 20% faster time to first token.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/research/migrating-api-to-rust"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Claude hilft beim Umzug von Anthropics API auf Rust",
-              "summary": "Anthropic hat seine Messages API in Rust neu gebaut und die neue Version mit echtem Produktionstraffic geprüft. Sie braucht pro Anfrage etwa 70 % weniger CPU, die erste Antwort kommt rund 20 % schneller."
-            }
-          }
-        },
-        {
-          "id": "2026-11-27-bsi-warns-of-agentic-attacks",
-          "headline": "German BSI warns of autonomous AI cyberattacks",
-          "summary": "Germany's cyber security agency sees a sharper threat from agentic offensive frameworks that run attacks almost on their own. Experts say small and mid-sized companies should prepare now.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Kuenstliche-Intelligenz-als-Angreifer-Eine-neue-Aera-hat-begonnen-11539545.html"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "BSI warnt vor autonomen KI-Angriffen",
-              "summary": "Das BSI sieht eine verschärfte Bedrohung durch Agentic Offensive Frameworks, die Angriffe fast selbstständig durchführen. Fachleute raten auch kleinen und mittleren Firmen, sich jetzt darauf vorzubereiten."
-            }
-          }
-        },
-        {
-          "id": "2026-11-27-us-curbs-slow-chinese-labs",
-          "headline": "Report: US curbs delay new Chinese AI models",
-          "summary": "According to Reuters and The Information, chip limits and defenses against distillation are slowing Chinese labs. GLM-5.5 could slip into 2027 and Kimi K4 to mid-2027.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Chinas-KI-Labore-unter-Druck-US-Massnahmen-bremsen-Modellentwicklung-11539653.html"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: US-Auflagen bremsen Chinas KI-Modelle",
-              "summary": "Laut Reuters und The Information verzögern Chip-Beschränkungen und Schutz gegen Distillation neue Modelle chinesischer Labore. GLM-5.5 könnte erst 2027 kommen, Kimi K4 von Moonshot Mitte 2027."
-            }
-          }
-        },
-        {
-          "id": "2026-11-27-canada-expands-compute-fund",
-          "headline": "Canada adds $700 million for AI compute",
-          "summary": "The expanded AI Compute Access Fund now totals 1 billion Canadian dollars and helps small and mid-sized firms pay for computing power. A new call for proposals is open.",
-          "source": {
-            "name": "Government of Canada",
-            "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Kanada gibt 700 Mio. Dollar mehr für KI-Rechenleistung",
-              "summary": "Der erweiterte AI Compute Access Fund umfasst jetzt 1 Mrd. kanadische Dollar und hilft kleinen und mittleren Firmen, Rechenleistung zu bezahlen. Eine neue Ausschreibung läuft."
             }
           }
         }
