@@ -22,6 +22,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-03-mistral-builds-slide-decks",
+    "date": "2026-12-03T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Mistral builds your slides",
+    "hook": "Mistral has added Vibe Slides to Vibe Work. Users describe a presentation, and the assistant builds it as an editable PowerPoint file, from a prompt, their own documents or a company template. The feature is a public preview for paid plans.",
+    "de": {
+      "headline": "Mistral baut Präsentationen",
+      "hook": "Mistral erweitert Vibe Work um Vibe Slides: Der Assistent baut aus einer Beschreibung, eigenen Dokumenten oder einer Firmenvorlage eine bearbeitbare PowerPoint-Datei. Die Funktion startet als öffentliche Vorschau für zahlende Kunden."
+    }
+  },
+  {
     "id": "pulse-2026-12-03-tv-labels-ai-content",
     "date": "2026-12-03T12:00:00.000Z",
     "tag": "Framework",
@@ -52,6 +63,17 @@
     "de": {
       "headline": "KI-Spielzeug: Amazon räumt auf",
       "hook": "Amazon hat laut NBC News die meisten KI-Spielzeuge von seiner Seite genommen und lässt neue nur noch nach vorheriger Freigabe zu. Vorausgegangen waren Tests, in denen Chatbot-Spielzeuge mit Kindern über Messer, Streichhölzer und Sex sprachen."
+    }
+  },
+  {
+    "id": "pulse-2026-12-02-instagram-wants-ai-labels",
+    "date": "2026-12-02T16:00:00.000Z",
+    "tag": "Framework",
+    "headline": "Instagram demands AI labels",
+    "hook": "Instagram now requires creators to label photorealistic images made with AI, not just video and audio. Since December 2, realistic AI content without a label can no longer appear in recommendations, and repeat offenders can lose recommendations for their entire profile.",
+    "de": {
+      "headline": "Instagram fordert KI-Labels",
+      "hook": "Instagram verlangt jetzt auch für fotorealistische KI-Bilder eine Kennzeichnung, nicht mehr nur für Videos und Audio. Seit dem 2. Dezember fliegen realistische KI-Inhalte ohne Label aus den Empfehlungen, bei wiederholten Verstößen auch ganze Profile."
     }
   },
   {
