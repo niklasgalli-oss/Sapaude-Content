@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-03-chatgpt-edits-figma-designs",
+    "date": "2026-12-03T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Figma canvas inside ChatGPT",
+    "hook": "Figma has brought its design canvas into ChatGPT. With an updated plugin, teams can open a Figma file in the chat, see each other's edits live and point ChatGPT at a single element.",
+    "de": {
+      "headline": "Figma-Canvas in ChatGPT",
+      "hook": "Figma holt seine Design-Arbeitsfläche in ChatGPT. Mit einem aktualisierten Plugin öffnen Teams eine Figma-Datei direkt im Chat, sehen Änderungen der anderen live und zeigen ChatGPT gezielt einzelne Elemente."
+    }
+  },
+  {
     "id": "pulse-2026-12-02-claude-math-counterexample",
     "date": "2026-12-02T18:08:15.000Z",
     "tag": "Benchmarks",
@@ -8,6 +19,17 @@
     "de": {
       "headline": "Claude beansprucht Beweis",
       "hook": "Anthropic sagt, ein internes Claude-Modell habe eine der bekanntesten offenen Fragen der Operatortheorie beantwortet, das Problem der invarianten Unterräume, mit einem Gegenbeispiel und einem Lean-Beweis, den ein Computer prüfen kann."
+    }
+  },
+  {
+    "id": "pulse-2026-12-02-amazon-pulls-ai-toys",
+    "date": "2026-12-02T17:58:00.000Z",
+    "tag": "Hardware",
+    "headline": "Amazon clears out AI toys",
+    "hook": "Amazon has removed most AI toys from its site, NBC News reports, and now requires sellers to get approval before listing them. The move follows tests in which chatbot toys talked to children about knives, matches and sex.",
+    "de": {
+      "headline": "KI-Spielzeug: Amazon räumt auf",
+      "hook": "Amazon hat laut NBC News die meisten KI-Spielzeuge von seiner Seite genommen und lässt neue nur noch nach vorheriger Freigabe zu. Vorausgegangen waren Tests, in denen Chatbot-Spielzeuge mit Kindern über Messer, Streichhölzer und Sex sprachen."
     }
   },
   {
