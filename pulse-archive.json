@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-04-premiere-asks-after-effects",
+    "date": "2026-12-04T20:13:00.000Z",
+    "tag": "Tools",
+    "headline": "Premiere asks After Effects",
+    "hook": "In a new beta, Premiere's AI Assistant can hand a motion-graphics job to the assistant in After Effects. After Effects builds the composition, and Premiere places it in the edit.",
+    "de": {
+      "headline": "Premiere ruft After Effects",
+      "hook": "In einer neuen Beta kann der KI-Assistent von Premiere einen Auftrag für Bewegtgrafik an den Assistenten in After Effects weitergeben. After Effects baut die Komposition, Premiere setzt sie in den Schnitt."
+    }
+  },
+  {
+    "id": "pulse-2026-12-04-pick-model-in-google-search",
+    "date": "2026-12-04T01:55:26.000Z",
+    "tag": "Tools",
+    "headline": "Pick the model in Search",
+    "hook": "Google is rolling out Gemini 4 Neon in AI Mode, the AI answer mode of Google Search. Subscribers to Google AI Pro and Ultra can now choose which Gemini 4 model writes their answer, while Hydrogen stays the default.",
+    "de": {
+      "headline": "Google-Suche mit Modellwahl",
+      "hook": "Google bringt Gemini 4 Neon in den AI Mode, den KI-Antwortmodus der Google-Suche. Wer Google AI Pro oder Ultra abonniert hat, kann jetzt wählen, welches Gemini-4-Modell die Antwort schreibt. Standard bleibt Hydrogen."
+    }
+  },
+  {
     "id": "pulse-2026-12-03-chatgpt-edits-figma-designs",
     "date": "2026-12-03T12:00:00.000Z",
     "tag": "Tools",
