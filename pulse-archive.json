@@ -22,6 +22,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-04-ten-rules-for-ai-firms",
+    "date": "2026-12-04T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "Ten AI rules, no penalties",
+    "hook": "Google DeepMind, OpenAI, Anthropic, Nvidia and others helped write ten principles for human-centred AI, launched at Buckingham Palace. They are not binding and carry no penalties.",
+    "de": {
+      "headline": "Zehn KI-Regeln ohne Strafe",
+      "hook": "Google DeepMind, OpenAI, Anthropic, Nvidia und andere haben an zehn Prinzipien für eine menschenzentrierte KI mitgearbeitet, vorgestellt im Buckingham-Palast. Bindend sind sie nicht, Sanktionen sehen sie keine vor."
+    }
+  },
+  {
     "id": "pulse-2026-12-04-pick-model-in-google-search",
     "date": "2026-12-04T01:55:26.000Z",
     "tag": "Tools",
