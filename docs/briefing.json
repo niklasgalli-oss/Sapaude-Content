@@ -1,7 +1,142 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T04:44:52+01:00",
+  "updatedAt": "2026-12-05T04:46:03+01:00",
   "days": [
+    {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "id": "2026-12-05-mistral-crashtral-predicts-crashes",
+          "headline": "Mistral's Crashtral predicts car crashes in seconds",
+          "summary": "Mistral introduced Crashtral, its first physics foundation model. It predicts within seconds how a whole vehicle deforms in a frontal impact; it is an early preview, with open weights planned for January 2027.",
+          "source": {
+            "name": "Mistral AI",
+            "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Mistrals Crashtral sagt Crashverläufe in Sekunden voraus",
+              "summary": "Mistral stellt mit Crashtral sein erstes Foundation Model für Physik vor. Es berechnet in Sekunden, wie sich ein ganzes Auto beim Frontalaufprall verformt. Noch ist es eine frühe Vorschau, offene Gewichte sollen im Januar 2027 folgen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-05-openai-claims-poincare-counterexample",
+          "headline": "OpenAI claims to have disproved a famous math conjecture",
+          "summary": "OpenAI's math repository now holds six manuscripts claiming that the smooth 4D Poincaré conjecture is false. A Lean proof for the core result is included.",
+          "source": {
+            "name": "GitHub (OpenAI)",
+            "url": "https://github.com/openai/math/blob/main/history.md"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI will berühmte Mathe-Vermutung widerlegt haben",
+              "summary": "Im Mathe-Repository von OpenAI liegen jetzt sechs Manuskripte, laut denen die glatte Poincaré-Vermutung in vier Dimensionen falsch ist. Für das Kernergebnis liegt ein Beweis in Lean bei."
+            }
+          }
+        },
+        {
+          "id": "2026-12-05-nsa-asked-labs-to-pause-crypto-research",
+          "headline": "NSA reportedly asked AI labs to pause crypto research",
+          "summary": "According to the New York Times and Financial Times, the NSA asked OpenAI and Anthropic to keep research on attacking encryption within small, sealed-off teams. None of the three has confirmed or denied this.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "NSA soll KI-Labore um Krypto-Pause gebeten haben",
+              "summary": "Laut New York Times und Financial Times bat die NSA OpenAI und Anthropic, Forschung zu Angriffen auf Verschlüsselung nur noch in abgeschotteten Teams zu betreiben. Bestätigt oder dementiert hat das bisher keine Seite."
+            }
+          }
+        },
+        {
+          "id": "2026-12-05-google-pillowfort-builds-games",
+          "headline": "Google's Pillowfort turns ideas into playable games",
+          "summary": "Google Labs launched Pillowfort, an experimental web canvas that uses Gemini 4 to build 2D and 3D browser games from prompts, sketches or remixes. It is not yet available in the EU.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Googles Pillowfort baut Spiele aus Ideen und Skizzen",
+              "summary": "Google Labs startet Pillowfort, eine experimentelle Web-Oberfläche, die mit Gemini 4 aus einem Prompt, einer Skizze oder einem Remix spielbare 2D- und 3D-Spiele erzeugt. In der EU ist das Tool noch nicht verfügbar."
+            }
+          }
+        },
+        {
+          "id": "2026-12-05-google-search-adds-gemini-4-neon",
+          "headline": "Google Search can now answer with Gemini 4 Neon",
+          "summary": "AI Pro and Ultra subscribers can now pick Gemini 4 Neon or Carbon in Search's AI Mode via the plus menu. Gemini 4 Hydrogen stays the default model.",
+          "source": {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Google-Suche antwortet jetzt auch mit Gemini 4 Neon",
+              "summary": "Wer AI Pro oder Ultra abonniert hat, kann im AI Mode der Google-Suche über das Plus-Menü jetzt Gemini 4 Neon oder Carbon wählen. Standard bleibt Gemini 4 Hydrogen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-05-ten-voluntary-ai-principles-published",
+          "headline": "Ten voluntary AI principles presented in London",
+          "summary": "The Ditchley Foundation published the Dumfries House Principles, ten non-binding rules for human-centred AI that grew out of talks convened by King Charles. They stress caution at the frontier and human accountability.",
+          "source": {
+            "name": "Ditchley Foundation",
+            "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Zehn freiwillige KI-Prinzipien in London vorgestellt",
+              "summary": "Die Ditchley Foundation hat die Dumfries House Principles veröffentlicht: zehn unverbindliche Regeln für menschenzentrierte KI, entstanden aus Gesprächen auf Einladung von König Charles. Sie betonen Vorsicht und menschliche Verantwortung."
+            }
+          }
+        },
+        {
+          "id": "2026-12-05-openai-makes-revenue-top-metric",
+          "headline": "OpenAI makes revenue its top metric ahead of IPO",
+          "summary": "In an internal memo seen by CNBC, president Greg Brockman told staff that top-line revenue will be OpenAI's most important business metric. The company is eyeing a stock market debut in 2027.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI macht Umsatz vor Börsengang zur Top-Kennzahl",
+              "summary": "In einem internen Memo, das CNBC vorliegt, nennt Präsident Greg Brockman den Umsatz die wichtigste Geschäftskennzahl von OpenAI. Das Unternehmen peilt einen Börsengang im Jahr 2027 an."
+            }
+          }
+        },
+        {
+          "id": "2026-12-05-pretrainbench-tests-agent-pretraining",
+          "headline": "New benchmark tests if agents can train models alone",
+          "summary": "PreTrainBench, from Tübingen and MATS researchers, gives AI agents 16 H100 GPUs for 24 hours to pre-train a base model from scratch. Gemini 4 Neon scored best with an average of 35.6.",
+          "source": {
+            "name": "PreTrainBench",
+            "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/"
+          },
+          "tag": "Benchmarks",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Neuer Benchmark: Können Agents allein Modelle trainieren?",
+              "summary": "Bei PreTrainBench von Forschenden aus Tübingen und MATS sollen KI-Agents mit 16 H100-GPUs in 24 Stunden ein Base Model von Grund auf trainieren. Am besten schnitt Gemini 4 Neon mit durchschnittlich 35,6 Punkten ab."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "items": [
@@ -722,123 +857,6 @@
             "de": {
               "headline": "Sakana AI plant eigenes Foundation Model Sawara",
               "summary": "Das Start-up aus Tokio beginnt diesen Monat mit der Arbeit, eine kleinere Version soll Anfang 2027 erscheinen, eine größere folgt. CEO David Ha verweist auf Bedarf in Japans Industrie und Sicherheit."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "items": [
-        {
-          "id": "2026-11-28-openai-countersues-apple",
-          "headline": "OpenAI countersues Apple over trade secrets",
-          "summary": "In a filing in California federal court, OpenAI accuses Apple of getting device plans via a rehired employee and of pressuring shared suppliers. Apple rejects the claims; no court has ruled yet.",
-          "source": {
-            "name": "Reuters",
-            "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI verklagt Apple im Gegenzug",
-              "summary": "OpenAI wirft Apple vor einem US-Bundesgericht in Kalifornien vor, über einen zurückgeholten Mitarbeiter an Gerätepläne gelangt zu sein und Zulieferer unter Druck gesetzt zu haben. Apple bestreitet das, entschieden ist nichts."
-            }
-          }
-        },
-        {
-          "id": "2026-11-28-germany-proposes-ai-output-levy",
-          "headline": "Germany proposes a levy on AI-generated content",
-          "summary": "In its response to the EU copyright consultation, the German government suggests that generative AI providers pay when their output competes with human work. The money would go to creators via collecting societies.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Bundesregierung-will-KI-Anbieter-zur-Kasse-bitten-11540057.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bund schlägt Abgabe auf KI-Inhalte vor",
-              "summary": "In ihrer Stellungnahme zur EU-Konsultation zum Urheberrecht schlägt die Bundesregierung vor, dass Anbieter generativer KI zahlen, wenn ihre Inhalte mit menschlichen Werken konkurrieren. Das Geld soll über Verwertungsgesellschaften fließen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-28-sap-weighs-ai-job-cuts",
-          "headline": "Report: SAP weighs cutting 10,000 jobs for AI",
-          "summary": "According to Bloomberg, every SAP department has to list roles that could go under its AI-first strategy, mainly in development, product support and sales. SAP did not deny the report.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/SAP-AI-First-10-000-Mitarbeiter-weniger-11539781.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: SAP erwägt Abbau von 10.000 Stellen",
-              "summary": "Laut Bloomberg sollen alle SAP-Abteilungen melden, welche Stellen im Zuge der AI-first-Strategie wegfallen können, vor allem in Entwicklung, Produktbetreuung und Vertrieb. SAP hat den Bericht nicht dementiert."
-            }
-          }
-        },
-        {
-          "id": "2026-11-28-blackwell-racks-found-in-shanghai",
-          "headline": "Report: Nvidia Blackwell racks show up in Shanghai",
-          "summary": "Bloomberg found filings by two Chinese firms that list GB300 and GB200 server racks at a Shanghai data center project. These systems need a US export license for China, and how they got there is unclear.",
-          "source": {
-            "name": "Engadget",
-            "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: Nvidia-Blackwell-Racks in Shanghai entdeckt",
-              "summary": "Bloomberg fand Unterlagen zweier chinesischer Firmen, die GB300- und GB200-Server-Racks in einem Rechenzentrumsprojekt in Shanghai nennen. Für China brauchen solche Systeme eine US-Exportlizenz; wie sie dorthin kamen, ist offen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-28-nvidia-pauses-southeast-asia-servers",
-          "headline": "Nvidia pauses server shipments to Southeast Asia",
-          "summary": "After a new US export rule, Nvidia told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia, the FT reports. How long the pause lasts is unclear.",
-          "source": {
-            "name": "DCD",
-            "url": "https://www.datacenterdynamics.com/en/news/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-in-wake-of-new-dept-of-commerce-export-rule-report/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Nvidia stoppt Serverlieferungen nach Südostasien",
-              "summary": "Nach einer neuen US-Exportregel hat Nvidia Partner wie Dell und Supermicro angewiesen, keine Server mehr nach Malaysia, Singapur, Thailand und Indonesien zu liefern, berichtet die FT. Wie lange der Stopp gilt, ist offen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-28-liquid-d1-3-ultra-tops-decision-index",
-          "headline": "Liquid AI's d1.3-ultra tops a decision benchmark",
-          "summary": "Liquid AI released d1.3-ultra. It shares first place on the Artificial Analysis Decision Index with a score of 76 and costs roughly 60% less per million tasks than the model it ties with.",
-          "source": {
-            "name": "Artificial Analysis",
-            "url": "https://artificialanalysis.ai/decision-models/d1-3-ultra"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Liquid AI führt Decision-Index mit d1.3-ultra an",
-              "summary": "Liquid AI hat d1.3-ultra veröffentlicht. Das Modell teilt sich mit 76 Punkten Platz eins im Decision Index von Artificial Analysis und kostet pro Million Aufgaben rund 60 % weniger als das gleichauf liegende Modell."
-            }
-          }
-        },
-        {
-          "id": "2026-11-28-codex-pulls-less-data",
-          "headline": "Codex now downloads about 80% less data",
-          "summary": "An OpenAI engineer says Codex pulls roughly 80% less data from the Responses API, partly because the tool catalog is no longer sent back several times. One thread shrank from 7.48 MB to 930 KB.",
-          "source": {
-            "name": "X",
-            "url": "https://x.com/charliermarsh/status/2126381983945400542"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Codex lädt rund 80 % weniger Daten",
-              "summary": "Laut einem OpenAI-Entwickler zieht Codex etwa 80 % weniger Daten aus der Responses API, unter anderem weil der Tool-Katalog nicht mehr mehrfach zurückgeschickt wird. Ein Thread schrumpfte von 7,48 MB auf 930 KB."
             }
           }
         }
