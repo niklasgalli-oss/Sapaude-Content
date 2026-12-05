@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-04-youtube-ai-music-rules",
+    "date": "2026-12-04T21:40:00.000Z",
+    "tag": "Framework",
+    "headline": "AI-only songs lose fan money",
+    "hook": "YouTube is rolling out a change that excludes fully AI-generated tracks from subscription payouts. It is also launching a tool that scans the platform for AI clones of participating artists' singing voices.",
+    "de": {
+      "headline": "Reine KI-Songs ohne Abo-Geld",
+      "hook": "YouTube nimmt vollständig KI-generierte Tracks aus der Abo-Ausschüttung. Außerdem startet ein Tool, das die Plattform nach KI-Klonen der Singstimmen teilnehmender Künstler durchsucht."
+    }
+  },
+  {
     "id": "pulse-2026-12-04-premiere-asks-after-effects",
     "date": "2026-12-04T20:13:00.000Z",
     "tag": "Tools",
