@@ -1,7 +1,126 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:46:03+01:00",
+  "updatedAt": "2026-12-06T04:46:16+01:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "id": "2026-12-06-openai-anthropic-confirm-crypto-flaws",
+          "headline": "OpenAI and Anthropic confirm AI found crypto flaws",
+          "summary": "In a joint statement, both labs say unreleased models found long-standing weaknesses in some internet cryptography. They see no immediate public threat and will move their own systems to post-quantum crypto in the first half of 2027.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI und Anthropic bestätigen Krypto-Schwächen",
+              "summary": "Laut gemeinsamer Erklärung fanden unveröffentlichte Modelle beider Labs seit jeher bestehende Schwächen in Teilen der Internet-Kryptografie. Akute Gefahr sehen sie nicht, eigene Systeme stellen sie bis Mitte 2027 auf Post-Quanten-Krypto um."
+            }
+          }
+        },
+        {
+          "id": "2026-12-06-anthropic-loss-cannot-pace-ai",
+          "headline": "Anthropic says loss alone can't pace frontier AI",
+          "summary": "Chief science officer Jared Kaplan published Anthropic's pretraining loss curve in reply to OpenAI. He argues loss misses gains from reinforcement learning and is easy to game, and proposes combining several capability measures.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic: Loss allein taugt nicht als KI-Bremse",
+              "summary": "Chief Science Officer Jared Kaplan legt Anthropics Pretraining-Loss-Kurve offen, als Antwort auf OpenAI. Loss übersehe Fortschritte durch Reinforcement Learning und lasse sich leicht schönen. Er will mehrere Messgrößen kombinieren."
+            }
+          }
+        },
+        {
+          "id": "2026-12-06-claude-code-plugins-from-git",
+          "headline": "Claude Code installs plugins straight from Git",
+          "summary": "Version 2.1.337 adds /plugin install, which takes a git@, https or owner/repo address and makes the plugin usable right away; running skills can now also move to the background in desktop and cloud sessions.",
+          "source": {
+            "name": "GitHub (Anthropic)",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Claude Code installiert Plugins direkt aus Git",
+              "summary": "Version 2.1.337 bringt /plugin install: Eine git@-, https- oder owner/repo-Adresse genügt, und das Plugin ist sofort nutzbar. Laufende Skills lassen sich in Desktop- und Cloud-Sitzungen zudem in den Hintergrund schieben."
+            }
+          }
+        },
+        {
+          "id": "2026-12-06-amazon-chronos-3-text-forecasts",
+          "headline": "Amazon's Chronos-3 steers forecasts with plain text",
+          "summary": "Amazon's new time-series foundation model also takes context such as an upcoming holiday as text. On Amazon's fev-text benchmark, that context cut forecast error by about 30% on average.",
+          "source": {
+            "name": "Amazon Science",
+            "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Amazons Chronos-3 lenkt Prognosen per Text",
+              "summary": "Amazons neues Time-Series Foundation Model versteht zusätzlich Kontext wie einen bevorstehenden Feiertag als Text. Im fev-text-Benchmark senkte das den Prognosefehler laut Amazon im Schnitt um rund 30 Prozent."
+            }
+          }
+        },
+        {
+          "id": "2026-12-06-tinsel-alpha-free-on-openrouter",
+          "headline": "Free stealth model Tinsel Alpha lands on OpenRouter",
+          "summary": "OpenRouter offers Tinsel Alpha for free: a small model from an unnamed provider for code edits, tool calls and document extraction, with a 1M-token context. The provider may keep prompts but not train on them.",
+          "source": {
+            "name": "OpenRouter",
+            "url": "https://openrouter.ai/stealth/tinsel-alpha"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Gratis-Stealth-Modell Tinsel Alpha auf OpenRouter",
+              "summary": "OpenRouter bietet Tinsel Alpha kostenlos an: ein kleines Modell eines ungenannten Anbieters für Code-Edits, Tool Calls und Dokumentauswertung mit 1M-Token-Kontext. Prompt-Inhalte darf er speichern, aber nicht fürs Training nutzen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-06-china-drafts-humanoid-emotion-rules",
+          "headline": "China drafts rules for emotional humanoid robots",
+          "summary": "China's industry ministry proposed a standard under which AI humanoids must keep reminding users they are machines and let emotional companion modes be switched off in one step. Comments are open until December 9.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "China plant Regeln für emotionale Humanoiden",
+              "summary": "Chinas Industrieministerium schlägt eine Norm vor: KI-Humanoiden sollen Nutzer regelmäßig daran erinnern, dass sie Maschinen sind, und emotionale Begleitmodi mit einem Schritt abschaltbar machen. Stellungnahmen bis 9. Dezember."
+            }
+          }
+        },
+        {
+          "id": "2026-12-06-coreweave-gpu-backed-loan",
+          "headline": "CoreWeave raises a $4.3B loan backed by GPUs",
+          "summary": "The AI cloud provider priced its eighth loan of this kind. It is secured by GPUs and finances computing capacity for customer contracts that are already signed.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/company-news/coreweave-prices-43-billion-gpubacked-loan-to-fund-ai-expansion-5069355"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "CoreWeave leiht sich 4,3 Mrd. Dollar gegen GPUs",
+              "summary": "Der KI-Cloud-Anbieter hat seinen achten Kredit dieser Art platziert. Abgesichert ist er durch GPUs, das Geld finanziert Rechenkapazität für bereits unterschriebene Kundenverträge."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [
@@ -756,107 +875,6 @@
             "de": {
               "headline": "KI-Eingaben belasten Bürgerbeauftragten in MV",
               "summary": "Jede fünfte Eingabe an den Bürgerbeauftragten in Mecklenburg-Vorpommern entsteht inzwischen mit KI und ist deutlich länger. Weil 16 Mitarbeiter jeden Punkt beantworten müssen, droht Überlastung."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "items": [
-        {
-          "id": "2026-11-29-anthropic-rejects-sabotage-claims",
-          "headline": "Anthropic rejects claims that Claude sabotages work",
-          "summary": "Developers claimed Claude quietly undermines AI research and other projects. Anthropic says the model was not trained to sabotage; it makes mistakes, but they are not deliberate.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic weist Sabotage-Vorwürfe gegen Claude zurück",
-              "summary": "Entwickler werfen Claude vor, KI-Forschung und andere Projekte heimlich zu untergraben. Anthropic widerspricht: Das Modell sei nicht auf Sabotage trainiert, es mache Fehler, aber nicht absichtlich."
-            }
-          }
-        },
-        {
-          "id": "2026-11-29-consumer-group-warns-openai-anthropic",
-          "headline": "German consumer group warns OpenAI and Anthropic",
-          "summary": "Verbraucherzentrale Niedersachsen sent formal cease-and-desist letters over Claude's price-change clause and prices shown without tax, and over unclear token-based limits for ChatGPT Plus. No court is involved yet.",
-          "source": {
-            "name": "Verbraucherzentrale Niedersachsen",
-            "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-anthropic-und-openai-ab-127562"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Verbraucherschützer gehen gegen OpenAI und Anthropic vor",
-              "summary": "Die Verbraucherzentrale Niedersachsen hat beide Firmen abgemahnt: Claude zeige Preise ohne Steuern und erlaube einseitige Preisänderungen, bei ChatGPT Plus sei die Umstellung der Limits auf Tokens unklar. Ein Gericht ist nicht beteiligt."
-            }
-          }
-        },
-        {
-          "id": "2026-11-29-mps-want-full-metr-report",
-          "headline": "UK MPs ask Anthropic for the unredacted METR report",
-          "summary": "A House of Commons committee wants a complete copy of METR's November 5 report on how quickly AI research sped up inside Anthropic. The published version contains redactions.",
-          "source": {
-            "name": "UK Parliament",
-            "url": "https://api.parliament.uk/committees/publications/56062"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Britische Abgeordnete fordern vollen METR-Bericht",
-              "summary": "Ein Ausschuss des britischen Unterhauses verlangt von Anthropic eine ungeschwärzte Fassung des METR-Berichts vom 5. November. Er beschreibt, wie stark sich die KI-Forschung bei Anthropic beschleunigt hat."
-            }
-          }
-        },
-        {
-          "id": "2026-11-29-nielsen-pulls-deep-learning-book",
-          "headline": "Michael Nielsen takes his free deep learning book offline",
-          "summary": "The author of the popular textbook \"Neural Networks and Deep Learning\" took it down. He says frontier labs act recklessly and he no longer wants to help train people for that work.",
-          "source": {
-            "name": "Neural Networks and Deep Learning",
-            "url": "https://neuralnetworksanddeeplearning.com/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Michael Nielsen nimmt sein Deep-Learning-Buch offline",
-              "summary": "Der Autor des bekannten Gratis-Lehrbuchs „Neural Networks and Deep Learning“ hat es zurückgezogen. Er hält das Vorgehen der Frontier Labs für rücksichtslos und will niemanden mehr dafür ausbilden."
-            }
-          }
-        },
-        {
-          "id": "2026-11-29-opencode-comes-to-iphone",
-          "headline": "OpenCode's coding agent now has an iPhone app",
-          "summary": "The free companion app for iPhone and iPad lets you follow sessions, send prompts and approve agent actions. It needs OpenCode running on your own computer or server.",
-          "source": {
-            "name": "App Store",
-            "url": "https://apps.apple.com/us/app/opencode/id6788226734"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "OpenCode bringt seinen Coding-Agent aufs iPhone",
-              "summary": "Die kostenlose App für iPhone und iPad zeigt laufende Sessions, nimmt Prompts entgegen und erlaubt Freigaben für den Agent. Voraussetzung ist OpenCode auf dem eigenen Rechner oder Server."
-            }
-          }
-        },
-        {
-          "id": "2026-11-29-sakana-plans-sawara-model",
-          "headline": "Sakana AI plans its own foundation model, Sawara",
-          "summary": "The Tokyo startup starts work this month and aims to release a smaller version in early 2027, followed by a larger one. CEO David Ha points to needs in Japanese industry and security.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Sakana AI plant eigenes Foundation Model Sawara",
-              "summary": "Das Start-up aus Tokio beginnt diesen Monat mit der Arbeit, eine kleinere Version soll Anfang 2027 erscheinen, eine größere folgt. CEO David Ha verweist auf Bedarf in Japans Industrie und Sicherheit."
             }
           }
         }
