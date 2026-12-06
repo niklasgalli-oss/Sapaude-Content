@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-05-ai-made-film-hits-cinemas",
+    "date": "2026-12-05T02:05:00.000Z",
+    "tag": "Tools",
+    "headline": "AI-made film hits cinemas",
+    "hook": "Every image in \"Gods Don't Give Gifts\" was made with generative AI. CBS News calls its Los Angeles run the first major theatrical release of a fully AI feature.",
+    "de": {
+      "headline": "KI-Film läuft jetzt im Kino",
+      "hook": "Jedes Bild in „Gods Don't Give Gifts“ ist mit generativer KI entstanden. CBS News nennt den Start in Los Angeles die erste große Kinoauswertung eines vollständig KI-generierten Spielfilms."
+    }
+  },
+  {
+    "id": "pulse-2026-12-05-ai-claims-4d-sphere-disproof",
+    "date": "2026-12-05T01:03:54.000Z",
+    "tag": "Benchmarks",
+    "headline": "OpenAI claims a 4D disproof",
+    "hook": "OpenAI says an unreleased model has disproved the smooth Poincaré conjecture in four dimensions. Mathematicians have only just started checking the work.",
+    "de": {
+      "headline": "KI meldet 4D-Widerlegung",
+      "hook": "OpenAI sagt, ein unveröffentlichtes Modell habe die glatte Poincaré-Vermutung in vier Dimensionen widerlegt. Fachleute haben gerade erst mit der Prüfung begonnen."
+    }
+  },
+  {
     "id": "pulse-2026-12-04-youtube-ai-music-rules",
     "date": "2026-12-04T21:40:00.000Z",
     "tag": "Framework",
