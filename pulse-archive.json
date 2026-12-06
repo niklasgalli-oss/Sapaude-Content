@@ -22,6 +22,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-05-ai-run-shops-lose-money",
+    "date": "2026-12-05T00:57:43.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI-run shops all lost money",
+    "hook": "Andon Labs let three AI models each start five real businesses with $1,000. After 77 hours, none of the 15 had made a profit.",
+    "de": {
+      "headline": "Kein KI-Laden machte Gewinn",
+      "hook": "Andon Labs hat drei KI-Modelle je fünf echte Firmen mit 1.000 Dollar gründen lassen. Nach 77 Stunden stand keine der 15 im Plus."
+    }
+  },
+  {
     "id": "pulse-2026-12-04-youtube-ai-music-rules",
     "date": "2026-12-04T21:40:00.000Z",
     "tag": "Framework",
