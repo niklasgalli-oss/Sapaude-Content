@@ -1,7 +1,125 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T04:46:16+01:00",
+  "updatedAt": "2026-12-07T04:48:50+01:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "id": "2026-12-07-nsa-weighs-ai-crypto-curbs",
+          "headline": "NSA weighs limits on AI-driven crypto research",
+          "summary": "Per Reuters sources, the NSA is considering security clearances for AI staff doing sensitive cryptography work and a first look at major findings. Sam Altman said the government wants oversight.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "NSA erwägt Auflagen für KI-Kryptoforschung",
+              "summary": "Laut Reuters-Quellen prüft die NSA Sicherheitsfreigaben für KI-Teams in der Kryptoforschung und will wichtige Funde zuerst sehen. Sam Altman sagt, die US-Regierung strebe Aufsicht an."
+            }
+          }
+        },
+        {
+          "id": "2026-12-07-apple-mulls-agent-app-store",
+          "headline": "Apple reportedly mulls an App Store for AI agents",
+          "summary": "Bloomberg reports internal talks about bundling agents with apps, so installing an app could add its agent for Siri. It is a discussion, not an announced plan.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Apple erwägt angeblich App Store für KI-Agenten",
+              "summary": "Laut Bloomberg diskutiert Apple intern, Agents mit Apps zu bündeln: Wer eine App installiert, bekäme den passenden Agent für Siri dazu. Angekündigt ist noch nichts."
+            }
+          }
+        },
+        {
+          "id": "2026-12-07-artex-tool-linked-to-us-breaches",
+          "headline": "Open-source AI hacking tool tied to US agency breaches",
+          "summary": "US officials told the NYT that China-linked hackers likely used Artex, an agent-based pentesting tool, in breaches at the CIA, FBI and USDA. How serious the breaches were is unclear.",
+          "source": {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "KI-Hacking-Tool mit Angriffen auf US-Behörden verknüpft",
+              "summary": "Laut US-Beamten in der NYT nutzten wohl mit China verbundene Hacker das agentenbasierte Pentest-Tool Artex gegen CIA, FBI und das US-Agrarministerium. Wie schwer die Einbrüche waren, ist offen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-07-freehand-minimal-agent-harness",
+          "headline": "Microsoft's minimal harness beats Codex and Claude Code",
+          "summary": "Freehand gives frontier models one bash tool and a short prompt. The authors report higher scores than first-party harnesses at about half the cost; it has no sandbox, so run it in a container.",
+          "source": {
+            "name": "Microsoft Research",
+            "url": "https://microsoft.github.io/FreeHand/"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Microsofts schlanker Harness schlägt Codex und Claude Code",
+              "summary": "Freehand gibt Frontier-Modellen nur ein Bash-Tool und einen kurzen Prompt. Laut den Autoren schlägt es die Hersteller-Harnesses bei etwa halben Kosten. Eine Sandbox fehlt, also im Container nutzen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-07-wef-ai-job-shift-report",
+          "headline": "WEF expects 89M net new jobs by 2032, skills gap grows",
+          "summary": "The Future of Jobs Report 2027 sees 217M jobs created and 128M lost as AI reshapes work. About one in seven workers may miss the training they need.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "WEF: 89 Mio. Jobs netto bis 2032, Weiterbildung hinkt",
+              "summary": "Der Future of Jobs Report 2027 rechnet mit 217 Mio. neuen und 128 Mio. wegfallenden Stellen im KI-Wandel. Etwa jedem siebten Beschäftigten dürfte die nötige Weiterbildung fehlen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-07-juice-1-design-taste-model",
+          "headline": "Juice-1 is a model trained for design taste",
+          "summary": "MagicPath released Juice-1, a model meant to reason like a designer and turn a brief into a web page. It is available in a research preview app, via API and as a coding-agent plugin.",
+          "source": {
+            "name": "MagicPath",
+            "url": "https://tryjuice.ai/manifesto"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Juice-1 soll Design-Geschmack mitbringen",
+              "summary": "MagicPath hat Juice-1 veröffentlicht, ein Modell, das wie ein Designer abwägen und aus einem Briefing eine Webseite bauen soll. Es gibt eine Research-Preview-App, eine API und ein Plugin für Coding-Agents."
+            }
+          }
+        },
+        {
+          "id": "2026-12-07-vals-opens-valkyrie-evals",
+          "headline": "Vals AI open-sources its agent evaluation platform",
+          "summary": "Valkyrie runs agentic benchmarks at scale with sandboxes, a CLI and a Python SDK. It can be self-hosted under the AGPL-3.0 license.",
+          "source": {
+            "name": "Vals AI",
+            "url": "https://www.vals.ai/blogs/valkyrie"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "Vals AI macht Eval-Plattform Valkyrie Open Source",
+              "summary": "Valkyrie führt agentische Benchmarks in großem Stil aus, mit Sandboxes, CLI und Python-SDK. Die Plattform lässt sich unter AGPL-3.0 selbst hosten."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "items": [
@@ -757,124 +875,6 @@
             "de": {
               "headline": "Bericht: Amazon will Trainium-Chips direkt verkaufen",
               "summary": "Laut Bloomberg will Amazon ab Ende 2027 fertige Trainium-Systeme in die Rechenzentren von Kunden liefern. Bisher vermietet Amazon die Chips nur über AWS."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "items": [
-        {
-          "id": "2026-11-30-axiom-proves-extended-riemann",
-          "headline": "Axiom proves an extended Riemann hypothesis in Lean",
-          "summary": "AI math startup Axiom says its AxiomProver produced a Lean proof of the extended Riemann hypothesis for totally real fields. The proof takes three published theorems as given.",
-          "source": {
-            "name": "GitHub (Axiom)",
-            "url": "https://github.com/AxiomMath/erh-totally-real"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Axiom beweist erweiterte Riemann-Vermutung in Lean",
-              "summary": "Das KI-Mathe-Startup Axiom meldet einen Lean-Beweis der erweiterten Riemann-Vermutung für total reelle Zahlkörper. Der Beweis setzt drei veröffentlichte Theoreme als gegeben voraus."
-            }
-          }
-        },
-        {
-          "id": "2026-11-30-aws-workspaces-get-ai-agents",
-          "headline": "AWS adds an AI agent to every WorkSpace",
-          "summary": "In a preview, Amazon WorkSpaces gives each user an AI agent inside their cloud desktop. Admins choose the Bedrock models, approved tools and policies for each role.",
-          "source": {
-            "name": "AWS",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "AWS baut KI-Agenten in WorkSpaces ein",
-              "summary": "Als Preview bekommt jeder Nutzer von Amazon WorkSpaces einen KI-Agenten direkt im Cloud-Desktop. Admins legen pro Rolle fest, welche Bedrock-Modelle, Tools und Regeln gelten."
-            }
-          }
-        },
-        {
-          "id": "2026-11-30-telekom-rheinmetall-eye-palantir",
-          "headline": "Report: Telekom and Rheinmetall eye a Palantir rival",
-          "summary": "Deutsche Telekom and Rheinmetall are building an AI-based threat picture for critical infrastructure on German cloud servers. Sales are planned to start late in the first quarter.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Medienbericht-Telekom-und-Rheinmetall-wollen-Palantir-Konkurrenz-machen-11541409.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: Telekom und Rheinmetall planen Palantir-Rivalen",
-              "summary": "Telekom und Rheinmetall entwickeln für Betreiber kritischer Infrastruktur ein KI-gestütztes Lagebild auf deutscher Cloud. Der Vertrieb soll Ende des ersten Quartals beginnen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-30-rocket-shuts-down",
-          "headline": "Vibe-coding startup Rocket shuts down at year-end",
-          "summary": "The Indian rival to Lovable and Replit will close on December 31 after investors called off a planned funding round. Users should download their code and data before then.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Vibe-Coding-Startup Rocket schließt Ende Dezember",
-              "summary": "Der indische Lovable- und Replit-Konkurrent macht am 31. Dezember dicht, nachdem Investoren eine geplante Finanzierungsrunde abgesagt haben. Nutzer sollen Code und Daten vorher sichern."
-            }
-          }
-        },
-        {
-          "id": "2026-11-30-ai-song-wins-inkigayo",
-          "headline": "AI-assisted song wins a Korean TV music show",
-          "summary": "A rock ballad made with generative AI for melody and vocals took first place on SBS's Inkigayo, a first for such a song. Streaming and digital scores carried the win.",
-          "source": {
-            "name": "SBS News",
-            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869703"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "KI-Song gewinnt erstmals koreanische Musikshow",
-              "summary": "Eine Rockballade, bei der generative KI bei Melodie und Gesang half, holte Platz eins bei der SBS-Show „Inkigayo“. Den Ausschlag gaben Streaming- und Digitalwertungen."
-            }
-          }
-        },
-        {
-          "id": "2026-11-30-clinics-bar-smart-glasses",
-          "headline": "More German clinics bar smart glasses",
-          "summary": "Hospital operators such as Asklepios and BG Klinikum Hamburg ban camera glasses like Ray-Ban Meta to protect patient privacy. Critics note the glasses can help people with low vision.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Mehr Kliniken untersagen Smart Glasses",
-              "summary": "Klinikbetreiber wie Asklepios und das BG Klinikum Hamburg verbieten Kamerabrillen wie die Ray-Ban Meta, um Patienten zu schützen. Kritiker verweisen auf den Nutzen für Menschen mit Sehbehinderung."
-            }
-          }
-        },
-        {
-          "id": "2026-11-30-ai-petitions-strain-ombudsman",
-          "headline": "AI-written petitions strain a German ombudsman",
-          "summary": "One in five submissions to the citizens' ombudsman in Mecklenburg-Western Pomerania now uses AI and runs far longer. The 16 staff must answer every point, so the office warns of overload.",
-          "source": {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/belastung-durch-ki-eingaben-an-buergerbeauftragten-immer-laenger,ueberlastungdurchki-100.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "KI-Eingaben belasten Bürgerbeauftragten in MV",
-              "summary": "Jede fünfte Eingabe an den Bürgerbeauftragten in Mecklenburg-Vorpommern entsteht inzwischen mit KI und ist deutlich länger. Weil 16 Mitarbeiter jeden Punkt beantworten müssen, droht Überlastung."
             }
           }
         }
