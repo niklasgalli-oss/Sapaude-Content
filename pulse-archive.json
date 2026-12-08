@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-07-agents-share-your-skills",
+    "date": "2026-12-07T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "Take your AI skills along",
+    "hook": "OpenAI, Microsoft, Nvidia and Notion have pledged to make skills, instructions and documents work across AI agents from different companies. Chat histories and memories may stay where they are.",
+    "de": {
+      "headline": "KI-Skills sollen mitwandern",
+      "hook": "OpenAI, Microsoft, Nvidia und Notion wollen Skills, Anweisungen und Dokumente zwischen KI-Agents verschiedener Anbieter austauschbar machen. Chatverläufe und Memories dürfen beim jeweiligen Produkt bleiben."
+    }
+  },
+  {
     "id": "pulse-2026-12-07-ai-outpersuades-experts",
     "date": "2026-12-07T12:00:00.000Z",
     "tag": "Benchmarks",
