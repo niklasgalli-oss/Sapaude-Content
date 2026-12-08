@@ -1,7 +1,124 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:48:50+01:00",
+  "updatedAt": "2026-12-08T04:48:57+01:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "id": "2026-12-08-meta-muse-agent-reaches-eu",
+          "headline": "Meta's Muse agent is now available in the EU",
+          "summary": "Meta's personal AI agent Muse can now be used in the EU through its app and WhatsApp. It plans and carries out tasks like bookings or emails, asks before key actions and is free, with paid plans for more usage.",
+          "source": {
+            "name": "Meta",
+            "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Metas KI-Agent Muse startet in der EU",
+              "summary": "Muse lässt sich jetzt in der EU per App und WhatsApp nutzen. Der Agent plant und erledigt Aufgaben wie Buchungen oder E-Mails, fragt vor wichtigen Schritten nach und ist kostenlos, mit Bezahlplänen für mehr Nutzung."
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-labs-back-shared-agent-context",
+          "headline": "OpenAI, Microsoft and Nvidia back shared agent context",
+          "summary": "Together with Notion, they commit to standards that let skills, plugins and instructions move between AI agents, building on MCP, Agents Markdown and Agent Skills. New standards are to follow where none exist.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI, Microsoft und Nvidia wollen Agenten verbinden",
+              "summary": "Gemeinsam mit Notion sagen sie Standards zu, mit denen Skills, Plugins und Anweisungen zwischen KI-Agenten wandern können. Basis sind MCP, AGENTS.md und Agent Skills; wo nötig, sollen neue Standards folgen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-minimax-holds-back-m4-weights",
+          "headline": "MiniMax delays M4 open weights over encryption risks",
+          "summary": "Chinese lab MiniMax limits the code-breaking abilities of its new M4 model for the public and holds back the open weights for now. Full cryptanalysis access goes only to vetted researchers and institutions.",
+          "source": {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "MiniMax hält Open Weights von M4 vorerst zurück",
+              "summary": "Das chinesische KI-Labor beschränkt bei seinem neuen Modell M4 öffentlich die Fähigkeiten zum Knacken von Verschlüsselung und verschiebt die Open Weights. Vollen Zugriff erhalten nur geprüfte Forschende und Institutionen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-openai-scientist-wants-stopping-point",
+          "headline": "OpenAI's chief scientist calls for an AI stopping point",
+          "summary": "In an interview, Jakub Pachocki warns of an AI arms race and proposes shared limits that labs would not cross. Perplexity, a pretraining metric, could serve as a common yardstick.",
+          "source": {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI-Chefforscher fordert einen Haltepunkt für KI",
+              "summary": "Im Interview warnt Jakub Pachocki vor einem KI-Wettrüsten und schlägt gemeinsame Grenzen vor, die Labs nicht überschreiten. Als Vergleichsmaß nennt er Perplexity, eine Kennzahl aus dem Pretraining."
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-viktor-raises-100m",
+          "headline": "Polish agent startup Viktor raises $100M",
+          "summary": "The Warsaw company, also present in Munich, is now valued at $2B. Its AI agent works inside Slack or Teams and builds reports and dashboards; Viktor says over 80,000 businesses use it.",
+          "source": {
+            "name": "Tech.eu",
+            "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Polnisches Agenten-Startup Viktor holt 100 Mio. Dollar",
+              "summary": "Das Warschauer Unternehmen mit Standort in München wird nun mit 2 Mrd. Dollar bewertet. Sein KI-Agent arbeitet in Slack oder Teams und erstellt Reports und Dashboards; laut Viktor nutzen ihn über 80.000 Firmen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-instinct-orders-doordash-by-text",
+          "headline": "Instinct's agent can now order DoorDash by text",
+          "summary": "Users link their DoorDash account once, then text the agent what they want delivered, from meals to groceries. It can also build orders from context such as screenshots of recipes.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Instinct bestellt bei DoorDash per Textnachricht",
+              "summary": "Nach einmaliger Verknüpfung des DoorDash-Kontos schreibt man dem Agenten, was geliefert werden soll, von Essen bis Lebensmitteln. Bestellungen baut er auch aus Kontext wie Rezept-Screenshots."
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-open-weights-lead-openrouter",
+          "headline": "Open-weight models now handle 76% of OpenRouter tokens",
+          "summary": "OpenRouter says the share of open-weight models on its platform rose from about 30% to 76% of all tokens this year. A live talk with Hugging Face on Dec 10 will look at the reasons.",
+          "source": {
+            "name": "OpenRouter",
+            "url": "https://x.com/OpenRouter/status/2130040419996340275"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Open-Weight-Modelle verarbeiten 76 % der OpenRouter-Tokens",
+              "summary": "Laut OpenRouter stieg der Anteil von Open-Weight-Modellen auf der Plattform in diesem Jahr von rund 30 auf 76 % aller Tokens. Am 10. Dezember spricht das Team live mit Hugging Face über die Gründe."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "items": [
@@ -757,124 +874,6 @@
             "de": {
               "headline": "US-Eltern verklagen Google wegen Gemini an Schulen",
               "summary": "Eltern haben vor einem Bundesgericht in Texas eine geplante Sammelklage eingereicht: Gemini soll von Schul-Chromebooks und -Tools entfernt werden. Die Klage ist frisch eingereicht, ein Gericht hat noch nicht entschieden."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "items": [
-        {
-          "id": "2026-12-01-codex-cloud-gets-browser",
-          "headline": "Codex can now use a browser and desktop in the cloud",
-          "summary": "OpenAI's coding agent can now open a browser and a virtual desktop in Codex Cloud to build features, test apps and reproduce bugs. Users can watch, take over or connect via SSH.",
-          "source": {
-            "name": "ORIENS",
-            "url": "https://ai-oriens.com/en/news/openai-codex-cloud-browser-desktop/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Codex bedient in der Cloud jetzt Browser und Desktop",
-              "summary": "Der Coding Agent von OpenAI kann in Codex Cloud nun Browser und virtuellen Desktop nutzen, um Features zu bauen, Apps zu testen und Bugs nachzustellen. Nutzer können zusehen, übernehmen oder per SSH zugreifen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-01-claude-projects-for-teams",
-          "headline": "Claude projects now run parallel threads for teams",
-          "summary": "Anthropic brings its redesigned projects to Team and Enterprise plans in beta. A coordinator chat splits each request into threads that run in parallel and build on earlier decisions.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Claude-Projekte arbeiten jetzt auch im Team parallel",
-              "summary": "Anthropic bringt die neuen Projects als Beta in die Team- und Enterprise-Pläne. Ein Coordinator-Chat verteilt jede Anfrage auf parallele Threads, die auf früheren Entscheidungen aufbauen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-01-anthropic-delays-next-model",
-          "headline": "Anthropic delays its next frontier model",
-          "summary": "CEO Dario Amodei says the extra time goes to securing model weights and to alignment, not to any incident. His essay also proposes five principles for AI laws, such as mandatory outside testing.",
-          "source": {
-            "name": "Dario Amodei",
-            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-          },
-          "tag": "Framework",
-          "pulseId": "pulse-2026-11-30-anthropic-delays-next-model",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic verschiebt sein nächstes Frontier-Modell",
-              "summary": "CEO Dario Amodei begründet die Pause mit besserem Schutz der Model Weights und mehr Alignment, nicht mit einem Vorfall. Im Essay schlägt er zudem fünf Grundsätze für KI-Gesetze vor, etwa Pflichttests durch Dritte."
-            }
-          }
-        },
-        {
-          "id": "2026-12-01-eu-envoy-industrial-ai-plan",
-          "headline": "EU envoy presents a blueprint for industrial AI",
-          "summary": "Siemens chairman Jim Hagemann Snabe handed the Commission his industrial AI report, calling for simpler rules, faster certification and more investment. These are recommendations, not law.",
-          "source": {
-            "name": "Euronews",
-            "url": "https://www.euronews.com/2026/11/30/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-envoy"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU-Sonderbeauftragter legt Plan für industrielle KI vor",
-              "summary": "Siemens-Aufsichtsratschef Jim Hagemann Snabe hat der EU-Kommission seinen Bericht übergeben. Er fordert einfachere Regeln, schnellere Zertifizierung und mehr Investitionen. Es sind Empfehlungen, kein Gesetz."
-            }
-          }
-        },
-        {
-          "id": "2026-12-01-nvidia-israel-ai-factories",
-          "headline": "Nvidia plans over 200,000 GPUs for Israel by 2030",
-          "summary": "Partners including Crusoe and Nebius will build AI factories with Blackwell and Rubin GPUs in phases through 2030, for local startups, companies and researchers.",
-          "source": {
-            "name": "NVIDIA",
-            "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Nvidia plant über 200.000 GPUs für Israel bis 2030",
-              "summary": "Partner wie Crusoe und Nebius bauen dort schrittweise bis 2030 AI Factories mit Blackwell- und Rubin-GPUs auf, für Start-ups, Unternehmen und Forschung im Land."
-            }
-          }
-        },
-        {
-          "id": "2026-12-01-nuvacore-raises-for-cpus",
-          "headline": "Ex-Apple chip team's Nuvacore raises over $200 million",
-          "summary": "The CPU startup from the Nuvia founders is valued above $2.2 billion in a Coatue-led round. It bets that AI agents will need efficient CPUs, but its chip is still early in design.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Nuvacore sammelt über 200 Mio. Dollar für neue CPUs",
-              "summary": "Das CPU-Start-up der Nuvia-Gründer wird in der von Coatue geführten Runde mit über 2,2 Mrd. Dollar bewertet. Es setzt darauf, dass AI Agents effiziente CPUs brauchen; der Chip ist noch früh im Design."
-            }
-          }
-        },
-        {
-          "id": "2026-12-01-amazon-to-sell-trainium",
-          "headline": "Report: Amazon will sell Trainium chips to outside firms",
-          "summary": "According to Bloomberg, Amazon plans to ship turnkey Trainium systems to customers' own data centers from late 2027. Until now the chips are only rented out through AWS.",
-          "source": {
-            "name": "Quartz",
-            "url": "https://qz.com/amazon-ai-chips-sales-outside-companies-nvidia-113026"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Bericht: Amazon will Trainium-Chips direkt verkaufen",
-              "summary": "Laut Bloomberg will Amazon ab Ende 2027 fertige Trainium-Systeme in die Rechenzentren von Kunden liefern. Bisher vermietet Amazon die Chips nur über AWS."
             }
           }
         }
