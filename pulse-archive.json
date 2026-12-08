@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-08-edit-images-piece-by-piece",
+    "date": "2026-12-08T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Image edits, piece by piece",
+    "hook": "Google's new image model Nano Banana 3 is designed to change single parts of an image, such as an object, a line of text or the background, without redrawing the whole picture.",
+    "de": {
+      "headline": "Bild-KI ändert Einzelteile",
+      "hook": "Googles neues Bildmodell Nano Banana 3 soll einzelne Teile eines Bildes verändern, etwa ein Objekt, eine Textzeile oder den Hintergrund, ohne das ganze Bild neu zu erzeugen."
+    }
+  },
+  {
     "id": "pulse-2026-12-07-agents-share-your-skills",
     "date": "2026-12-07T12:00:00.000Z",
     "tag": "Framework",
