@@ -77,6 +77,14 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-07-muse-arrives-in-germany/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-07-ai-outpersuades-experts/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-05-ai-finds-crypto-weak-spots/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -117,14 +125,6 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-12-03-tv-labels-ai-content/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/2026-12-03-chatgpt-edits-figma-designs/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-08/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -151,6 +151,14 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-02/</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-07-muse-arrives-in-germany/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-07-ai-outpersuades-experts/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-05-ai-finds-crypto-weak-spots/</loc>
@@ -193,14 +201,6 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-03-tv-labels-ai-content/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-03-chatgpt-edits-figma-designs/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-08/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -545,6 +545,14 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-03-chatgpt-edits-figma-designs/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-03-tv-labels-ai-content/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/tag/2026-11-08/</loc>
     <lastmod>2026-11-08</lastmod>
   </url>
@@ -642,7 +650,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -957,6 +965,14 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-03-chatgpt-edits-figma-designs/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-03-tv-labels-ai-content/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-08/</loc>
     <lastmod>2026-11-08</lastmod>
   </url>
@@ -1051,6 +1067,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-01/</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-12-07/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-12-05/</loc>
@@ -1306,7 +1326,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-12-07/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-12-05/</loc>
@@ -1562,7 +1586,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>

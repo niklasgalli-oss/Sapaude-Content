@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-07-ai-outpersuades-experts",
+    "date": "2026-12-07T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI out-persuades debaters",
+    "hook": "In short text conversations, AI models were more persuasive than expert human persuaders, including world champion debaters. That is one finding from two years of research by the UK's AI Security Institute, published on December 7, 2026.",
+    "de": {
+      "headline": "KI schlägt Debattier-Profis",
+      "hook": "In kurzen Textchats haben KI-Modelle Menschen stärker überzeugt als menschliche Profis, darunter Debattier-Weltmeister. Das ist ein Ergebnis aus zwei Jahren Forschung am britischen AI Security Institute, veröffentlicht am 7. Dezember."
+    }
+  },
+  {
+    "id": "pulse-2026-12-07-muse-arrives-in-germany",
+    "date": "2026-12-07T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Meta's Muse arrives in EU",
+    "hook": "Meta's personal AI agent Muse is available in the EU from December 7, 2026, including Germany. It plans tasks, works through connected apps and websites, and asks before it sends an email or buys something.",
+    "de": {
+      "headline": "Muse startet in Deutschland",
+      "hook": "Meta hat seinen persönlichen KI-Agenten Muse am 7. Dezember in Deutschland freigeschaltet. Muse plant Aufgaben, arbeitet sie über verbundene Apps und Websites ab und fragt vor E-Mails und Käufen nach."
+    }
+  },
+  {
     "id": "pulse-2026-12-05-ai-finds-crypto-weak-spots",
     "date": "2026-12-05T12:00:00.000Z",
     "tag": "Benchmarks",
