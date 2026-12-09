@@ -22,6 +22,28 @@
     }
   },
   {
+    "id": "pulse-2026-12-08-ai-finds-windows-server-flaw",
+    "date": "2026-12-08T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "AI helped find IIS flaw",
+    "hook": "A researcher at Searchlight Cyber found a critical hole in Microsoft's IIS web server with help from OpenAI's models, and Microsoft closed it with a security update on December 8, 2026.",
+    "de": {
+      "headline": "KI half bei IIS-Lücke",
+      "hook": "Ein Forscher von Searchlight Cyber hat mit Hilfe von OpenAI-Modellen eine kritische Lücke in Microsofts Webserver IIS gefunden, und Microsoft hat sie am 8. Dezember 2026 mit einem Sicherheitsupdate geschlossen."
+    }
+  },
+  {
+    "id": "pulse-2026-12-08-claude-finds-dwarf-planet",
+    "date": "2026-12-08T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Claude found a candidate",
+    "hook": "Anthropic says Claude found a bright dwarf planet candidate in public telescope images after one short prompt from a PhD student, and an MIT team found the same object independently.",
+    "de": {
+      "headline": "Claude fand Kandidaten",
+      "hook": "Anthropic sagt, Claude habe nach einem kurzen Prompt eines Doktoranden einen hellen Zwergplaneten-Kandidaten in öffentlichen Teleskopbildern gefunden, und eine MIT-Gruppe habe denselben Körper unabhängig entdeckt."
+    }
+  },
+  {
     "id": "pulse-2026-12-08-edit-images-piece-by-piece",
     "date": "2026-12-08T12:00:00.000Z",
     "tag": "Tools",
