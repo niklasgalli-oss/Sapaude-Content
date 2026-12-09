@@ -8,7 +8,7 @@
         {
           "id": "2026-12-09-nano-banana-3-edits-image-parts",
           "headline": "Nano Banana 3 edits single parts of an image",
-          "summary": "Google's new image model can isolate one object, split a picture into layers and make backgrounds transparent. It is rolling out in Gemini, Search and the API.",
+          "summary": "Google's new image model can isolate one object, split a picture into layers and make backgrounds transparent. It is rolling out in Gemini, Search and Google's developer tools.",
           "source": {
             "name": "Google",
             "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
@@ -19,14 +19,14 @@
           "i18n": {
             "de": {
               "headline": "Nano Banana 3 bearbeitet einzelne Bildteile",
-              "summary": "Googles neues Bildmodell kann einzelne Objekte gezielt ändern, Bilder in Ebenen zerlegen und Hintergründe transparent machen. Es kommt in Gemini, Search und die API."
+              "summary": "Googles neues Bildmodell kann einzelne Objekte gezielt ändern, Bilder in Ebenen zerlegen und Hintergründe transparent machen. Es kommt in Gemini, Search und Googles Entwickler-Tools."
             }
           }
         },
         {
           "id": "2026-12-09-muse-ember-1-1-halves-task-cost",
           "headline": "Meta's Muse Ember 1.1 gets smarter at half the cost",
-          "summary": "Meta says the update is better at agents, coding and long documents while costing about half as much per task. It is free on Meta's API until December 15.",
+          "summary": "Meta says the update is better at agents, coding and long documents while costing about half as much per task. Developers can use it for free until December 15.",
           "source": {
             "name": "Meta",
             "url": "https://research.meta.ai/blog/muse-ember-1-1"
@@ -35,7 +35,7 @@
           "i18n": {
             "de": {
               "headline": "Metas Muse Ember 1.1: besser und halb so teuer",
-              "summary": "Laut Meta arbeitet das Update besser bei Agents, Coding und langen Dokumenten und kostet pro Aufgabe etwa die Hälfte. Bis 15. Dezember ist es über Metas API gratis."
+              "summary": "Laut Meta arbeitet das Update besser bei Agents, Coding und langen Dokumenten und kostet pro Aufgabe etwa die Hälfte. Entwickler können es bis 15. Dezember gratis nutzen."
             }
           }
         },
