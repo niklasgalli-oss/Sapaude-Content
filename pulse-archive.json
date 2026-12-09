@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-09-gemini-agent-works-in-workspace",
+    "date": "2026-12-09T14:35:27.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Gemini agent for Workspace",
+    "hook": "Google is rolling out its Gemini agent inside Gmail, Docs, Sheets and Drive, along with minis: specialized agents that, in the team version, get their own email address.",
+    "de": {
+      "headline": "Gemini-Agent für Workspace",
+      "hook": "Google bringt seinen Gemini-Agent in Gmail, Docs, Sheets und Drive, dazu sogenannte Minis: spezialisierte Agents, die in der Team-Variante eine eigene E-Mail-Adresse bekommen."
+    }
+  },
+  {
     "id": "pulse-2026-12-08-email-tasks-to-chatgpt",
     "date": "2026-12-08T22:08:02.000Z",
     "tag": "Autonomous Agent",
