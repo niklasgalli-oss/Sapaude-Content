@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-08-email-tasks-to-chatgpt",
+    "date": "2026-12-08T22:08:02.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Email tasks to ChatGPT",
+    "hook": "A dot is the assistant in ChatGPT that can carry a task forward, and OpenAI says it can now have its own email address without access to the rest of your inbox.",
+    "de": {
+      "headline": "Aufgabe per Mail an ChatGPT",
+      "hook": "Ein Dot ist der Assistent in ChatGPT, der eine Aufgabe weiterführen kann, und OpenAI sagt, er könne jetzt eine eigene E-Mail-Adresse haben, ohne den Rest deines Postfachs zu sehen."
+    }
+  },
+  {
+    "id": "pulse-2026-12-08-canva-agent-builds-projects",
+    "date": "2026-12-08T18:23:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Canva AI builds the project",
+    "hook": "Cora is a single agent inside Canva that the company says can take a whole brief and leave an editable design in the file.",
+    "de": {
+      "headline": "Canva-KI baut Projekte",
+      "hook": "Cora ist ein einzelner Agent in Canva, und das Unternehmen sagt, er könne einen ganzen Auftrag übernehmen und ein änderbares Design in der Datei hinterlassen."
+    }
+  },
+  {
     "id": "pulse-2026-12-08-edit-images-piece-by-piece",
     "date": "2026-12-08T12:00:00.000Z",
     "tag": "Tools",
