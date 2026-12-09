@@ -1,7 +1,127 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:48:57+01:00",
+  "updatedAt": "2026-12-09T04:46:33+01:00",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "id": "2026-12-09-nano-banana-3-edits-image-parts",
+          "headline": "Nano Banana 3 edits single parts of an image",
+          "summary": "Google's new image model can isolate one object, split a picture into layers and make backgrounds transparent. It is rolling out in Gemini, Search and the API.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          },
+          "tag": "Tools",
+          "priority": "breaking",
+          "pulseId": "pulse-2026-12-08-edit-images-piece-by-piece",
+          "i18n": {
+            "de": {
+              "headline": "Nano Banana 3 bearbeitet einzelne Bildteile",
+              "summary": "Googles neues Bildmodell kann einzelne Objekte gezielt ändern, Bilder in Ebenen zerlegen und Hintergründe transparent machen. Es kommt in Gemini, Search und die API."
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-muse-ember-1-1-halves-task-cost",
+          "headline": "Meta's Muse Ember 1.1 gets smarter at half the cost",
+          "summary": "Meta says the update is better at agents, coding and long documents while costing about half as much per task. It is free on Meta's API until December 15.",
+          "source": {
+            "name": "Meta",
+            "url": "https://research.meta.ai/blog/muse-ember-1-1"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Metas Muse Ember 1.1: besser und halb so teuer",
+              "summary": "Laut Meta arbeitet das Update besser bei Agents, Coding und langen Dokumenten und kostet pro Aufgabe etwa die Hälfte. Bis 15. Dezember ist es über Metas API gratis."
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-claude-tag-slack-generally-available",
+          "headline": "Claude Tag in Slack leaves beta",
+          "summary": "Team and Enterprise users can now tag Claude in Slack threads to hand it work; it posts a checklist and reports back in the thread. Anthropic also added a QuickBooks plugin.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Claude Tag in Slack ist offiziell gestartet",
+              "summary": "Nutzer mit Team- und Enterprise-Plan können Claude in Slack-Threads markieren und Aufgaben abgeben; Claude führt eine Checkliste und antwortet im Thread. Neu ist auch ein QuickBooks-Plugin."
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-wag-gives-agents-own-credentials",
+          "headline": "New open standard gives each agent its own login",
+          "summary": "Anthropic co-authored Workload Authorization Grant, built on oauth, so agents get short-lived, scoped credentials instead of shared api keys. Datadog and PostHog already support it.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/resources/articles/workload-authorization-grant"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Offener Standard gibt jedem Agent eigene Zugangsdaten",
+              "summary": "Der von Anthropic mitentwickelte Workload Authorization Grant baut auf OAuth auf: Agents erhalten kurzlebige, eng begrenzte Credentials statt geteilter API-Keys. Datadog und PostHog machen schon mit."
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-korea-ai-datacenter-breached",
+          "headline": "Korea's national AI datacenter hacked via old GPU driver",
+          "summary": "Attackers got into the operator's hypervisor, likely through an unpatched Nvidia driver, and some data leaked. The operator says no personal data was affected; the probe continues.",
+          "source": {
+            "name": "The Register",
+            "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Koreas nationales KI-Rechenzentrum gehackt",
+              "summary": "Angreifer drangen wohl über einen ungepatchten Nvidia-Treiber bis zum Hypervisor des Betreibers vor, Daten flossen ab. Laut Betreiber keine personenbezogenen Daten; die Untersuchung läuft."
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-white-circle-raises-60m",
+          "headline": "White Circle raises $60M to police AI agents live",
+          "summary": "The startup checks prompts, files and whole agent runs against a company's own rules in real time. The Series A values it at $500M.",
+          "source": {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "White Circle sammelt 60 Mio. $ für Agent-Aufsicht",
+              "summary": "Das Startup prüft Prompts, Dateien und komplette Agent-Abläufe in Echtzeit gegen die Regeln eines Unternehmens. Die Series A bewertet es mit 500 Mio. Dollar."
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-cohere-transcribe-2-nano",
+          "headline": "Cohere ships a small open speech-to-text model",
+          "summary": "Transcribe 2 Nano has 450M parameters, covers 14 languages and is released with open weights under Apache 2.0, small enough to run on devices.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Cohere bringt kleines offenes Speech-to-Text-Modell",
+              "summary": "Transcribe 2 Nano hat 450 Mio. Parameter, versteht 14 Sprachen und ist als Open-Weight-Modell unter Apache 2.0 verfügbar – klein genug für den Einsatz auf Endgeräten."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [
@@ -740,140 +860,6 @@
             "de": {
               "headline": "Discovery Loop sammelt 1,2 Mrd. Dollar ein",
               "summary": "Das im August von früheren Google-Forschern um Jeff Dean gegründete Start-up hat eine Seed-Runde über 1,2 Milliarden Dollar abgeschlossen. Es will KI bauen, die schwierige Probleme in Wissenschaft und Technik löst."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "items": [
-        {
-          "id": "2026-12-02-amazon-releases-ergo",
-          "headline": "Amazon releases Ergo as a free open-weights model",
-          "summary": "Amazon's first open-weights model targets coding and agent work. It has 1.1 trillion parameters, 55 billion active per token and a 1M-token context window, and may be used commercially for free.",
-          "source": {
-            "name": "Amazon",
-            "url": "https://www.aboutamazon.com/amazon-ergo"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "Amazon veröffentlicht Ergo als offenes Modell",
-              "summary": "Amazons erstes Open-Weights-Modell ist auf Coding und Agenten-Aufgaben ausgelegt. Es hat 1,1 Billionen Parameter, davon 55 Milliarden aktiv pro Token, und ein Context Window von 1 Mio. Tokens. Kommerzielle Nutzung ist kostenlos."
-            }
-          }
-        },
-        {
-          "id": "2026-12-02-cursor-becomes-grok-build",
-          "headline": "Cursor is now called Grok Build",
-          "summary": "SpaceXSI is merging Cursor and its own coding tools under the Grok Build name. The editor, existing agent sessions and third-party models keep working; a rebuilt agents window starts as a public beta.",
-          "source": {
-            "name": "Grok",
-            "url": "https://grok.com/news/cursor-is-now-grok-build"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Cursor heißt jetzt Grok Build",
-              "summary": "SpaceXSI führt Cursor und die eigenen Coding-Tools unter dem Namen Grok Build zusammen. Editor, laufende Agent-Sessions und Modelle anderer Anbieter bleiben nutzbar; ein neu gebautes Agents Window startet als Public Beta."
-            }
-          }
-        },
-        {
-          "id": "2026-12-02-nvidia-announces-nemotron-4",
-          "headline": "Nvidia announces Nemotron 4 open models for agents",
-          "summary": "At GTC in Washington, Nvidia said Nemotron 4 Super will arrive in early 2027 and aims to generate tokens five times faster for agent tasks. It also showed open models for robotics, health and self-driving.",
-          "source": {
-            "name": "NVIDIA",
-            "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Nvidia kündigt offene Nemotron-4-Modelle an",
-              "summary": "Auf der GTC in Washington kündigte Nvidia Nemotron 4 Super für Anfang 2027 an; es soll Tokens für Agenten-Aufgaben fünfmal schneller erzeugen. Dazu kamen offene Modelle für Robotik, Medizin und autonomes Fahren."
-            }
-          }
-        },
-        {
-          "id": "2026-12-02-nvidia-plans-orbital-compute",
-          "headline": "Nvidia and SpaceX plan AI computers in orbit",
-          "summary": "Nvidia presented Kyber Galaxy, hardware for AI data centers on solar-powered satellites built with SpaceX. They would answer AI requests from Earth and analyze Earth observation data.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/Nvidia-und-SpaceX-planen-Hardware-fuer-KI-Rechenzentren-im-All-11544907.html"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Nvidia und SpaceX planen KI-Rechner im Orbit",
-              "summary": "Nvidia stellte mit Kyber Galaxy Hardware für KI-Rechenzentren auf solarbetriebenen Satelliten vor, entwickelt mit SpaceX. Sie sollen KI-Anfragen von der Erde bearbeiten und Erdbeobachtungsdaten auswerten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-02-openai-wants-limits-on-superintelligence",
-          "headline": "OpenAI calls for limits on superintelligence",
-          "summary": "On ChatGPT's fourth birthday, OpenAI published principles saying people must stay in control. It proposes shared industry limits on how far AI may outpace humans, to be relaxed as safety improves.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI fordert Grenzen für Superintelligenz",
-              "summary": "Zum vierten Geburtstag von ChatGPT veröffentlichte OpenAI Grundsätze, nach denen Menschen die Kontrolle behalten sollen. Vorgeschlagen werden gemeinsame Grenzen dafür, wie weit KI den Menschen überlegen sein darf."
-            }
-          }
-        },
-        {
-          "id": "2026-12-02-gemini-2-5-calls-rerouted",
-          "headline": "Old Gemini 2.5 API calls now go to newer models",
-          "summary": "Since December 1, requests to gemini-2.5-pro are routed to Gemini 3.8 Flash and gemini-2.5-flash to Gemini 3.5 Flash-Lite, billed at the new rates. Google advises updating model names.",
-          "source": {
-            "name": "Google AI Studio",
-            "url": "https://aistudio.google.com/docs/changelog"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Gemini-2.5-Aufrufe landen jetzt bei neuen Modellen",
-              "summary": "Seit 1. Dezember leitet die Gemini API Anfragen an gemini-2.5-pro auf Gemini 3.8 Flash und gemini-2.5-flash auf Gemini 3.5 Flash-Lite um, zu deren Preisen. Google rät, die Modellnamen anzupassen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-02-siri-ai-cites-news-partners",
-          "headline": "Siri AI gets news from publisher partners",
-          "summary": "Apple signed deals with outlets including AP, BBC, CNN and The Guardian so Siri AI can use their reporting in answers. Responses link to the sources so users can read on.",
-          "source": {
-            "name": "Apple",
-            "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Siri AI nutzt Inhalte von Partner-Medien",
-              "summary": "Apple hat Verträge mit Medien wie AP, BBC, CNN und The Guardian geschlossen, damit Siri AI deren Berichte in Antworten einbeziehen kann. Die Antworten verlinken auf die Quellen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-02-parents-sue-over-gemini-in-schools",
-          "headline": "US parents sue Google over Gemini in schools",
-          "summary": "Parents filed a proposed class action in a Texas federal court asking that Gemini be removed from school Chromebooks and tools. The case has just been filed; no court has ruled on it.",
-          "source": {
-            "name": "Engadget",
-            "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "US-Eltern verklagen Google wegen Gemini an Schulen",
-              "summary": "Eltern haben vor einem Bundesgericht in Texas eine geplante Sammelklage eingereicht: Gemini soll von Schul-Chromebooks und -Tools entfernt werden. Die Klage ist frisch eingereicht, ein Gericht hat noch nicht entschieden."
             }
           }
         }
