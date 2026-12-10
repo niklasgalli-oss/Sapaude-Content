@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-10-gemini-transcribes-better",
+    "date": "2026-12-10T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "Gemini Transcribe arrives",
+    "hook": "Google has released two speech-to-text models: Gemini Transcribe Live 1 for live calls and voice agents, and Gemini Transcribe 1 for recordings up to eight hours long.",
+    "de": {
+      "headline": "Gemini Transcribe ist da",
+      "hook": "Google hat zwei neue Speech-to-Text-Modelle veröffentlicht: Gemini Transcribe Live 1 für Telefonate und Voice Agents in Echtzeit, Gemini Transcribe 1 für Aufnahmen von bis zu acht Stunden."
+    }
+  },
+  {
     "id": "pulse-2026-12-09-gemini-agent-works-in-workspace",
     "date": "2026-12-09T14:35:27.000Z",
     "tag": "Autonomous Agent",
@@ -30,6 +41,17 @@
     "de": {
       "headline": "Claudes Mail-Tools gehen an",
       "hook": "Anthropic schaltet seit dem 9. Dezember für viele Team- und Enterprise-Kunden schrittweise die Write Tools des Microsoft-365-Connectors in Claude frei. Claude kann dann Mails senden, Termine ändern und in Teams posten, fragt standardmäßig aber vorher nach."
+    }
+  },
+  {
+    "id": "pulse-2026-12-09-midjourney-previews-as-you-type",
+    "date": "2026-12-09T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Midjourney V9 goes default",
+    "hook": "Midjourney made V9 its default image model on December 9, 2026. It follows prompts more closely, accepts prompts four times longer than V8.2 and shows a live preview in the website's prompt bar.",
+    "de": {
+      "headline": "Midjourney V9 ist Standard",
+      "hook": "Midjourney hat V9 am 9. Dezember 2026 zum Standard-Bildmodell gemacht. Es folgt Prompts genauer, nimmt viermal so lange Prompts an wie V8.2 und zeigt auf der Website schon beim Tippen eine Vorschau."
     }
   },
   {
