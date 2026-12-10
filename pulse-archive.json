@@ -11,6 +11,28 @@
     }
   },
   {
+    "id": "pulse-2026-12-09-ai-helps-spot-rare-diseases",
+    "date": "2026-12-09T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI lifts rare-case accuracy",
+    "hook": "Doctors who could use an open-source AI model for rare diseases named the correct diagnosis more often than doctors limited to web search, a randomized trial in Nature Medicine shows. They worked on old case files, not live patients.",
+    "de": {
+      "headline": "Seltene Fälle: KI hilft",
+      "hook": "Ärztinnen und Ärzte, die ein frei verfügbares KI-Modell für seltene Krankheiten nutzen konnten, stellten in einer randomisierten Studie öfter die richtige Diagnose als Kollegen mit reiner Websuche. Das zeigt eine Arbeit in Nature Medicine. Getestet wurde an alten Fallakten, nicht an Patienten."
+    }
+  },
+  {
+    "id": "pulse-2026-12-09-claude-may-send-your-mail",
+    "date": "2026-12-09T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Claude's mail tools turn on",
+    "hook": "Starting December 9, Anthropic is gradually turning on Claude's Microsoft 365 write tools for many Team and Enterprise companies. Claude can then send email, change calendars and post in Teams, but by default it asks first.",
+    "de": {
+      "headline": "Claudes Mail-Tools gehen an",
+      "hook": "Anthropic schaltet seit dem 9. Dezember für viele Team- und Enterprise-Kunden schrittweise die Write Tools des Microsoft-365-Connectors in Claude frei. Claude kann dann Mails senden, Termine ändern und in Teams posten, fragt standardmäßig aber vorher nach."
+    }
+  },
+  {
     "id": "pulse-2026-12-09-reuse-coworkers-claude-apps",
     "date": "2026-12-09T12:00:00.000Z",
     "tag": "Tools",
