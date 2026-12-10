@@ -1,7 +1,127 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T04:46:33+01:00",
+  "updatedAt": "2026-12-10T04:48:35+01:00",
   "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "id": "2026-12-10-gemini-agent-goes-global",
+          "headline": "Google opens its Gemini agent to businesses worldwide",
+          "summary": "The agent works inside Workspace and can reach data in other clouds. New no-code \"minis\" take over repeat team tasks, and admins can add models from Anthropic and OpenAI.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+          },
+          "tag": "Autonomous Agent",
+          "priority": "breaking",
+          "pulseId": "pulse-2026-12-09-gemini-agent-works-in-workspace",
+          "i18n": {
+            "de": {
+              "headline": "Google öffnet seinen Gemini-Agent für Firmen weltweit",
+              "summary": "Der Agent arbeitet direkt in Workspace und greift auch auf Daten in anderen Clouds zu. Neue „minis“ übernehmen ohne Code wiederkehrende Teamaufgaben, Admins können Modelle von Anthropic und OpenAI einbinden."
+            }
+          }
+        },
+        {
+          "id": "2026-12-10-claude-explore-shares-artifacts",
+          "headline": "Claude Explore lets teams reuse coworkers' artifacts",
+          "summary": "A new beta page for Team and Enterprise plans lists dashboards, calculators and other artifacts colleagues have shared. You can use one as is or make a private copy to adapt with Claude.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/changelog/explore-is-now-in-beta"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Claude Explore macht geteilte Artifacts im Team auffindbar",
+              "summary": "Eine neue Beta-Seite für Team- und Enterprise-Pläne zeigt Dashboards, Rechner und andere Artifacts, die Kollegen geteilt haben. Du nutzt sie direkt oder passt eine private Kopie mit Claude an."
+            }
+          }
+        },
+        {
+          "id": "2026-12-10-claude-async-tools",
+          "headline": "Claude keeps working while slow tools run",
+          "summary": "On the Messages API, apps can now mark a tool call as still running and send the result later, so Claude moves on to other steps. It works with Claude Opus 4.8 and newer.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Claude arbeitet weiter, während langsame Tools laufen",
+              "summary": "Über die Messages API können Apps einen Tool Call als „läuft noch“ markieren und das Ergebnis später nachreichen. Claude erledigt in der Zwischenzeit andere Schritte, ab Claude Opus 4.8."
+            }
+          }
+        },
+        {
+          "id": "2026-12-10-exa-raises-500m",
+          "headline": "Agent search startup Exa raises $500M at $7B valuation",
+          "summary": "The round, led by Menlo Ventures, triples Exa's valuation in seven months. Exa wants agents to search more than the web, adding data such as flight status and financial filings.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Agenten-Suchmaschine Exa sammelt 500 Mio. $ ein",
+              "summary": "Die Runde unter Führung von Menlo Ventures bewertet Exa mit 7 Mrd. $, gut dreimal so hoch wie vor sieben Monaten. Agents sollen künftig neben dem Web auch Daten wie Flugstatus oder Finanzberichte durchsuchen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-10-samsung-buys-modexus-cooling",
+          "headline": "Samsung buys cooling maker Modexus for $14.5B",
+          "summary": "Modexus supplies air and liquid cooling to large data center operators and will run as a standalone Samsung unit. The deal is Samsung's push into cooling for AI data centers.",
+          "source": {
+            "name": "Samsung",
+            "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Samsung kauft Kühlspezialist Modexus für 14,5 Mrd. $",
+              "summary": "Modexus liefert Luft- und Flüssigkühlung an große Rechenzentrumsbetreiber und soll als eigenständige Tochter weiterlaufen. Samsung will damit stärker in die Kühlung von KI-Rechenzentren einsteigen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-10-tencent-hy4-open-math-claims",
+          "headline": "Tencent says its open model solved 52 open math problems",
+          "summary": "Tencent built a benchmark of 140 unsolved research problems for Hy4. GPT-6 Astra graded the proofs with input from experts, but independent verification is still missing.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/en/news/Tencent-says-its-open-AI-model-solved-52-math-problems-11553800.html"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "Tencent: Offenes Modell löst 52 offene Matheprobleme",
+              "summary": "Für Hy4 stellte Tencent einen Benchmark aus 140 ungelösten Forschungsproblemen zusammen. Bewertet hat die Beweise GPT-6 Astra mit Hilfe von Fachleuten, eine unabhängige Prüfung fehlt noch."
+            }
+          }
+        },
+        {
+          "id": "2026-12-10-world-mechanics-robot-interpretability",
+          "headline": "World Mechanics raises $30M to look inside robot AI",
+          "summary": "The new startup applies interpretability, the study of what happens inside a neural network, to models that steer robots and machines. a16z led the pre-seed round.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "World Mechanics will mit 30 Mio. $ in Roboter-KI blicken",
+              "summary": "Das neue Start-up überträgt Interpretability, also die Analyse, was in einem neuronalen Netz vorgeht, auf Modelle, die Roboter und Maschinen steuern. a16z führt die Pre-Seed-Runde an."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "items": [
@@ -741,125 +861,6 @@
             "de": {
               "headline": "Neun Techfirmen drängen auf quantensichere Verschlüsselung",
               "summary": "Anthropic, OpenAI, Google, Apple, Microsoft und vier weitere Firmen unterstützen die US-Empfehlung, möglichst bald auf die post-quantum Verfahren des NIST umzusteigen. Firmen sollen den Wechsel jetzt planen."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "items": [
-        {
-          "id": "2026-12-03-dots-reach-chatgpt-plus-and-eu",
-          "headline": "ChatGPT dots reach Plus users and Europe",
-          "summary": "OpenAI's proactive dots assistants now come with ChatGPT Plus worldwide and work in the EEA, the UK and Switzerland. They take on ongoing jobs such as watching prices or tracking leads.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-          },
-          "tag": "Autonomous Agent",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "ChatGPT-Dots kommen zu Plus und nach Europa",
-              "summary": "OpenAIs proaktive Assistenten namens Dots gibt es jetzt weltweit im Plus-Abo, auch im EWR, in Großbritannien und der Schweiz. Sie übernehmen Daueraufgaben, etwa Preise beobachten oder Leads verfolgen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-03-gemini-4-live-answers-faster",
-          "headline": "Gemini 4 Live answers more than three times faster",
-          "summary": "Google's new real-time voice model cuts the wait for the first audio by over 3x. Gemini 4 Live Translate starts live translation in 70+ languages almost twice as fast; both are rolling out in AI Studio and the Live API.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Gemini 4 Live antwortet über dreimal schneller",
-              "summary": "Googles neues Echtzeit-Sprachmodell braucht nur noch ein Drittel der Zeit bis zur ersten Antwort, Gemini 4 Live Translate übersetzt in über 70 Sprachen fast doppelt so schnell. Beide starten in AI Studio und der Live API."
-            }
-          }
-        },
-        {
-          "id": "2026-12-03-gemini-tasks-goes-free",
-          "headline": "Gemini Tasks becomes free in 190 countries",
-          "summary": "Google is opening its Tasks agent mode in the Gemini app to free users in 190 countries and territories. Up to 15 tasks can run at once, but Europe is not part of this rollout.",
-          "source": {
-            "name": "9to5Google",
-            "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Gemini Tasks wird in 190 Ländern kostenlos",
-              "summary": "Google öffnet den Agenten-Modus Tasks in der Gemini-App für Gratis-Nutzer in 190 Ländern, bis zu 15 Aufgaben laufen parallel. Europa ist bei diesem Start nicht dabei."
-            }
-          }
-        },
-        {
-          "id": "2026-12-03-eu-nudification-ban-applies",
-          "headline": "EU ban on AI nudification apps now applies",
-          "summary": "Since December 2, the AI Act bars AI systems that create non-consensual intimate images or child abuse material in the EU. The Commission also asked Apple, Google and Meta how they keep such apps off their services.",
-          "source": {
-            "name": "European Commission",
-            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU-Verbot für KI-Nacktbild-Apps gilt jetzt",
-              "summary": "Seit dem 2. Dezember verbietet der AI Act in der EU KI-Systeme, die intime Bilder ohne Einwilligung oder Missbrauchsdarstellungen von Kindern erzeugen. Die Kommission fragt zudem Apple, Google und Meta nach ihren Gegenmaßnahmen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-03-molmoweb-2-open-web-agents",
-          "headline": "Ai2 releases MolmoWeb 2 as open web agents",
-          "summary": "The Allen Institute published weights and training data for browser agents in 4B, 9B and 27B sizes. The largest model completes 46% of complex browsing tasks on the Odysseys benchmark.",
-          "source": {
-            "name": "Ai2",
-            "url": "https://allenai.org/blog/molmoweb2"
-          },
-          "tag": "Autonomous Agent",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Ai2 veröffentlicht offene Web-Agenten MolmoWeb 2",
-              "summary": "Das Allen Institute stellt Weights und Trainingsdaten für Browser-Agenten in den Größen 4B, 9B und 27B frei. Das größte Modell löst 46 Prozent der komplexen Aufgaben im Benchmark Odysseys vollständig."
-            }
-          }
-        },
-        {
-          "id": "2026-12-03-aws-runs-claude-on-premises",
-          "headline": "AWS brings Claude and OpenAI models on premises",
-          "summary": "Through AWS AI Factories, companies can now run Anthropic and OpenAI models via Amazon Bedrock in their own data centers. Customers supply space, power and cooling, while AWS builds and operates the setup.",
-          "source": {
-            "name": "AWS",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "AWS bringt Claude und OpenAI ins eigene Rechenzentrum",
-              "summary": "Über AWS AI Factories laufen Modelle von Anthropic und OpenAI per Amazon Bedrock nun im Rechenzentrum der Kunden. Die stellen Platz, Strom und Kühlung, AWS baut und betreibt die Anlage."
-            }
-          }
-        },
-        {
-          "id": "2026-12-03-discovery-loop-raises-seed",
-          "headline": "Jeff Dean's Discovery Loop raises $1.2B seed",
-          "summary": "The startup founded in August by former Google researchers closed a $1.2 billion seed round led by Radical and Khosla Ventures. It wants to build AI that solves hard problems in science and engineering.",
-          "source": {
-            "name": "Discovery Loop",
-            "url": "https://www.discoveryloop.com/blog/our-seed-round/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Discovery Loop sammelt 1,2 Mrd. Dollar ein",
-              "summary": "Das im August von früheren Google-Forschern um Jeff Dean gegründete Start-up hat eine Seed-Runde über 1,2 Milliarden Dollar abgeschlossen. Es will KI bauen, die schwierige Probleme in Wissenschaft und Technik löst."
             }
           }
         }
