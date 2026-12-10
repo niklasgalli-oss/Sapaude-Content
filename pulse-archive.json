@@ -11,6 +11,28 @@
     }
   },
   {
+    "id": "pulse-2026-12-09-reuse-coworkers-claude-apps",
+    "date": "2026-12-09T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Reuse coworkers' artifacts",
+    "hook": "Anthropic has launched Explore, a page in Claude where Team and Enterprise companies can find artifacts coworkers have shared and make their own version instead of starting from scratch.",
+    "de": {
+      "headline": "Kollegen-Artifacts nutzen",
+      "hook": "Anthropic hat Explore gestartet: Auf der neuen Seite in Claude finden Firmen mit Team- oder Enterprise-Tarif Artifacts, die Kollegen geteilt haben, und bauen darauf eigene Versionen auf."
+    }
+  },
+  {
+    "id": "pulse-2026-12-09-what-one-ai-query-costs",
+    "date": "2026-12-09T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "Water and power per query",
+    "hook": "OpenAI has estimated how much electricity and water a ChatGPT or Codex query used in July 2026. A typical query is tiny, but a few long jobs pull the average far up.",
+    "de": {
+      "headline": "Strom und Wasser je Anfrage",
+      "hook": "OpenAI hat geschätzt, wie viel Strom und Wasser eine Anfrage an ChatGPT oder Codex im Juli 2026 verbraucht hat. Die typische Anfrage ist winzig, doch wenige lange Jobs ziehen den Durchschnitt weit nach oben."
+    }
+  },
+  {
     "id": "pulse-2026-12-08-email-tasks-to-chatgpt",
     "date": "2026-12-08T22:08:02.000Z",
     "tag": "Autonomous Agent",
