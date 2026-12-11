@@ -33,6 +33,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-10-uk-court-backs-ai-image-maker",
+    "date": "2026-12-10T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "Getty loses UK appeal",
+    "hook": "The Court of Appeal in London has ruled that Stable Diffusion's model weights are not an infringing copy of Getty Images' photos under UK copyright law.",
+    "de": {
+      "headline": "Getty verliert Berufung",
+      "hook": "Das Berufungsgericht in London hat entschieden: Die Modellgewichte von Stable Diffusion sind nach britischem Urheberrecht keine rechtsverletzende Kopie der Fotos von Getty Images."
+    }
+  },
+  {
     "id": "pulse-2026-12-09-gemini-agent-works-in-workspace",
     "date": "2026-12-09T14:35:27.000Z",
     "tag": "Autonomous Agent",
@@ -63,6 +74,17 @@
     "de": {
       "headline": "Claudes Mail-Tools gehen an",
       "hook": "Anthropic schaltet seit dem 9. Dezember für viele Team- und Enterprise-Kunden schrittweise die Write Tools des Microsoft-365-Connectors in Claude frei. Claude kann dann Mails senden, Termine ändern und in Teams posten, fragt standardmäßig aber vorher nach."
+    }
+  },
+  {
+    "id": "pulse-2026-12-09-mac-app-takes-meeting-notes",
+    "date": "2026-12-09T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Meeting notes without a bot",
+    "hook": "ElevenLabs has released ElevenAI, a Mac app that takes meeting notes straight from your computer, with no bot joining the call, and lets you dictate into any app.",
+    "de": {
+      "headline": "Mitschrift ohne Bot",
+      "hook": "ElevenLabs hat ElevenAI veröffentlicht, eine Mac-App, die Meeting-Notizen direkt auf dem Rechner schreibt, ohne dass ein Bot dem Gespräch beitritt. Diktieren lässt sich damit in jeder App."
     }
   },
   {
