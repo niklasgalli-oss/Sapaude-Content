@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-11-ai-finds-146-firefox-bugs",
+    "date": "2026-12-11T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Mozilla's AI finds 146 bugs",
+    "hook": "Mozilla says an agentic workflow built on OpenAI's GPT-6 Cyber found 146 bugs in current Firefox code in about three weeks, 17 of them high-severity.",
+    "de": {
+      "headline": "Mozilla: KI findet 146 Bugs",
+      "hook": "Mozilla hat nach eigenen Angaben mit einem Agenten-Workflow auf Basis von OpenAIs GPT-6 Cyber in rund drei Wochen 146 Fehler im aktuellen Firefox-Code gefunden, 17 davon schwerwiegend."
+    }
+  },
+  {
     "id": "pulse-2026-12-10-chrome-skills-use-your-files",
     "date": "2026-12-10T19:07:02.000Z",
     "tag": "Tools",
@@ -30,6 +41,17 @@
     "de": {
       "headline": "Gemini Transcribe ist da",
       "hook": "Google hat zwei neue Speech-to-Text-Modelle veröffentlicht: Gemini Transcribe Live 1 für Telefonate und Voice Agents in Echtzeit, Gemini Transcribe 1 für Aufnahmen von bis zu acht Stunden."
+    }
+  },
+  {
+    "id": "pulse-2026-12-10-google-search-shows-while-talking",
+    "date": "2026-12-10T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Search Live adds visuals",
+    "hook": "Google's Search Live no longer answers by voice alone: key details, step-by-step instructions and web links now appear on screen while you talk.",
+    "de": {
+      "headline": "Search Live wird visuell",
+      "hook": "Googles Search Live antwortet nicht mehr nur per Stimme: Während des Gesprächs erscheinen jetzt wichtige Details, Schritt-für-Schritt-Anleitungen und Links auf dem Bildschirm."
     }
   },
   {
