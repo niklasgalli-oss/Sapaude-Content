@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-10-chrome-skills-use-your-files",
+    "date": "2026-12-10T19:07:02.000Z",
+    "tag": "Tools",
+    "headline": "Chrome skills get files",
+    "hook": "Google is rolling out three updates to skills in Gemini in Chrome: reference files, skills built in chat, and automatic use when a saved skill fits the page.",
+    "de": {
+      "headline": "Chrome-Skills mit Dateien",
+      "hook": "Google verteilt drei Neuerungen für Skills in Gemini in Chrome: Referenzdateien, Skills aus dem Chat und eine automatische Nutzung, wenn ein gespeicherter Skill zur Seite passt."
+    }
+  },
+  {
+    "id": "pulse-2026-12-10-anthropic-raises-risk-rating",
+    "date": "2026-12-10T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "Anthropic: risks have grown",
+    "hook": "Anthropic has updated its August risk report: catastrophic risk from misalignment is still rated \"low\" but has increased, and risk from automated AI research is now \"uncertain.\"",
+    "de": {
+      "headline": "Anthropic: Risiko gestiegen",
+      "hook": "Anthropic hat seinen Risikobericht vom August aktualisiert: Das katastrophale Risiko durch Misalignment gilt weiter als „niedrig“, ist aber gestiegen, das Risiko automatisierter KI-Forschung heißt jetzt „unsicher“."
+    }
+  },
+  {
     "id": "pulse-2026-12-10-gemini-transcribes-better",
     "date": "2026-12-10T12:00:00.000Z",
     "tag": "Model Release",
