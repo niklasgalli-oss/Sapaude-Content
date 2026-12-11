@@ -1,7 +1,143 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T04:48:35+01:00",
+  "updatedAt": "2026-12-11T04:58:00+01:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "id": "2026-12-11-claude-duet-drops-waitlist",
+          "headline": "Claude Duet drops its waitlist, but not in the EU",
+          "summary": "Anthropic's proactive work agent checks email and calendar and picks up tasks on its own. It is now open to paid plans in over 150 countries; the EEA, the UK and Switzerland still have to wait.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Claude Duet ohne Warteliste, aber noch nicht in der EU",
+              "summary": "Der proaktive Agent von Anthropic prüft Mail und Kalender und erledigt Aufgaben von selbst. Er steht jetzt Bezahlplänen in über 150 Ländern offen; EWR, UK und Schweiz müssen noch warten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-11-gemini-transcribe-models",
+          "headline": "Google launches two new speech-to-text models",
+          "summary": "Gemini Transcribe Live 1 handles live calls in 88 languages, and Gemini Transcribe 1 turns recordings of up to eight hours into text. Both are in Google AI Studio; updates also reach the Gemini app and YouTube.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+          },
+          "tag": "Model Release",
+          "pulseId": "pulse-2026-12-10-gemini-transcribes-better",
+          "i18n": {
+            "de": {
+              "headline": "Google bringt zwei neue Modelle für Speech-to-Text",
+              "summary": "Gemini Transcribe Live 1 schreibt Live-Gespräche in 88 Sprachen mit, Gemini Transcribe 1 verarbeitet Aufnahmen bis zu acht Stunden. Beide gibt es in Google AI Studio, Updates kommen auch in die Gemini-App und zu YouTube."
+            }
+          }
+        },
+        {
+          "id": "2026-12-11-claude-copilot-eu-boundary",
+          "headline": "Claude in Microsoft Copilot can now stay in the EU",
+          "summary": "According to Microsoft, eligible EU and EFTA organizations can run Claude Opus 5.5 and Sonnet 5.5 in Copilot inside the EU Data Boundary since Dec 9. Admins pick EU hosting and turn off flex routing.",
+          "source": {
+            "name": "Microsoft",
+            "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Claude in Microsoft Copilot bleibt jetzt in der EU",
+              "summary": "Laut Microsoft können berechtigte Organisationen in EU und EFTA Claude Opus 5.5 und Sonnet 5.5 seit 9. Dezember in Copilot innerhalb der EU Data Boundary nutzen. Admins wählen dafür EU-Hosting und schalten Flex Routing ab."
+            }
+          }
+        },
+        {
+          "id": "2026-12-11-eu-product-act-covers-ai",
+          "headline": "EU proposes product rules that also cover AI and software",
+          "summary": "The European Commission's proposed Product Act would bundle product safety rules and add digital product passports. It would also apply to AI systems and software; Parliament and Council still have to agree.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/en/news/Product-passports-and-platform-checks-Online-sales-targeted-with-tougher-rules-11556731.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "EU-Kommission will Produktregeln auch für KI und Software",
+              "summary": "Der vorgeschlagene Product Act der EU-Kommission soll Produktregeln bündeln und digitale Produktpässe einführen. Er würde auch für KI-Systeme und Software gelten; Parlament und Rat müssen noch zustimmen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-11-alphafold-kinome-cell-signals",
+          "headline": "AlphaFold Kinome maps how cells pass on signals",
+          "summary": "Google DeepMind's new model predicts which enzymes switch proteins on and off inside cells. With EMBL-EBI it released over 150 million predictions for six species to help research into diseases like cancer.",
+          "source": {
+            "name": "Google DeepMind",
+            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "AlphaFold Kinome zeigt, wie Zellen Signale weitergeben",
+              "summary": "Das neue Modell von Google DeepMind sagt voraus, welche Enzyme in Zellen Proteine an- und ausschalten. Mit EMBL-EBI hat es über 150 Millionen Vorhersagen für sechs Arten veröffentlicht, etwa für die Krebsforschung."
+            }
+          }
+        },
+        {
+          "id": "2026-12-11-gpt-astra-molecular-structures",
+          "headline": "OpenAI tests GPT-6.2 Astra on molecular structures",
+          "summary": "With a new benchmark, OpenAI shows its model rebuilding molecular structures from cryo-electron microscopy data, in some cases at expert level by OpenAI's own measure. It hopes to speed up drug research.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+          },
+          "tag": "Benchmarks",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI testet GPT-6.2 Astra an Molekülstrukturen",
+              "summary": "Mit einem neuen Benchmark zeigt OpenAI, wie sein Modell Molekülstrukturen aus Daten der Kryo-Elektronenmikroskopie rekonstruiert, laut eigener Messung teils auf Expertenniveau. Das soll Medikamentenforschung beschleunigen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-11-time-person-of-year-amodei",
+          "headline": "TIME names Anthropic CEO Dario Amodei Person of the Year",
+          "summary": "The magazine picked the head of the Claude maker for 2026. TIME points to his role in the AI race and his push for AI safety.",
+          "source": {
+            "name": "TIME",
+            "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "TIME kürt Anthropic-Chef Dario Amodei zur Person des Jahres",
+              "summary": "Das Magazin hat den Chef des Claude-Herstellers für 2026 ausgewählt. TIME begründet das mit seiner Rolle im KI-Wettlauf und seinem Einsatz für KI-Sicherheit."
+            }
+          }
+        },
+        {
+          "id": "2026-12-11-qwen-svg-media-as-code",
+          "headline": "Qwen-SVG writes images, video and sound as code",
+          "summary": "Alibaba's Qwen team presented a research model that puts pictures, animation, text and audio into one editable SVG file. So far there is a paper and sample files, but no model weights to run.",
+          "source": {
+            "name": "GIGAZINE",
+            "url": "https://gigazine.net/gsc_news/en/20261211-qwen-svg"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Qwen-SVG erzeugt Bilder, Video und Ton als Code",
+              "summary": "Das Qwen-Team von Alibaba stellt ein Forschungsmodell vor, das Bilder, Animation, Text und Audio in eine bearbeitbare SVG-Datei packt. Bisher gibt es Paper und Beispiele, aber keine Model Weights zum Ausführen."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [
@@ -726,141 +862,6 @@
             "de": {
               "headline": "Neuer Benchmark: Können Agents allein Modelle trainieren?",
               "summary": "Bei PreTrainBench von Forschenden aus Tübingen und MATS sollen KI-Agents mit 16 H100-GPUs in 24 Stunden ein Base Model von Grund auf trainieren. Am besten schnitt Gemini 4 Neon mit durchschnittlich 35,6 Punkten ab."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "items": [
-        {
-          "id": "2026-12-04-qwen-4-runs-on-your-device",
-          "headline": "Qwen 4 arrives as an open model for local use",
-          "summary": "Alibaba's Qwen team released Qwen4-35B-A3B under Apache 2.0. It reads text, images and video, handles 1M tokens of context and uses only about 3.8B active parameters per token, so it can run on local hardware.",
-          "source": {
-            "name": "Hugging Face",
-            "url": "https://huggingface.co/blog/qwen4"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "Qwen 4 erscheint als offenes Modell für lokale Nutzung",
-              "summary": "Alibabas Qwen-Team hat Qwen4-35B-A3B unter Apache 2.0 veröffentlicht. Das Modell versteht Text, Bilder und Video, hat 1M Token Kontext und nutzt pro Token nur rund 3,8B aktive Parameter, läuft also auch lokal."
-            }
-          }
-        },
-        {
-          "id": "2026-12-04-minimax-m4-launches",
-          "headline": "MiniMax launches M4 with open weights promised",
-          "summary": "The Shanghai lab calls M4 its most capable model: 2.74T total parameters, 66B active, multimodal and with a 1M-token context window. It starts via API; MiniMax says the weights will follow.",
-          "source": {
-            "name": "MiniMax",
-            "url": "https://www.minimax.io/blog/m4"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "MiniMax startet M4, offene Gewichte sollen folgen",
-              "summary": "Das Labor aus Shanghai nennt M4 sein bisher stärkstes Modell: 2,74 Billionen Parameter, davon 66 Milliarden aktiv, multimodal und mit 1M Token Kontext. Zum Start gibt es M4 per API, die Gewichte sollen später kommen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-04-medgemma-2-calls-medical-tools",
-          "headline": "MedGemma 2 can now call medical tools",
-          "summary": "Google Research released MedGemma 2, an open health model built on Gemma 4. It adds tool calling and grounding for clinical workflows and comes in one size for servers and one for edge devices.",
-          "source": {
-            "name": "Google Research",
-            "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "MedGemma 2 kann medizinische Tools aufrufen",
-              "summary": "Google Research hat MedGemma 2 veröffentlicht, ein offenes Gesundheitsmodell auf Basis von Gemma 4. Neu sind tool calling und grounding für klinische Abläufe, dazu je eine Größe für Server und für Edge-Geräte."
-            }
-          }
-        },
-        {
-          "id": "2026-12-04-mistral-marks-ai-output",
-          "headline": "Mistral can now mark AI output as generated",
-          "summary": "Mistral added two marking layers: a hidden watermark in generated text and signed C2PA metadata for supported files. In the API, marking is off by default and is switched on per request.",
-          "source": {
-            "name": "Mistral AI",
-            "url": "https://mistral.ai/news/content-authenticity/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Mistral kann KI-Ausgaben jetzt kennzeichnen",
-              "summary": "Mistral kennzeichnet Ausgaben auf zwei Wegen: mit einem unsichtbaren Wasserzeichen im Text und mit signierten C2PA-Metadaten bei unterstützten Dateien. In der API ist das standardmäßig aus und wird pro Anfrage aktiviert."
-            }
-          }
-        },
-        {
-          "id": "2026-12-04-claude-platform-gets-terraform",
-          "headline": "Claude Platform can now be managed with Terraform",
-          "summary": "Anthropic launched a Terraform provider in beta. Teams can define workspaces, service accounts and Claude Managed Agents resources such as agents, vaults and skills as code.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Claude Platform lässt sich jetzt per Terraform steuern",
-              "summary": "Anthropic bietet einen Terraform-Provider als Beta an. Teams können damit Workspaces, Service-Accounts und Ressourcen der Claude Managed Agents wie Agents, Vaults und Skills als Code verwalten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-04-eu-drafts-rights-assessment-template",
-          "headline": "EU drafts a template for AI rights assessments",
-          "summary": "The European Commission published a draft template for the fundamental rights impact assessment that some deployers of high-risk AI must do from December 2027. Feedback is open until January 15, 2027.",
-          "source": {
-            "name": "Addleshaw Goddard",
-            "url": "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/technology/eu-ai-act-commission-publishes-draft-fundamental-rights-impact-assessment-template/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU legt Vorlage für Grundrechte-Prüfung bei KI vor",
-              "summary": "Die EU-Kommission hat den Entwurf einer Vorlage für die Grundrechte-Folgenabschätzung veröffentlicht, die manche Betreiber von Hochrisiko-KI ab Dezember 2027 brauchen. Feedback ist bis 15. Januar 2027 möglich."
-            }
-          }
-        },
-        {
-          "id": "2026-12-04-cognition-valued-at-78b",
-          "headline": "Devin maker Cognition is now valued at $78B",
-          "summary": "The AI coding startup raised more than $3B, three months after a round at $48B. Cognition says its annualized revenue grew from almost $900M in September to over $1.4B.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Devin-Entwickler Cognition jetzt 78 Mrd. Dollar wert",
-              "summary": "Das KI-Coding-Startup hat über 3 Mrd. Dollar eingesammelt, drei Monate nach einer Runde bei 48 Mrd. Dollar. Laut Cognition stieg der hochgerechnete Jahresumsatz seit September von knapp 900 Mio. auf über 1,4 Mrd. Dollar."
-            }
-          }
-        },
-        {
-          "id": "2026-12-04-tech-firms-urge-quantum-safe-crypto",
-          "headline": "Nine tech firms urge a fast move to quantum-safe crypto",
-          "summary": "Anthropic, OpenAI, Google, Apple, Microsoft and four others back US guidance to switch to NIST's post-quantum algorithms as soon as possible. Organizations should plan the move now.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Neun Techfirmen drängen auf quantensichere Verschlüsselung",
-              "summary": "Anthropic, OpenAI, Google, Apple, Microsoft und vier weitere Firmen unterstützen die US-Empfehlung, möglichst bald auf die post-quantum Verfahren des NIST umzusteigen. Firmen sollen den Wechsel jetzt planen."
             }
           }
         }
