@@ -1,7 +1,125 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T04:58:00+01:00",
+  "updatedAt": "2026-12-12T04:50:34+01:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "id": "2026-12-12-gpt-6-3-astra-launches",
+          "headline": "OpenAI launches GPT-6.3 Astra as its new flagship",
+          "summary": "OpenAI's new top model targets coding, design and professional work and understands audio and video directly. It is rolling out in ChatGPT, Codex and the API; Plus, Pro and Business get 3x the usage of GPT-6.2 Astra.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+          },
+          "tag": "Model Release",
+          "priority": "breaking",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI startet GPT-6.3 Astra als neues Topmodell",
+              "summary": "Das neue Spitzenmodell von OpenAI zielt auf Coding, Design und Büroarbeit und versteht Audio und Video direkt. Es kommt in ChatGPT, Codex und die API; Plus, Pro und Business erhalten dreimal so viel Nutzung wie bei GPT-6.2 Astra."
+            }
+          }
+        },
+        {
+          "id": "2026-12-12-claude-cowork-moves-to-cloud",
+          "headline": "Claude Cowork moves to the cloud, Dispatch is retired",
+          "summary": "Anthropic has retired Dispatch in Claude Cowork. Cowork now runs in the cloud, so tasks can be started and checked from web, desktop or mobile; Dispatch data can be saved for at least 30 days.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/changelog/dispatch-is-now-retired"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Claude Cowork läuft in der Cloud, Dispatch ist eingestellt",
+              "summary": "Anthropic hat Dispatch in Claude Cowork eingestellt. Cowork läuft jetzt in der Cloud, Aufgaben lassen sich per Web, Desktop oder Mobile starten und prüfen; Dispatch-Daten kann man mindestens 30 Tage sichern."
+            }
+          }
+        },
+        {
+          "id": "2026-12-12-nvidia-to-rent-not-sell-to-regional-clouds",
+          "headline": "Nvidia plans to rent, not sell, to regional clouds",
+          "summary": "In testimony to a US House committee, Jensen Huang said Nvidia will keep ownership of systems it supplies to regional cloud providers. Location checks are meant to stop chips from being diverted to China.",
+          "source": {
+            "name": "The Register",
+            "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Nvidia will regionalen Clouds nur noch vermieten",
+              "summary": "Vor einem Ausschuss des US-Repräsentantenhauses sagte Jensen Huang, Nvidia behalte künftig das Eigentum an Systemen für regionale Cloud-Anbieter. Standortprüfungen sollen verhindern, dass Chips nach China gelangen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-12-mistral-open-arabic-speech-model",
+          "headline": "Mistral releases open real-time Arabic speech model",
+          "summary": "Voxtral Mini 4B Realtime Arabic transcribes Arabic dialects, including Moroccan Darija, while the audio is still coming in. It was built with Morocco's digital ministry and is available on Hugging Face.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Mistral bringt offenes Echtzeit-Modell für Arabisch",
+              "summary": "Voxtral Mini 4B Realtime Arabic transkribiert arabische Dialekte wie marokkanisches Darija, während das Audio noch läuft. Entwickelt wurde es mit Marokkos Digitalministerium, die Weights liegen auf Hugging Face."
+            }
+          }
+        },
+        {
+          "id": "2026-12-12-anthropic-cofounder-gifts-shares-to-kids",
+          "headline": "Anthropic co-founder to gift shares to US children",
+          "summary": "Tom Brown and his wife plan to give some of their Anthropic stock to nearly 20 million American children born from 2022 to 2026, through tax-advantaged Trump Accounts.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic-Mitgründer verschenkt Aktien an US-Kinder",
+              "summary": "Tom Brown und seine Frau wollen einen Teil ihrer Anthropic-Aktien an fast 20 Millionen US-Kinder der Jahrgänge 2022 bis 2026 verschenken, über steuerbegünstigte Trump Accounts."
+            }
+          }
+        },
+        {
+          "id": "2026-12-12-synthid-detector-checks-c2pa",
+          "headline": "Google's SynthID Detector now reads content credentials",
+          "summary": "The checker now looks for C2PA provenance data as well as hidden SynthID watermarks in images, video and audio. Google Cloud also opened its Verify AI API for images, though access needs approval.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "SynthID Detector prüft jetzt auch Content Credentials",
+              "summary": "Das Tool sucht in Bildern, Videos und Audio neben unsichtbaren SynthID-Wasserzeichen jetzt auch nach C2PA-Herkunftsdaten. Google Cloud öffnet zudem die Verify AI API für Bilder, Zugang nur nach Freigabe."
+            }
+          }
+        },
+        {
+          "id": "2026-12-12-gemini-app-adds-plugins",
+          "headline": "Gemini app adds plugins for work, travel and business",
+          "summary": "Plugins bundle connected apps and ready-made skills by topic, and users call them in chat with an @ mention. The first three cover productivity, travel planning and small business, for users 18 and older.",
+          "source": {
+            "name": "Google Workspace",
+            "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Gemini-App bekommt Plugins für Arbeit, Reisen und Business",
+              "summary": "Plugins bündeln verbundene Apps und fertige Skills nach Thema und lassen sich im Chat per @-Erwähnung aufrufen. Die ersten drei decken Produktivität, Reiseplanung und kleine Firmen ab, ab 18 Jahren."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "items": [
@@ -727,141 +845,6 @@
             "de": {
               "headline": "CoreWeave leiht sich 4,3 Mrd. Dollar gegen GPUs",
               "summary": "Der KI-Cloud-Anbieter hat seinen achten Kredit dieser Art platziert. Abgesichert ist er durch GPUs, das Geld finanziert Rechenkapazität für bereits unterschriebene Kundenverträge."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "items": [
-        {
-          "id": "2026-12-05-mistral-crashtral-predicts-crashes",
-          "headline": "Mistral's Crashtral predicts car crashes in seconds",
-          "summary": "Mistral introduced Crashtral, its first physics foundation model. It predicts within seconds how a whole vehicle deforms in a frontal impact; it is an early preview, with open weights planned for January 2027.",
-          "source": {
-            "name": "Mistral AI",
-            "url": "https://mistral.ai/news/mistral-crash-dynamics/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Mistrals Crashtral sagt Crashverläufe in Sekunden voraus",
-              "summary": "Mistral stellt mit Crashtral sein erstes Foundation Model für Physik vor. Es berechnet in Sekunden, wie sich ein ganzes Auto beim Frontalaufprall verformt. Noch ist es eine frühe Vorschau, offene Gewichte sollen im Januar 2027 folgen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-05-openai-claims-poincare-counterexample",
-          "headline": "OpenAI claims to have disproved a famous math conjecture",
-          "summary": "OpenAI's math repository now holds six manuscripts claiming that the smooth 4D Poincaré conjecture is false. A Lean proof for the core result is included.",
-          "source": {
-            "name": "GitHub (OpenAI)",
-            "url": "https://github.com/openai/math/blob/main/history.md"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI will berühmte Mathe-Vermutung widerlegt haben",
-              "summary": "Im Mathe-Repository von OpenAI liegen jetzt sechs Manuskripte, laut denen die glatte Poincaré-Vermutung in vier Dimensionen falsch ist. Für das Kernergebnis liegt ein Beweis in Lean bei."
-            }
-          }
-        },
-        {
-          "id": "2026-12-05-nsa-asked-labs-to-pause-crypto-research",
-          "headline": "NSA reportedly asked AI labs to pause crypto research",
-          "summary": "According to the New York Times and Financial Times, the NSA asked OpenAI and Anthropic to keep research on attacking encryption within small, sealed-off teams. None of the three has confirmed or denied this.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "NSA soll KI-Labore um Krypto-Pause gebeten haben",
-              "summary": "Laut New York Times und Financial Times bat die NSA OpenAI und Anthropic, Forschung zu Angriffen auf Verschlüsselung nur noch in abgeschotteten Teams zu betreiben. Bestätigt oder dementiert hat das bisher keine Seite."
-            }
-          }
-        },
-        {
-          "id": "2026-12-05-google-pillowfort-builds-games",
-          "headline": "Google's Pillowfort turns ideas into playable games",
-          "summary": "Google Labs launched Pillowfort, an experimental web canvas that uses Gemini 4 to build 2D and 3D browser games from prompts, sketches or remixes. It is not yet available in the EU.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Googles Pillowfort baut Spiele aus Ideen und Skizzen",
-              "summary": "Google Labs startet Pillowfort, eine experimentelle Web-Oberfläche, die mit Gemini 4 aus einem Prompt, einer Skizze oder einem Remix spielbare 2D- und 3D-Spiele erzeugt. In der EU ist das Tool noch nicht verfügbar."
-            }
-          }
-        },
-        {
-          "id": "2026-12-05-google-search-adds-gemini-4-neon",
-          "headline": "Google Search can now answer with Gemini 4 Neon",
-          "summary": "AI Pro and Ultra subscribers can now pick Gemini 4 Neon or Carbon in Search's AI Mode via the plus menu. Gemini 4 Hydrogen stays the default model.",
-          "source": {
-            "name": "9to5Google",
-            "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Google-Suche antwortet jetzt auch mit Gemini 4 Neon",
-              "summary": "Wer AI Pro oder Ultra abonniert hat, kann im AI Mode der Google-Suche über das Plus-Menü jetzt Gemini 4 Neon oder Carbon wählen. Standard bleibt Gemini 4 Hydrogen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-05-ten-voluntary-ai-principles-published",
-          "headline": "Ten voluntary AI principles presented in London",
-          "summary": "The Ditchley Foundation published the Dumfries House Principles, ten non-binding rules for human-centred AI that grew out of talks convened by King Charles. They stress caution at the frontier and human accountability.",
-          "source": {
-            "name": "Ditchley Foundation",
-            "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Zehn freiwillige KI-Prinzipien in London vorgestellt",
-              "summary": "Die Ditchley Foundation hat die Dumfries House Principles veröffentlicht: zehn unverbindliche Regeln für menschenzentrierte KI, entstanden aus Gesprächen auf Einladung von König Charles. Sie betonen Vorsicht und menschliche Verantwortung."
-            }
-          }
-        },
-        {
-          "id": "2026-12-05-openai-makes-revenue-top-metric",
-          "headline": "OpenAI makes revenue its top metric ahead of IPO",
-          "summary": "In an internal memo seen by CNBC, president Greg Brockman told staff that top-line revenue will be OpenAI's most important business metric. The company is eyeing a stock market debut in 2027.",
-          "source": {
-            "name": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI macht Umsatz vor Börsengang zur Top-Kennzahl",
-              "summary": "In einem internen Memo, das CNBC vorliegt, nennt Präsident Greg Brockman den Umsatz die wichtigste Geschäftskennzahl von OpenAI. Das Unternehmen peilt einen Börsengang im Jahr 2027 an."
-            }
-          }
-        },
-        {
-          "id": "2026-12-05-pretrainbench-tests-agent-pretraining",
-          "headline": "New benchmark tests if agents can train models alone",
-          "summary": "PreTrainBench, from Tübingen and MATS researchers, gives AI agents 16 H100 GPUs for 24 hours to pre-train a base model from scratch. Gemini 4 Neon scored best with an average of 35.6.",
-          "source": {
-            "name": "PreTrainBench",
-            "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Neuer Benchmark: Können Agents allein Modelle trainieren?",
-              "summary": "Bei PreTrainBench von Forschenden aus Tübingen und MATS sollen KI-Agents mit 16 H100-GPUs in 24 Stunden ein Base Model von Grund auf trainieren. Am besten schnitt Gemini 4 Neon mit durchschnittlich 35,6 Punkten ab."
             }
           }
         }
