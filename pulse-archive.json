@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-11-chatgpt-watches-videos",
+    "date": "2026-12-11T19:11:38.000Z",
+    "tag": "Model Release",
+    "headline": "GPT-6.3 Astra hears video",
+    "hook": "OpenAI released GPT-6.3 Astra on December 11. For the first time, the company says, the model perceives motion and sound in a recording directly instead of relying on a transcript or still frames.",
+    "de": {
+      "headline": "Astra hört und sieht Videos",
+      "hook": "OpenAI hat am 11. Dezember GPT-6.3 Astra veröffentlicht. Erstmals soll das Modell Bewegung und Ton in einer Aufnahme direkt wahrnehmen, statt sich auf eine Abschrift oder Standbilder zu stützen."
+    }
+  },
+  {
     "id": "pulse-2026-12-11-ai-finds-146-firefox-bugs",
     "date": "2026-12-11T12:00:00.000Z",
     "tag": "Autonomous Agent",
@@ -30,6 +41,17 @@
     "de": {
       "headline": "Anthropic: Risiko gestiegen",
       "hook": "Anthropic hat seinen Risikobericht vom August aktualisiert: Das katastrophale Risiko durch Misalignment gilt weiter als „niedrig“, ist aber gestiegen, das Risiko automatisierter KI-Forschung heißt jetzt „unsicher“."
+    }
+  },
+  {
+    "id": "pulse-2026-12-10-check-where-a-photo-came-from",
+    "date": "2026-12-10T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "SynthID checks file history",
+    "hook": "Google's SynthID Detector now reads C2PA Content Credentials as well as SynthID watermarks, so one upload shows both an AI mark and a record of how a file was made.",
+    "de": {
+      "headline": "Google prüft Dateiherkunft",
+      "hook": "Googles SynthID Detector liest jetzt neben SynthID-Wasserzeichen auch C2PA Content Credentials. Ein Upload zeigt damit sowohl eine KI-Markierung als auch, wie eine Datei entstanden ist."
     }
   },
   {
