@@ -22,6 +22,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-11-ai-helpers-fail-long-tasks",
+    "date": "2026-12-11T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "Meta's agents pass 1 in 4",
+    "hook": "Meta Superintelligence Labs introduced PSIVal on December 11, a benchmark that tests personal agents across weeks of simulated life. On 37 scenarios, Meta says, even its strongest model barely passes one run in four.",
+    "de": {
+      "headline": "Meta prüft Agents im Alltag",
+      "hook": "Meta Superintelligence Labs hat am 11. Dezember PSIVal vorgestellt, einen Benchmark, der persönliche Agents über Wochen in einem simulierten Alltag testet. In 37 Szenarien besteht laut Meta selbst das stärkste Modell kaum jeden vierten Durchlauf."
+    }
+  },
+  {
     "id": "pulse-2026-12-10-chrome-skills-use-your-files",
     "date": "2026-12-10T19:07:02.000Z",
     "tag": "Tools",
