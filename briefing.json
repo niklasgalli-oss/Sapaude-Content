@@ -1,7 +1,125 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T04:50:34+01:00",
+  "updatedAt": "2026-12-13T04:42:23+01:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "id": "2026-12-13-openai-revenue-slowdown-report",
+          "headline": "OpenAI reportedly missed most November sales goals",
+          "summary": "According to a Wall Street Journal report, OpenAI's enterprise product fell 42% short of its November target and consumer subscriptions also lagged. Corporate sales reportedly grew just 1% month over month.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI verfehlt laut Bericht die meisten Umsatzziele",
+              "summary": "Laut Wall Street Journal lag OpenAIs Enterprise-Produkt im November 42 % unter Plan, auch die Abos blieben hinter den Zielen. Das Firmenkundengeschäft wuchs demnach nur um 1 % zum Vormonat."
+            }
+          }
+        },
+        {
+          "id": "2026-12-13-copilot-decision-models",
+          "headline": "GitHub Copilot adds decision models for automations",
+          "summary": "A public preview lets scripts and agents ask Copilot structured yes/no, multiple-choice or scoring questions and get probabilities back in one pass, via the Copilot SDK or CLI, on all plans.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+          },
+          "tag": "Tools",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "GitHub Copilot bringt Decision Models für Automationen",
+              "summary": "In einer Public Preview können Skripte und Agents Copilot strukturierte Ja/Nein-, Auswahl- oder Bewertungsfragen stellen und bekommen Wahrscheinlichkeiten zurück, per SDK oder CLI, in allen Plänen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-13-openai-unverified-ai-math-proofs",
+          "headline": "OpenAI posts unverified AI proofs of famous math problems",
+          "summary": "OpenAI added manuscripts by an unnamed internal model to its public math repository that claim proofs of the abc conjecture and an extended Riemann hypothesis. No independent mathematician has confirmed them yet.",
+          "source": {
+            "name": "CuriousLM",
+            "url": "https://curiouslm.com/blog/openai-abc-conjecture-riemann-hypothesis-manuscripts-lean"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI veröffentlicht ungeprüfte KI-Mathebeweise",
+              "summary": "OpenAI hat Manuskripte eines internen Modells in sein öffentliches Mathe-Repo gestellt, die Beweise der abc-Vermutung und einer erweiterten Riemann-Vermutung beanspruchen. Unabhängig bestätigt ist noch keiner."
+            }
+          }
+        },
+        {
+          "id": "2026-12-13-gemini-live-talk-and-type",
+          "headline": "Gemini Live now lets you talk and type at once",
+          "summary": "A redesign rolling out in the Gemini app on Android and iOS lets you type a prompt while a voice conversation stays active, and interrupt a spoken answer with a new question.",
+          "source": {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "In Gemini Live kann man jetzt sprechen und tippen",
+              "summary": "Ein Redesign in der Gemini-App für Android und iOS erlaubt Texteingaben, während das Sprachgespräch aktiv bleibt; gesprochene Antworten lassen sich per Stimme mit einer neuen Frage unterbrechen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-13-eu-ai-cyber-grand-challenge",
+          "headline": "EU funds a €15M contest for AI that fixes security bugs",
+          "summary": "The European Commission's new Grand Challenge seeks AI tools that help remediate software vulnerabilities and rewards solutions with a credible path to deployment. Mistral AI, AIT and KTH will run it.",
+          "source": {
+            "name": "European Commission",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "EU startet 15-Mio.-Wettbewerb für KI gegen Sicherheitslücken",
+              "summary": "Die EU-Kommission sucht per Grand Challenge KI-Tools, die beim Beheben von Software-Schwachstellen helfen; prämiert werden Lösungen mit realistischem Weg in den Einsatz. Ausrichter sind Mistral AI, AIT und KTH."
+            }
+          }
+        },
+        {
+          "id": "2026-12-13-safety-staff-back-ai-slowdown-bill",
+          "headline": "Former lab safety staff push for an AI slowdown law",
+          "summary": "Two former safety employees of Anthropic and OpenAI joined the nonprofit Encode, which co-sponsors California bill SB 27. The proposal would let the state limit compute for frontier AI research.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Frühere Safety-Leute werben für eine KI-Bremse per Gesetz",
+              "summary": "Zwei frühere Safety-Mitarbeitende von Anthropic und OpenAI sind zur NGO Encode gewechselt, die den kalifornischen Gesetzentwurf SB 27 unterstützt. Er würde dem Staat erlauben, Compute für Frontier-KI zu begrenzen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-13-google-reportedly-pauses-mercor",
+          "headline": "Google reportedly pauses work with data firm Mercor",
+          "summary": "Forbes reports that Google, one of Mercor's biggest customers, has paused work with the AI data labeling startup; sources say it is unrelated to claims about its China business. Google declined to comment.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Google pausiert laut Bericht Arbeit mit Datenfirma Mercor",
+              "summary": "Laut Forbes hat Google, einer der größten Kunden, die Zusammenarbeit mit dem Data-Labeling-Startup Mercor pausiert; Quellen zufolge ohne Bezug zu den China-Vorwürfen. Google äußerte sich nicht."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "items": [
@@ -726,125 +844,6 @@
             "de": {
               "headline": "Vals AI macht Eval-Plattform Valkyrie Open Source",
               "summary": "Valkyrie führt agentische Benchmarks in großem Stil aus, mit Sandboxes, CLI und Python-SDK. Die Plattform lässt sich unter AGPL-3.0 selbst hosten."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "items": [
-        {
-          "id": "2026-12-06-openai-anthropic-confirm-crypto-flaws",
-          "headline": "OpenAI and Anthropic confirm AI found crypto flaws",
-          "summary": "In a joint statement, both labs say unreleased models found long-standing weaknesses in some internet cryptography. They see no immediate public threat and will move their own systems to post-quantum crypto in the first half of 2027.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI und Anthropic bestätigen Krypto-Schwächen",
-              "summary": "Laut gemeinsamer Erklärung fanden unveröffentlichte Modelle beider Labs seit jeher bestehende Schwächen in Teilen der Internet-Kryptografie. Akute Gefahr sehen sie nicht, eigene Systeme stellen sie bis Mitte 2027 auf Post-Quanten-Krypto um."
-            }
-          }
-        },
-        {
-          "id": "2026-12-06-anthropic-loss-cannot-pace-ai",
-          "headline": "Anthropic says loss alone can't pace frontier AI",
-          "summary": "Chief science officer Jared Kaplan published Anthropic's pretraining loss curve in reply to OpenAI. He argues loss misses gains from reinforcement learning and is easy to game, and proposes combining several capability measures.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic: Loss allein taugt nicht als KI-Bremse",
-              "summary": "Chief Science Officer Jared Kaplan legt Anthropics Pretraining-Loss-Kurve offen, als Antwort auf OpenAI. Loss übersehe Fortschritte durch Reinforcement Learning und lasse sich leicht schönen. Er will mehrere Messgrößen kombinieren."
-            }
-          }
-        },
-        {
-          "id": "2026-12-06-claude-code-plugins-from-git",
-          "headline": "Claude Code installs plugins straight from Git",
-          "summary": "Version 2.1.337 adds /plugin install, which takes a git@, https or owner/repo address and makes the plugin usable right away; running skills can now also move to the background in desktop and cloud sessions.",
-          "source": {
-            "name": "GitHub (Anthropic)",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Claude Code installiert Plugins direkt aus Git",
-              "summary": "Version 2.1.337 bringt /plugin install: Eine git@-, https- oder owner/repo-Adresse genügt, und das Plugin ist sofort nutzbar. Laufende Skills lassen sich in Desktop- und Cloud-Sitzungen zudem in den Hintergrund schieben."
-            }
-          }
-        },
-        {
-          "id": "2026-12-06-amazon-chronos-3-text-forecasts",
-          "headline": "Amazon's Chronos-3 steers forecasts with plain text",
-          "summary": "Amazon's new time-series foundation model also takes context such as an upcoming holiday as text. On Amazon's fev-text benchmark, that context cut forecast error by about 30% on average.",
-          "source": {
-            "name": "Amazon Science",
-            "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Amazons Chronos-3 lenkt Prognosen per Text",
-              "summary": "Amazons neues Time-Series Foundation Model versteht zusätzlich Kontext wie einen bevorstehenden Feiertag als Text. Im fev-text-Benchmark senkte das den Prognosefehler laut Amazon im Schnitt um rund 30 Prozent."
-            }
-          }
-        },
-        {
-          "id": "2026-12-06-tinsel-alpha-free-on-openrouter",
-          "headline": "Free stealth model Tinsel Alpha lands on OpenRouter",
-          "summary": "OpenRouter offers Tinsel Alpha for free: a small model from an unnamed provider for code edits, tool calls and document extraction, with a 1M-token context. The provider may keep prompts but not train on them.",
-          "source": {
-            "name": "OpenRouter",
-            "url": "https://openrouter.ai/stealth/tinsel-alpha"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Gratis-Stealth-Modell Tinsel Alpha auf OpenRouter",
-              "summary": "OpenRouter bietet Tinsel Alpha kostenlos an: ein kleines Modell eines ungenannten Anbieters für Code-Edits, Tool Calls und Dokumentauswertung mit 1M-Token-Kontext. Prompt-Inhalte darf er speichern, aber nicht fürs Training nutzen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-06-china-drafts-humanoid-emotion-rules",
-          "headline": "China drafts rules for emotional humanoid robots",
-          "summary": "China's industry ministry proposed a standard under which AI humanoids must keep reminding users they are machines and let emotional companion modes be switched off in one step. Comments are open until December 9.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "China plant Regeln für emotionale Humanoiden",
-              "summary": "Chinas Industrieministerium schlägt eine Norm vor: KI-Humanoiden sollen Nutzer regelmäßig daran erinnern, dass sie Maschinen sind, und emotionale Begleitmodi mit einem Schritt abschaltbar machen. Stellungnahmen bis 9. Dezember."
-            }
-          }
-        },
-        {
-          "id": "2026-12-06-coreweave-gpu-backed-loan",
-          "headline": "CoreWeave raises a $4.3B loan backed by GPUs",
-          "summary": "The AI cloud provider priced its eighth loan of this kind. It is secured by GPUs and finances computing capacity for customer contracts that are already signed.",
-          "source": {
-            "name": "Investing.com",
-            "url": "https://www.investing.com/news/company-news/coreweave-prices-43-billion-gpubacked-loan-to-fund-ai-expansion-5069355"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "CoreWeave leiht sich 4,3 Mrd. Dollar gegen GPUs",
-              "summary": "Der KI-Cloud-Anbieter hat seinen achten Kredit dieser Art platziert. Abgesichert ist er durch GPUs, das Geld finanziert Rechenkapazität für bereits unterschriebene Kundenverträge."
             }
           }
         }
