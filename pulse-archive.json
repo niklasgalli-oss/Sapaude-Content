@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-12-gemini-live-talk-and-type",
+    "date": "2026-12-12T19:14:00.000Z",
+    "tag": "Tools",
+    "headline": "Gemini Live: talk and type",
+    "hook": "Google is rolling out a redesign of Gemini Live in the Gemini app. You can now tap \"Ask Gemini\" and type a prompt while the voice session stays active, 9to5Google reported on December 12.",
+    "de": {
+      "headline": "Gemini Live lernt Tippen",
+      "hook": "Google verteilt eine neue Oberfläche für Gemini Live in der Gemini-App. Über das Feld „Ask Gemini“ lässt sich jetzt ein Prompt tippen, während das Sprachgespräch weiterläuft, berichtet 9to5Google."
+    }
+  },
+  {
     "id": "pulse-2026-12-11-chatgpt-watches-videos",
     "date": "2026-12-11T19:11:38.000Z",
     "tag": "Model Release",
