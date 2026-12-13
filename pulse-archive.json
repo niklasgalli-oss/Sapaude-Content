@@ -11,6 +11,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-12-ai-riemann-proof-passes-checks",
+    "date": "2026-12-12T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "AI proof passes Lean checks",
+    "hook": "OpenAI has posted a proof of the extended Riemann hypothesis written by an unnamed internal model. Two outside mathematicians report that its Lean code passed every check on December 12. A human review of the argument is still missing.",
+    "de": {
+      "headline": "KI-Beweis besteht Lean-Test",
+      "hook": "OpenAI hat einen Beweis der erweiterten Riemann-Vermutung veröffentlicht, den ein nicht benanntes internes Modell erstellt hat. Zwei externe Mathematiker melden, dass der Lean-Code am 12. Dezember alle Prüfungen bestanden hat. Eine Begutachtung durch Menschen steht noch aus."
+    }
+  },
+  {
     "id": "pulse-2026-12-11-chatgpt-watches-videos",
     "date": "2026-12-11T19:11:38.000Z",
     "tag": "Model Release",
