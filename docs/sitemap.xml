@@ -77,6 +77,14 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-14-gemini-agent-runs-errands/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-14-telekom-translates-calls/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-12-gemini-live-talk-and-type/</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
@@ -117,14 +125,6 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-12-10-gemini-transcribes-better/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/2026-12-09-mac-app-takes-meeting-notes/</loc>
-    <lastmod>2026-12-09</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-14/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -151,6 +151,14 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-08/</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-14-gemini-agent-runs-errands/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-14-telekom-translates-calls/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-12-gemini-live-talk-and-type/</loc>
@@ -193,14 +201,6 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-10-gemini-transcribes-better/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-09-mac-app-takes-meeting-notes/</loc>
-    <lastmod>2026-12-09</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-14/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -637,6 +637,10 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-09-mac-app-takes-meeting-notes/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-09-midjourney-previews-as-you-type/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
@@ -647,6 +651,10 @@
   <url>
     <loc>https://sapaude.app/briefing/2026-12-09-what-one-ai-query-costs/</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-10-gemini-transcribes-better/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-11-08/</loc>
@@ -770,7 +778,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -1177,6 +1185,10 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-09-mac-app-takes-meeting-notes/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/2026-12-09-midjourney-previews-as-you-type/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
@@ -1187,6 +1199,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-09-what-one-ai-query-costs/</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-10-gemini-transcribes-better/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-08/</loc>
@@ -1307,6 +1323,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-07/</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-12-14/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-12-12/</loc>
@@ -1586,7 +1606,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-12-14/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-12-12/</loc>
@@ -1866,7 +1890,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>

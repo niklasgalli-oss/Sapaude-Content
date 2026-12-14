@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-14-gemini-agent-runs-errands",
+    "date": "2026-12-14T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Gemini gets an agent tab",
+    "hook": "Google has added an agent tab to the Gemini app: one continuous conversation that sends a morning rundown, flags urgent mail and handles errands in the background. It starts in four countries, not in Germany.",
+    "de": {
+      "headline": "Gemini bekommt Agent-Tab",
+      "hook": "Google baut einen Agent-Tab in die Gemini-App ein: ein durchgehender Chat, der morgens einen Überblick liefert, auf dringende Mails hinweist und Erledigungen im Hintergrund übernimmt. Zum Start in vier Ländern, Deutschland gehört nicht dazu."
+    }
+  },
+  {
+    "id": "pulse-2026-12-14-telekom-translates-calls",
+    "date": "2026-12-14T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Telekom translates calls",
+    "hook": "From December 15, Deutsche Telekom customers in Germany can bring an AI assistant into ordinary mobile calls. The Magenta AI Assistant translates live, summarises conversations and answers questions, with no extra app.",
+    "de": {
+      "headline": "Telekom übersetzt Anrufe",
+      "hook": "Ab 15. Dezember können Telekom-Kunden in Deutschland eine KI in normale Mobilfunkgespräche holen. Der Magenta AI Assistant übersetzt live, fasst Telefonate zusammen und beantwortet Fragen, ohne zusätzliche App."
+    }
+  },
+  {
     "id": "pulse-2026-12-12-gemini-live-talk-and-type",
     "date": "2026-12-12T19:14:00.000Z",
     "tag": "Tools",
