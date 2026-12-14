@@ -1,7 +1,142 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T04:42:23+01:00",
+  "updatedAt": "2026-12-14T04:41:40+01:00",
   "days": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "id": "2026-12-14-whatsapp-drops-rival-ai-agents",
+          "headline": "WhatsApp drops rival AI agents outside Europe",
+          "summary": "From December 14, Meta blocks third-party general-purpose AI assistants on WhatsApp in most countries, while its own Muse agent stays. The EU, Brazil and Turkey are exempt for now due to regulator orders.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "WhatsApp sperrt fremde KI-Agenten außerhalb Europas",
+              "summary": "Ab dem 14. Dezember blockiert Meta in den meisten Ländern allgemeine KI-Assistenten von Drittanbietern auf WhatsApp, der eigene Agent Muse bleibt. EU, Brasilien und Türkei sind wegen Behördenauflagen vorerst ausgenommen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-14-aleph-alpha-bienenelfe-mini",
+          "headline": "Aleph Alpha releases a small open German-English model",
+          "summary": "Bienenelfe-Mini is a research-focused mixture-of-experts model with 11.9B total and 0.65B active parameters. It runs on a single GPU, and the weights are on Hugging Face under Apache 2.0.",
+          "source": {
+            "name": "Aleph Alpha",
+            "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Aleph Alpha veröffentlicht kleines offenes Modell",
+              "summary": "Bienenelfe-Mini ist ein Mixture-of-Experts-Modell für die Forschung mit 11,9 Mrd. Parametern, davon 0,65 Mrd. aktiv. Es läuft auf einer einzelnen GPU, die Weights stehen unter Apache 2.0 auf Hugging Face."
+            }
+          }
+        },
+        {
+          "id": "2026-12-14-cryptographers-push-back-on-ai-limits",
+          "headline": "Cryptographers push back on AI code-breaking limits",
+          "summary": "In an open letter, cryptography researchers argue that OpenAI's and Anthropic's new limits on cryptanalysis could slow security research. Anthropic itself says the safeguards may block some legitimate math work.",
+          "source": {
+            "name": "Scientific American",
+            "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Kryptografen kritisieren Code-Breaking-Sperren",
+              "summary": "In einem offenen Brief warnen Kryptografie-Forschende, dass die neuen Grenzen von OpenAI und Anthropic für Kryptoanalyse die Sicherheitsforschung bremsen könnten. Anthropic räumt ein, dass auch legitime Mathe-Arbeit blockiert werden kann."
+            }
+          }
+        },
+        {
+          "id": "2026-12-14-g20-leaders-press-ai-ceos-on-cyber",
+          "headline": "G20 leaders press AI bosses on cyberattacks",
+          "summary": "In Miami, the leaders of Australia, Canada, Germany and Mexico met the heads of OpenAI, Anthropic and Google and asked them to help counter cyberattacks boosted by frontier models.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "G20-Spitzen fordern KI-Firmen zur Cyberabwehr auf",
+              "summary": "In Miami trafen die Regierungschefs von Australien, Kanada, Deutschland und Mexiko die CEOs von OpenAI, Anthropic und Google. Sie verlangten Hilfe gegen Cyberangriffe, die durch Frontier-Modelle verstärkt werden."
+            }
+          }
+        },
+        {
+          "id": "2026-12-14-nvidia-nanolize-slims-codebases",
+          "headline": "Nvidia's nanolize has agents rewrite bloated code",
+          "summary": "The open harness lets coding agents like Claude Code or Codex rebuild a repository from scratch, checked against frozen tests. In NVIDIA's tests, code shrank by about 45% on average.",
+          "source": {
+            "name": "NVIDIA Research",
+            "url": "https://nvlabs.github.io/nanolize/"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Nvidias nanolize lässt Agents Code verschlanken",
+              "summary": "Das offene Harness lässt Coding Agents wie Claude Code oder Codex ein Repository neu schreiben, geprüft gegen eingefrorene Tests. In NVIDIAs Tests schrumpfte der Code im Schnitt um rund 45 %."
+            }
+          }
+        },
+        {
+          "id": "2026-12-14-un-panel-ai-risks-for-children",
+          "headline": "UN expert panel lists 10 AI risks for children",
+          "summary": "A new brief from the UN's scientific panel on AI says the evidence on harms such as exploitation, harmful content and emotional dependence on human-like AI is strong enough to act on now.",
+          "source": {
+            "name": "United Nations",
+            "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "UN-Gremium nennt 10 KI-Risiken für Kinder",
+              "summary": "Laut einem neuen Bericht des wissenschaftlichen KI-Gremiums der UN reicht die Datenlage zu Schäden wie Missbrauch, schädlichen Inhalten und emotionaler Abhängigkeit von menschenähnlicher KI schon jetzt zum Handeln."
+            }
+          }
+        },
+        {
+          "id": "2026-12-14-california-ai-emergency-shutdown-order",
+          "headline": "California prepares for emergency AI shutdowns",
+          "summary": "A new executive order from Governor Newsom tells state agencies to draft guidance for shutting down dangerous AI models in an emergency and to prepare caps on AI that improves itself.",
+          "source": {
+            "name": "Governor of California",
+            "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Kalifornien bereitet Notabschaltung von KI vor",
+              "summary": "Per Executive Order weist Gouverneur Newsom Behörden an, Leitlinien für die Notabschaltung gefährlicher KI-Modelle zu erarbeiten und Obergrenzen für sich selbst verbessernde KI vorzubereiten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-14-openai-eyes-early-2027-ipo",
+          "headline": "OpenAI reportedly eyes an IPO in early 2027",
+          "summary": "According to Business Insider, OpenAI is telling IPO industry contacts it hopes to go public in the first half of 2027. Size and valuation are still open, and OpenAI declined to comment.",
+          "source": {
+            "name": "Business Insider",
+            "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI peilt laut Bericht Börsengang 2027 an",
+              "summary": "Laut Business Insider signalisiert OpenAI der IPO-Branche, im ersten Halbjahr 2027 an die Börse gehen zu wollen. Volumen und Bewertung sind offen, OpenAI äußerte sich nicht dazu."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "items": [
@@ -726,124 +861,6 @@
             "de": {
               "headline": "Open-Weight-Modelle verarbeiten 76 % der OpenRouter-Tokens",
               "summary": "Laut OpenRouter stieg der Anteil von Open-Weight-Modellen auf der Plattform in diesem Jahr von rund 30 auf 76 % aller Tokens. Am 10. Dezember spricht das Team live mit Hugging Face über die Gründe."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "items": [
-        {
-          "id": "2026-12-07-nsa-weighs-ai-crypto-curbs",
-          "headline": "NSA weighs limits on AI-driven crypto research",
-          "summary": "Per Reuters sources, the NSA is considering security clearances for AI staff doing sensitive cryptography work and a first look at major findings. Sam Altman said the government wants oversight.",
-          "source": {
-            "name": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "NSA erwägt Auflagen für KI-Kryptoforschung",
-              "summary": "Laut Reuters-Quellen prüft die NSA Sicherheitsfreigaben für KI-Teams in der Kryptoforschung und will wichtige Funde zuerst sehen. Sam Altman sagt, die US-Regierung strebe Aufsicht an."
-            }
-          }
-        },
-        {
-          "id": "2026-12-07-apple-mulls-agent-app-store",
-          "headline": "Apple reportedly mulls an App Store for AI agents",
-          "summary": "Bloomberg reports internal talks about bundling agents with apps, so installing an app could add its agent for Siri. It is a discussion, not an announced plan.",
-          "source": {
-            "name": "The Verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Apple erwägt angeblich App Store für KI-Agenten",
-              "summary": "Laut Bloomberg diskutiert Apple intern, Agents mit Apps zu bündeln: Wer eine App installiert, bekäme den passenden Agent für Siri dazu. Angekündigt ist noch nichts."
-            }
-          }
-        },
-        {
-          "id": "2026-12-07-artex-tool-linked-to-us-breaches",
-          "headline": "Open-source AI hacking tool tied to US agency breaches",
-          "summary": "US officials told the NYT that China-linked hackers likely used Artex, an agent-based pentesting tool, in breaches at the CIA, FBI and USDA. How serious the breaches were is unclear.",
-          "source": {
-            "name": "The Next Web",
-            "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "KI-Hacking-Tool mit Angriffen auf US-Behörden verknüpft",
-              "summary": "Laut US-Beamten in der NYT nutzten wohl mit China verbundene Hacker das agentenbasierte Pentest-Tool Artex gegen CIA, FBI und das US-Agrarministerium. Wie schwer die Einbrüche waren, ist offen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-07-freehand-minimal-agent-harness",
-          "headline": "Microsoft's minimal harness beats Codex and Claude Code",
-          "summary": "Freehand gives frontier models one bash tool and a short prompt. The authors report higher scores than first-party harnesses at about half the cost; it has no sandbox, so run it in a container.",
-          "source": {
-            "name": "Microsoft Research",
-            "url": "https://microsoft.github.io/FreeHand/"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Microsofts schlanker Harness schlägt Codex und Claude Code",
-              "summary": "Freehand gibt Frontier-Modellen nur ein Bash-Tool und einen kurzen Prompt. Laut den Autoren schlägt es die Hersteller-Harnesses bei etwa halben Kosten. Eine Sandbox fehlt, also im Container nutzen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-07-wef-ai-job-shift-report",
-          "headline": "WEF expects 89M net new jobs by 2032, skills gap grows",
-          "summary": "The Future of Jobs Report 2027 sees 217M jobs created and 128M lost as AI reshapes work. About one in seven workers may miss the training they need.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "WEF: 89 Mio. Jobs netto bis 2032, Weiterbildung hinkt",
-              "summary": "Der Future of Jobs Report 2027 rechnet mit 217 Mio. neuen und 128 Mio. wegfallenden Stellen im KI-Wandel. Etwa jedem siebten Beschäftigten dürfte die nötige Weiterbildung fehlen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-07-juice-1-design-taste-model",
-          "headline": "Juice-1 is a model trained for design taste",
-          "summary": "MagicPath released Juice-1, a model meant to reason like a designer and turn a brief into a web page. It is available in a research preview app, via API and as a coding-agent plugin.",
-          "source": {
-            "name": "MagicPath",
-            "url": "https://tryjuice.ai/manifesto"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Juice-1 soll Design-Geschmack mitbringen",
-              "summary": "MagicPath hat Juice-1 veröffentlicht, ein Modell, das wie ein Designer abwägen und aus einem Briefing eine Webseite bauen soll. Es gibt eine Research-Preview-App, eine API und ein Plugin für Coding-Agents."
-            }
-          }
-        },
-        {
-          "id": "2026-12-07-vals-opens-valkyrie-evals",
-          "headline": "Vals AI open-sources its agent evaluation platform",
-          "summary": "Valkyrie runs agentic benchmarks at scale with sandboxes, a CLI and a Python SDK. It can be self-hosted under the AGPL-3.0 license.",
-          "source": {
-            "name": "Vals AI",
-            "url": "https://www.vals.ai/blogs/valkyrie"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "Vals AI macht Eval-Plattform Valkyrie Open Source",
-              "summary": "Valkyrie führt agentische Benchmarks in großem Stil aus, mit Sandboxes, CLI und Python-SDK. Die Plattform lässt sich unter AGPL-3.0 selbst hosten."
             }
           }
         }
