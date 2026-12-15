@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-15-gemini-builds-office-files",
+    "date": "2026-12-15T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Gemini builds Office files",
+    "hook": "Google's Gemini app for Mac can now turn a chat into finished files: docs, decks, spreadsheets, PDFs and small web apps. The Windows app gets a floating mini chat on Alt+G and window sharing.",
+    "de": {
+      "headline": "Gemini-App erstellt Dateien",
+      "hook": "Die Gemini-App für den Mac macht aus einem Chat jetzt fertige Dateien: Dokumente, Präsentationen, Tabellen, PDFs und kleine Web-Apps. Unter Windows kommt ein schwebender Mini-Chat per Alt+G dazu."
+    }
+  },
+  {
     "id": "pulse-2026-12-14-chatgpt-operates-your-mac",
     "date": "2026-12-14T19:24:15.210Z",
     "tag": "Autonomous Agent",
