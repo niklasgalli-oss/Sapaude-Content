@@ -22,6 +22,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-14-claude-builds-phone-widgets",
+    "date": "2026-12-14T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Claude builds phone widgets",
+    "hook": "In the Claude app for iPhone, iPad and Android, you can now ask Claude in a chat to build a personal Home Screen widget. The feature is in beta on Pro, Max and Ultra plans.",
+    "de": {
+      "headline": "Claude baut Handy-Widgets",
+      "hook": "In der Claude-App für iPhone, iPad und Android lässt sich Claude jetzt im Chat um ein persönliches Widget für den Homescreen bitten. Die Funktion ist in den Tarifen Pro, Max und Ultra als Beta verfügbar."
+    }
+  },
+  {
     "id": "pulse-2026-12-14-claude-designs-in-chat",
     "date": "2026-12-14T12:00:00.000Z",
     "tag": "Tools",
@@ -41,6 +52,28 @@
     "de": {
       "headline": "Gemini bekommt Agent-Tab",
       "hook": "Google baut einen Agent-Tab in die Gemini-App ein: ein durchgehender Chat, der morgens einen Überblick liefert, auf dringende Mails hinweist und Erledigungen im Hintergrund übernimmt. Zum Start in vier Ländern, Deutschland gehört nicht dazu."
+    }
+  },
+  {
+    "id": "pulse-2026-12-14-kling-makes-45-second-videos",
+    "date": "2026-12-14T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "Kling: 45-second AI videos",
+    "hook": "Kling AI has opened a preview of its video model Kling 4.5 to subscribers. It can generate up to 45 seconds of video in a single pass, with dialogue, music and sound effects.",
+    "de": {
+      "headline": "Kling: 45 Sekunden am Stück",
+      "hook": "Kling AI hat eine Vorschau seines Videomodels Kling 4.5 für Abonnenten freigeschaltet. Es erzeugt bis zu 45 Sekunden Video in einem Durchgang, mit Dialog, Musik und Geräuschen."
+    }
+  },
+  {
+    "id": "pulse-2026-12-14-siri-sorts-mail-and-photos",
+    "date": "2026-12-14T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Siri sorts mail and photos",
+    "hook": "With the 27.3 software updates, Apple's Siri AI can take on bigger jobs inside Apple's own apps, such as moving two weeks of school emails into a folder or gathering trip photos into an album.",
+    "de": {
+      "headline": "Siri ordnet Mails und Fotos",
+      "hook": "Mit den Software-Updates 27.3 übernimmt Apples Siri AI größere Aufgaben in Apples eigenen Apps, etwa zwei Wochen Schul-Mails in einen Ordner zu verschieben oder Urlaubsfotos in einem Album zu sammeln."
     }
   },
   {
