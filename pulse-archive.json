@@ -1,5 +1,38 @@
 [
   {
+    "id": "pulse-2026-12-14-chatgpt-operates-your-mac",
+    "date": "2026-12-14T19:24:15.210Z",
+    "tag": "Autonomous Agent",
+    "headline": "ChatGPT operates your Mac",
+    "hook": "OpenAI has released Skydive, a way to operate a Mac from the ChatGPT desktop app by voice or text. It sees the screen live and clicks, types and moves between apps while you watch.",
+    "de": {
+      "headline": "ChatGPT bedient den Mac",
+      "hook": "OpenAI hat Skydive vorgestellt: In der ChatGPT-Desktop-App für den Mac lässt sich der Rechner per Sprache oder Text bedienen. Skydive sieht den Bildschirm live und klickt, tippt und wechselt zwischen Apps, während man zuschaut."
+    }
+  },
+  {
+    "id": "pulse-2026-12-14-chatgpt-drops-work-tab",
+    "date": "2026-12-14T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "ChatGPT drops the Work tab",
+    "hook": "OpenAI has removed the separate Work tab from ChatGPT. Its tools for building sites, creating slides and taking action on the web are now available in any conversation.",
+    "de": {
+      "headline": "ChatGPT streicht Work-Tab",
+      "hook": "OpenAI hat den separaten Work-Tab aus ChatGPT entfernt. Die Werkzeuge zum Bauen von Websites, Erstellen von Folien und Handeln im Web stehen jetzt in jeder Unterhaltung bereit."
+    }
+  },
+  {
+    "id": "pulse-2026-12-14-claude-designs-in-chat",
+    "date": "2026-12-14T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Claude designs inside chat",
+    "hook": "Anthropic has built Claude Design into Claude and closed the separate site at claude.ai/design. Designs now start in any chat and open on a full canvas.",
+    "de": {
+      "headline": "Claude gestaltet im Chat",
+      "hook": "Anthropic hat Claude Design in Claude eingebaut und die eigene Seite claude.ai/design geschlossen. Designs beginnen jetzt in jedem Chat und öffnen sich auf einer großen Arbeitsfläche."
+    }
+  },
+  {
     "id": "pulse-2026-12-14-gemini-agent-runs-errands",
     "date": "2026-12-14T12:00:00.000Z",
     "tag": "Autonomous Agent",
