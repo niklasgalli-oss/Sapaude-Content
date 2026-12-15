@@ -1,7 +1,129 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T04:41:40+01:00",
+  "updatedAt": "2026-12-15T04:43:20+01:00",
   "days": [
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "id": "2026-12-15-openai-skydive-controls-mac",
+          "headline": "OpenAI's Skydive operates your Mac by voice",
+          "summary": "Skydive in the ChatGPT Mac app clicks, types and switches apps in real time from spoken or typed requests. Pro users in the EU, UK and Switzerland must wait; Business Premium seats get it everywhere.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/meet-skydive"
+          },
+          "tag": "Tools",
+          "priority": "breaking",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI Skydive steuert den Mac per Sprache",
+              "summary": "Skydive in der ChatGPT-App für macOS klickt, tippt und wechselt Apps in Echtzeit, gesteuert per Sprache oder Text. Pro-Kunden in EU, UK und Schweiz müssen warten, Business Premium hat es überall."
+            }
+          }
+        },
+        {
+          "id": "2026-12-15-google-proactive-gemini-agent",
+          "headline": "Google launches a proactive Gemini agent",
+          "summary": "A new agent tab in the Gemini app handles errands, mail and calendar tasks in one ongoing chat, first in the US, Canada, Australia and South Korea. Gemini Live also gets background tasks, not yet in the UK or EEA.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+          },
+          "tag": "Autonomous Agent",
+          "pulseId": "pulse-2026-12-14-gemini-agent-runs-errands",
+          "i18n": {
+            "de": {
+              "headline": "Google startet proaktiven Gemini-Agenten",
+              "summary": "Ein neuer Agent-Tab in der Gemini-App erledigt Besorgungen, Mails und Termine in einem fortlaufenden Chat, zuerst in USA, Kanada, Australien und Südkorea. Auch Gemini Live arbeitet nun im Hintergrund, noch nicht in UK und EWR."
+            }
+          }
+        },
+        {
+          "id": "2026-12-15-deepseek-v4-1-flash-1214",
+          "headline": "DeepSeek updates its open Flash model for agents",
+          "summary": "DeepSeek-V4.1-Flash-1214 finishes coding and computer use tasks faster through parallel tool calls, at unchanged API prices. The open weights are on Hugging Face under the MIT license.",
+          "source": {
+            "name": "DeepSeek",
+            "url": "https://api-docs.deepseek.com/news/news261214/"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "DeepSeek verbessert offenes Flash-Modell für Agenten",
+              "summary": "DeepSeek-V4.1-Flash-1214 erledigt Coding- und Computer-Use-Aufgaben dank paralleler Tool Calls schneller, die API-Preise bleiben gleich. Die Open Weights liegen unter MIT-Lizenz auf Hugging Face."
+            }
+          }
+        },
+        {
+          "id": "2026-12-15-telekom-ai-translates-calls",
+          "headline": "Telekom's AI assistant now translates live calls",
+          "summary": "From December 15, Telekom mobile customers in Germany can let the Magenta AI Assistant translate, summarize or answer questions during calls, with no extra app. The beta is free for six months.",
+          "source": {
+            "name": "Deutsche Telekom",
+            "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/sprachbarriere-ade-mehr-als-worte-magenta-ai-assistant-revolutioniert-das-telefonat"
+          },
+          "tag": "Tools",
+          "pulseId": "pulse-2026-12-14-telekom-translates-calls",
+          "i18n": {
+            "de": {
+              "headline": "Telekom-KI übersetzt Handytelefonate live",
+              "summary": "Ab 15. Dezember übersetzt der Magenta AI Assistant Mobilfunkgespräche von Telekom-Kunden live, fasst sie zusammen oder beantwortet Fragen, ohne Zusatz-App. Die Beta ist sechs Monate kostenlos."
+            }
+          }
+        },
+        {
+          "id": "2026-12-15-apple-delays-watch-ai-listening",
+          "headline": "Apple delays AI listening features for Apple Watch",
+          "summary": "Amid privacy concerns, Apple is holding back the public release of Siri Recap and Live Rewind, which transcribe and summarize conversations. Both stay in the betas, with no new launch date.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/14/apple-watch-siri-ai-features"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Apple verschiebt KI-Mithörfunktionen der Apple Watch",
+              "summary": "Wegen Datenschutzbedenken hält Apple die breite Einführung von Siri Recap und Live Rewind zurück, die Gespräche transkribieren und zusammenfassen. Beide bleiben in den Betas, ein neuer Termin fehlt."
+            }
+          }
+        },
+        {
+          "id": "2026-12-15-openai-human-understanding-goal",
+          "headline": "OpenAI makes human understanding an explicit AI goal",
+          "summary": "OpenAI's alignment team warns that handing ever more decisions to AI could erode human judgment. It says slower progress is worth accepting if people stay able to understand and steer AI.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/preserving-human-understanding"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI erklärt menschliches Verständnis zum KI-Ziel",
+              "summary": "Das Alignment-Team von OpenAI warnt, dass immer mehr an KI abgegebene Entscheidungen das menschliche Urteilsvermögen schwächen könnten. Langsamerer Fortschritt sei es wert, wenn Menschen KI verstehen und steuern können."
+            }
+          }
+        },
+        {
+          "id": "2026-12-15-perplexity-delegation-beats-routing",
+          "headline": "Perplexity: delegating beats routing for AI agents",
+          "summary": "In Perplexity's tests, a strong lead model that hands subtasks to a cheaper one scored higher on agent benchmarks than routers that pick one model per task, at about half the cost.",
+          "source": {
+            "name": "Perplexity",
+            "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing"
+          },
+          "tag": "Benchmarks",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Perplexity: Delegieren schlägt Routing bei Agenten",
+              "summary": "In Tests von Perplexity schnitt ein starkes Lead-Modell, das Teilaufgaben an ein günstigeres abgibt, auf Agent-Benchmarks besser ab als Router, die pro Aufgabe ein Modell wählen, bei etwa halben Kosten."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [
@@ -744,123 +866,6 @@
             "de": {
               "headline": "Cohere bringt kleines offenes Speech-to-Text-Modell",
               "summary": "Transcribe 2 Nano hat 450 Mio. Parameter, versteht 14 Sprachen und ist als Open-Weight-Modell unter Apache 2.0 verfügbar – klein genug für den Einsatz auf Endgeräten."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "items": [
-        {
-          "id": "2026-12-08-meta-muse-agent-reaches-eu",
-          "headline": "Meta's Muse agent is now available in the EU",
-          "summary": "Meta's personal AI agent Muse can now be used in the EU through its app and WhatsApp. It plans and carries out tasks like bookings or emails, asks before key actions and is free, with paid plans for more usage.",
-          "source": {
-            "name": "Meta",
-            "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Metas KI-Agent Muse startet in der EU",
-              "summary": "Muse lässt sich jetzt in der EU per App und WhatsApp nutzen. Der Agent plant und erledigt Aufgaben wie Buchungen oder E-Mails, fragt vor wichtigen Schritten nach und ist kostenlos, mit Bezahlplänen für mehr Nutzung."
-            }
-          }
-        },
-        {
-          "id": "2026-12-08-labs-back-shared-agent-context",
-          "headline": "OpenAI, Microsoft and Nvidia back shared agent context",
-          "summary": "Together with Notion, they commit to standards that let skills, plugins and instructions move between AI agents, building on MCP, Agents Markdown and Agent Skills. New standards are to follow where none exist.",
-          "source": {
-            "name": "The Verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI, Microsoft und Nvidia wollen Agenten verbinden",
-              "summary": "Gemeinsam mit Notion sagen sie Standards zu, mit denen Skills, Plugins und Anweisungen zwischen KI-Agenten wandern können. Basis sind MCP, AGENTS.md und Agent Skills; wo nötig, sollen neue Standards folgen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-08-minimax-holds-back-m4-weights",
-          "headline": "MiniMax delays M4 open weights over encryption risks",
-          "summary": "Chinese lab MiniMax limits the code-breaking abilities of its new M4 model for the public and holds back the open weights for now. Full cryptanalysis access goes only to vetted researchers and institutions.",
-          "source": {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "MiniMax hält Open Weights von M4 vorerst zurück",
-              "summary": "Das chinesische KI-Labor beschränkt bei seinem neuen Modell M4 öffentlich die Fähigkeiten zum Knacken von Verschlüsselung und verschiebt die Open Weights. Vollen Zugriff erhalten nur geprüfte Forschende und Institutionen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-08-openai-scientist-wants-stopping-point",
-          "headline": "OpenAI's chief scientist calls for an AI stopping point",
-          "summary": "In an interview, Jakub Pachocki warns of an AI arms race and proposes shared limits that labs would not cross. Perplexity, a pretraining metric, could serve as a common yardstick.",
-          "source": {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI-Chefforscher fordert einen Haltepunkt für KI",
-              "summary": "Im Interview warnt Jakub Pachocki vor einem KI-Wettrüsten und schlägt gemeinsame Grenzen vor, die Labs nicht überschreiten. Als Vergleichsmaß nennt er Perplexity, eine Kennzahl aus dem Pretraining."
-            }
-          }
-        },
-        {
-          "id": "2026-12-08-viktor-raises-100m",
-          "headline": "Polish agent startup Viktor raises $100M",
-          "summary": "The Warsaw company, also present in Munich, is now valued at $2B. Its AI agent works inside Slack or Teams and builds reports and dashboards; Viktor says over 80,000 businesses use it.",
-          "source": {
-            "name": "Tech.eu",
-            "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Polnisches Agenten-Startup Viktor holt 100 Mio. Dollar",
-              "summary": "Das Warschauer Unternehmen mit Standort in München wird nun mit 2 Mrd. Dollar bewertet. Sein KI-Agent arbeitet in Slack oder Teams und erstellt Reports und Dashboards; laut Viktor nutzen ihn über 80.000 Firmen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-08-instinct-orders-doordash-by-text",
-          "headline": "Instinct's agent can now order DoorDash by text",
-          "summary": "Users link their DoorDash account once, then text the agent what they want delivered, from meals to groceries. It can also build orders from context such as screenshots of recipes.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Instinct bestellt bei DoorDash per Textnachricht",
-              "summary": "Nach einmaliger Verknüpfung des DoorDash-Kontos schreibt man dem Agenten, was geliefert werden soll, von Essen bis Lebensmitteln. Bestellungen baut er auch aus Kontext wie Rezept-Screenshots."
-            }
-          }
-        },
-        {
-          "id": "2026-12-08-open-weights-lead-openrouter",
-          "headline": "Open-weight models now handle 76% of OpenRouter tokens",
-          "summary": "OpenRouter says the share of open-weight models on its platform rose from about 30% to 76% of all tokens this year. A live talk with Hugging Face on Dec 10 will look at the reasons.",
-          "source": {
-            "name": "OpenRouter",
-            "url": "https://x.com/OpenRouter/status/2130040419996340275"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Open-Weight-Modelle verarbeiten 76 % der OpenRouter-Tokens",
-              "summary": "Laut OpenRouter stieg der Anteil von Open-Weight-Modellen auf der Plattform in diesem Jahr von rund 30 auf 76 % aller Tokens. Am 10. Dezember spricht das Team live mit Hugging Face über die Gründe."
             }
           }
         }
