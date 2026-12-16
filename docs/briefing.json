@@ -1,7 +1,141 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T04:43:20+01:00",
+  "updatedAt": "2026-12-16T04:49:34+01:00",
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "id": "2026-12-16-google-lyria-4-edits-songs",
+          "headline": "Google's Lyria 4 lets you edit songs piece by piece",
+          "summary": "Lyria 4 plans a track before generating it, builds around your own recordings and can redo a single section or instrument. It is rolling out in Flow Music, the Gemini API, AI Studio and the Gemini app for AI Ultra users.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Google Lyria 4 bearbeitet Songs Stück für Stück",
+              "summary": "Lyria 4 plant einen Song vor der Generierung, baut auf eigenen Aufnahmen auf und ändert gezielt einzelne Abschnitte oder Instrumente. Verfügbar in Flow Music, Gemini API, AI Studio und für AI-Ultra-Abos in der Gemini-App."
+            }
+          }
+        },
+        {
+          "id": "2026-12-16-gemini-mac-computer-use-free",
+          "headline": "Gemini on Mac now handles desktop tasks for free",
+          "summary": "Computer use in Google's Gemini Mac app no longer needs a paid plan for adults in the US, India, Japan and Korea. The app also connects to Apple Mail, Notes, Calendar and Messages; Europe is not on the free list yet.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Gemini am Mac erledigt Desktop-Aufgaben jetzt gratis",
+              "summary": "Computer use in der Gemini-App für macOS ist für Erwachsene in USA, Indien, Japan und Korea ohne Abo nutzbar. Neu sind auch Verbindungen zu Apple Mail, Notizen, Kalender und Nachrichten; Europa fehlt vorerst."
+            }
+          }
+        },
+        {
+          "id": "2026-12-16-google-gemini-decision-2",
+          "headline": "Google releases Gemini Decision 2 for fast scoring",
+          "summary": "Instead of writing text, this decision model returns probability scores for fixed questions about text, images, audio, video or PDFs. It is faster than version 1 and still costs $0.10 per million input tokens.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Google veröffentlicht Gemini Decision 2",
+              "summary": "Statt Text zu schreiben, liefert das decision model Wahrscheinlichkeiten für feste Fragen zu Text, Bildern, Audio, Video oder PDFs. Es ist schneller als Version 1 und kostet weiter 0,10 $ pro Million Input-Tokens."
+            }
+          }
+        },
+        {
+          "id": "2026-12-16-claude-code-voice-conversations",
+          "headline": "Claude Code lets you talk to your coding agent",
+          "summary": "In a beta for Pro, Max, Ultra and Team plans, you can start a voice conversation in Claude Code on web and desktop. Claude works on what you ask and reports back, in cloud and local sessions.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Claude Code: Mit dem Coding-Agent sprechen",
+              "summary": "Als Beta für Pro, Max, Ultra und Team lässt sich in Claude Code im Web und am Desktop ein Sprachgespräch starten. Claude setzt die Bitten um und meldet sich zurück, lokal wie in der Cloud."
+            }
+          }
+        },
+        {
+          "id": "2026-12-16-eu-quality-jobs-act-algorithms",
+          "headline": "EU proposal: algorithms may not decide on firing",
+          "summary": "The European Commission's proposed Quality Jobs Act would keep humans in charge of dismissals and other major decisions under algorithmic management. It is only a proposal so far; Parliament and member states still have to agree.",
+          "source": {
+            "name": "European Commission",
+            "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "EU-Plan: Kein Algorithmus soll über Kündigungen entscheiden",
+              "summary": "Der von der EU-Kommission vorgeschlagene Quality Jobs Act soll Kündigungen und andere wichtige Entscheidungen im algorithmic management beim Menschen lassen. Bisher nur ein Entwurf; Parlament und Mitgliedstaaten müssen zustimmen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-16-anthropic-ai-productivity-report",
+          "headline": "Anthropic: productivity rises faster where AI is used",
+          "summary": "Anthropic's Economic Index finds labor productivity growth sped up more in the most AI-exposed US industries, while unemployment and wages show no visible effect yet. It notes AI is likely not the only cause.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic: Mehr Produktivität in KI-nahen Branchen",
+              "summary": "Laut Anthropics Economic Index wächst die Produktivität in den US-Branchen mit der stärksten KI-Nutzung schneller, bei Arbeitslosigkeit und Löhnen zeigt sich noch kein Effekt. KI sei wohl nicht die einzige Ursache."
+            }
+          }
+        },
+        {
+          "id": "2026-12-16-anthropic-disrupts-russian-recruiting",
+          "headline": "Claude misused in Russian army recruiting scheme",
+          "summary": "Anthropic banned accounts it says a Moscow-registered software firm used to build tools for deceptively recruiting foreign nationals into Russia's war. OpenAI and Meta also acted against the operation.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Claude für russische Anwerbe-Masche missbraucht",
+              "summary": "Anthropic sperrte Konten, mit denen laut eigener Analyse eine Moskauer Softwarefirma Tools baute, um Ausländer mit Täuschung für Russlands Krieg anzuwerben. Auch OpenAI und Meta gingen dagegen vor."
+            }
+          }
+        },
+        {
+          "id": "2026-12-16-goodfire-raises-200-million",
+          "headline": "AI interpretability startup Goodfire raises $200M",
+          "summary": "Goodfire, which helps labs such as OpenAI understand why their models behave as they do, closed a Series C led by NEA. Semafor reports a $2.1 billion valuation.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "KI-Sicherheitsstartup Goodfire holt 200 Mio. Dollar",
+              "summary": "Goodfire hilft Laboren wie OpenAI zu verstehen, warum sich ihre Modelle so verhalten. Die Series C führte NEA an; laut Semafor liegt die Bewertung bei 2,1 Mrd. Dollar."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "items": [
@@ -746,126 +880,6 @@
             "de": {
               "headline": "World Mechanics will mit 30 Mio. $ in Roboter-KI blicken",
               "summary": "Das neue Start-up überträgt Interpretability, also die Analyse, was in einem neuronalen Netz vorgeht, auf Modelle, die Roboter und Maschinen steuern. a16z führt die Pre-Seed-Runde an."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "items": [
-        {
-          "id": "2026-12-09-nano-banana-3-edits-image-parts",
-          "headline": "Nano Banana 3 edits single parts of an image",
-          "summary": "Google's new image model can isolate one object, split a picture into layers and make backgrounds transparent. It is rolling out in Gemini, Search and Google's developer tools.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-          },
-          "tag": "Tools",
-          "priority": "breaking",
-          "pulseId": "pulse-2026-12-08-edit-images-piece-by-piece",
-          "i18n": {
-            "de": {
-              "headline": "Nano Banana 3 bearbeitet einzelne Bildteile",
-              "summary": "Googles neues Bildmodell kann einzelne Objekte gezielt ändern, Bilder in Ebenen zerlegen und Hintergründe transparent machen. Es kommt in Gemini, Search und Googles Entwickler-Tools."
-            }
-          }
-        },
-        {
-          "id": "2026-12-09-muse-ember-1-1-halves-task-cost",
-          "headline": "Meta's Muse Ember 1.1 gets smarter at half the cost",
-          "summary": "Meta says the update is better at agents, coding and long documents while costing about half as much per task. Developers can use it for free until December 15.",
-          "source": {
-            "name": "Meta",
-            "url": "https://research.meta.ai/blog/muse-ember-1-1"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Metas Muse Ember 1.1: besser und halb so teuer",
-              "summary": "Laut Meta arbeitet das Update besser bei Agents, Coding und langen Dokumenten und kostet pro Aufgabe etwa die Hälfte. Entwickler können es bis 15. Dezember gratis nutzen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-09-claude-tag-slack-generally-available",
-          "headline": "Claude Tag in Slack leaves beta",
-          "summary": "Team and Enterprise users can now tag Claude in Slack threads to hand it work; it posts a checklist and reports back in the thread. Anthropic also added a QuickBooks plugin.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Claude Tag in Slack ist offiziell gestartet",
-              "summary": "Nutzer mit Team- und Enterprise-Plan können Claude in Slack-Threads markieren und Aufgaben abgeben; Claude führt eine Checkliste und antwortet im Thread. Neu ist auch ein QuickBooks-Plugin."
-            }
-          }
-        },
-        {
-          "id": "2026-12-09-wag-gives-agents-own-credentials",
-          "headline": "New open standard gives each agent its own login",
-          "summary": "Anthropic co-authored Workload Authorization Grant, built on oauth, so agents get short-lived, scoped credentials instead of shared api keys. Datadog and PostHog already support it.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/resources/articles/workload-authorization-grant"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Offener Standard gibt jedem Agent eigene Zugangsdaten",
-              "summary": "Der von Anthropic mitentwickelte Workload Authorization Grant baut auf OAuth auf: Agents erhalten kurzlebige, eng begrenzte Credentials statt geteilter API-Keys. Datadog und PostHog machen schon mit."
-            }
-          }
-        },
-        {
-          "id": "2026-12-09-korea-ai-datacenter-breached",
-          "headline": "Korea's national AI datacenter hacked via old GPU driver",
-          "summary": "Attackers got into the operator's hypervisor, likely through an unpatched Nvidia driver, and some data leaked. The operator says no personal data was affected; the probe continues.",
-          "source": {
-            "name": "The Register",
-            "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Koreas nationales KI-Rechenzentrum gehackt",
-              "summary": "Angreifer drangen wohl über einen ungepatchten Nvidia-Treiber bis zum Hypervisor des Betreibers vor, Daten flossen ab. Laut Betreiber keine personenbezogenen Daten; die Untersuchung läuft."
-            }
-          }
-        },
-        {
-          "id": "2026-12-09-white-circle-raises-60m",
-          "headline": "White Circle raises $60M to police AI agents live",
-          "summary": "The startup checks prompts, files and whole agent runs against a company's own rules in real time. The Series A values it at $500M.",
-          "source": {
-            "name": "The Next Web",
-            "url": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "White Circle sammelt 60 Mio. $ für Agent-Aufsicht",
-              "summary": "Das Startup prüft Prompts, Dateien und komplette Agent-Abläufe in Echtzeit gegen die Regeln eines Unternehmens. Die Series A bewertet es mit 500 Mio. Dollar."
-            }
-          }
-        },
-        {
-          "id": "2026-12-09-cohere-transcribe-2-nano",
-          "headline": "Cohere ships a small open speech-to-text model",
-          "summary": "Transcribe 2 Nano has 450M parameters, covers 14 languages and is released with open weights under Apache 2.0, small enough to run on devices.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Cohere bringt kleines offenes Speech-to-Text-Modell",
-              "summary": "Transcribe 2 Nano hat 450 Mio. Parameter, versteht 14 Sprachen und ist als Open-Weight-Modell unter Apache 2.0 verfügbar – klein genug für den Einsatz auf Endgeräten."
             }
           }
         }
