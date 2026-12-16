@@ -33,6 +33,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-15-eu-plans-human-only-firing",
+    "date": "2026-12-15T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "EU plan: only humans fire",
+    "hook": "The European Commission has proposed that a person, not an algorithm, must decide when a worker is dismissed. The rule is part of the Quality Jobs Act, which is not yet law.",
+    "de": {
+      "headline": "EU-Plan: Mensch kündigt",
+      "hook": "Die EU-Kommission will, dass ein Mensch und kein Algorithmus über Kündigungen entscheidet. Die Regel steht im Quality Jobs Act, der noch kein Gesetz ist."
+    }
+  },
+  {
     "id": "pulse-2026-12-15-gemini-builds-office-files",
     "date": "2026-12-15T12:00:00.000Z",
     "tag": "Tools",
