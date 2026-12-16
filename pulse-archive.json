@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-15-ai-edits-songs-by-section",
+    "date": "2026-12-15T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "Lyria 4 edits song sections",
+    "hook": "Google DeepMind's new music model Lyria 4 plans a song before it plays a note, builds around your own recordings and can rework a single section without regenerating the rest.",
+    "de": {
+      "headline": "Lyria 4 ändert Songteile",
+      "hook": "Googles neues Musikmodell Lyria 4 plant einen Song, bevor es die erste Note erzeugt, baut auf eigenen Aufnahmen auf und kann einen einzelnen Abschnitt neu fassen, ohne den Rest neu zu generieren."
+    }
+  },
+  {
+    "id": "pulse-2026-12-15-ai-leaders-pull-ahead",
+    "date": "2026-12-15T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "OpenAI: AI use gap widens",
+    "hook": "OpenAI has analyzed how its business customers use its products. AI use at a typical company more than doubled in 2026, but the heaviest users pulled further ahead.",
+    "de": {
+      "headline": "OpenAI: KI-Kluft wächst",
+      "hook": "OpenAI hat ausgewertet, wie seine Geschäftskunden die eigenen Produkte nutzen. Die typische Firma hat ihre KI-Nutzung 2026 mehr als verdoppelt, doch die intensivsten Nutzer ziehen weiter davon."
+    }
+  },
+  {
     "id": "pulse-2026-12-15-gemini-builds-office-files",
     "date": "2026-12-15T12:00:00.000Z",
     "tag": "Tools",
