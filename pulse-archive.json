@@ -22,6 +22,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-15-eight-agents-per-worker",
+    "date": "2026-12-15T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Anthropic: 43,000 agents",
+    "hook": "Anthropic says its agents now substantially outnumber its employees: about 43,000 were running at any one time in October, against roughly 5,300 people on staff.",
+    "de": {
+      "headline": "Anthropic: 43.000 Agents",
+      "hook": "Bei Anthropic arbeiten inzwischen deutlich mehr KI-Agents als Menschen: Im Oktober liefen nach Angaben des Unternehmens etwa 43.000 Agents gleichzeitig, bei rund 5.300 Beschäftigten."
+    }
+  },
+  {
     "id": "pulse-2026-12-15-gemini-builds-office-files",
     "date": "2026-12-15T12:00:00.000Z",
     "tag": "Tools",
