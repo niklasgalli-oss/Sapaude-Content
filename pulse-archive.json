@@ -11,6 +11,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-16-meta-ai-makes-30s-clips",
+    "date": "2026-12-16T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "Meta's Muse makes video",
+    "hook": "Meta has released Muse Video 2 and Muse Image 2. Its Muse assistant can now make clips of up to 30 seconds with matching sound and stitch several scenes into a longer story.",
+    "de": {
+      "headline": "Metas Muse dreht Videos",
+      "hook": "Meta hat Muse Video 2 und Muse Image 2 vorgestellt. Der Assistent Muse erzeugt damit Clips von bis zu 30 Sekunden mit passendem Ton und setzt mehrere Szenen zu einer längeren Geschichte zusammen."
+    }
+  },
+  {
     "id": "pulse-2026-12-16-switch-off-generative-ai",
     "date": "2026-12-16T12:00:00.000Z",
     "tag": "Tools",
