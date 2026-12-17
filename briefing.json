@@ -1,7 +1,141 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T04:49:34+01:00",
+  "updatedAt": "2026-12-17T04:40:54+01:00",
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "2026-12-17-google-titanium-cyber-model",
+          "headline": "Google's Titanium model hunts security flaws",
+          "summary": "Google introduced Gemini Titanium, a model built only for cybersecurity work such as finding and patching vulnerabilities. For now, only vetted partners like critical infrastructure operators get access.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Googles Titanium-Modell spürt Sicherheitslücken auf",
+              "summary": "Google stellt Gemini Titanium vor, ein reines Cybersecurity-Modell, das etwa Schwachstellen findet und patcht. Zugang haben vorerst nur geprüfte Partner wie Betreiber kritischer Infrastruktur."
+            }
+          }
+        },
+        {
+          "id": "2026-12-17-gemini-live-duplex-voice-models",
+          "headline": "Gemini Live Duplex 1 listens and talks at once",
+          "summary": "Google released two real-time voice models. Gemini Live Duplex 1 can see, listen and speak simultaneously, so you can interrupt it naturally; Gemini Live 1 comes to the Gemini app on mobile.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Gemini Live Duplex 1 hört und spricht gleichzeitig",
+              "summary": "Google bringt zwei neue Echtzeit-Sprachmodelle. Gemini Live Duplex 1 kann zugleich sehen, zuhören und sprechen, man kann ihm also einfach ins Wort fallen. Gemini Live 1 kommt in die Gemini-App."
+            }
+          }
+        },
+        {
+          "id": "2026-12-17-anthropic-arm-hardware-standard",
+          "headline": "Anthropic and Arm expand a standard for AI-run devices",
+          "summary": "Arm helps grow Anthropic's Model Hardware Standard, a research-preview spec that lets AI agents operate sensors, robots and lab gear with safety limits per device, now also across whole fleets.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic und Arm bauen Standard für KI-Geräte aus",
+              "summary": "Arm unterstützt Anthropics Model Hardware Standard: Die Spezifikation (Research Preview) lässt AI agents Sensoren, Roboter und Laborgeräte mit Sicherheitsgrenzen je Gerät steuern, jetzt auch ganze Flotten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-17-eu-industrial-ai-plan",
+          "headline": "EU plan gives Europe 18 months to catch up on AI",
+          "summary": "A plan presented to the European Commission says Europe has 12 to 18 months to close the gap with the US and China. It focuses on AI in health, transport, industry and robotics, plus more compute.",
+          "source": {
+            "name": "Euronews",
+            "url": "https://de.euronews.com/2026/12/16/eu-ai-plan-fur-industrie-neue-strategie-soll-ruckstand-verkleinern"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Industrie-KI: EU will in 18 Monaten aufholen",
+              "summary": "Ein der EU-Kommission vorgelegter Plan sieht 12 bis 18 Monate Zeit, um zu USA und China aufzuschließen. Im Fokus stehen KI für Gesundheit, Verkehr, Industrie und Robotik sowie mehr compute."
+            }
+          }
+        },
+        {
+          "id": "2026-12-17-us-states-sue-ai-labs",
+          "headline": "US states sue OpenAI and other AI labs over safety",
+          "summary": "Several US states accuse OpenAI, Anthropic and others in a lawsuit of releasing dangerous AI and ask a court to pause frontier models until independent review. No court has ruled yet.",
+          "source": {
+            "name": "n-tv",
+            "url": "https://www.n-tv.de/wirtschaft/US-Bundesstaaten-verklagen-OpenAI-und-weitere-KI-Firmen-id31652601.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "US-Bundesstaaten verklagen OpenAI und weitere KI-Labore",
+              "summary": "Mehrere US-Bundesstaaten werfen OpenAI, Anthropic und anderen in einer Klage vor, gefährliche KI veröffentlicht zu haben, und fordern einen Stopp neuer frontier models. Ein Urteil gibt es noch nicht."
+            }
+          }
+        },
+        {
+          "id": "2026-12-17-google-pays-1b-school-ai",
+          "headline": "Google pays $1B over AI in its school search",
+          "summary": "The US FTC accused Google of using data from children under 13 without parental consent via AI features in its school search. Google pays $1 billion and plans a version without AI.",
+          "source": {
+            "name": "Süddeutsche Zeitung",
+            "url": "https://www.sueddeutsche.de/wirtschaft/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-dpa.urn-newsml-dpa-com-20090101-261216-930-160363"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Google zahlt 1 Mrd. Dollar wegen KI in Schul-Suche",
+              "summary": "Die US-Behörde FTC warf Google vor, über KI-Funktionen der Schul-Suchmaschine Daten von unter 13-Jährigen ohne Zustimmung der Eltern genutzt zu haben. Google zahlt eine Milliarde Dollar und plant eine Version ohne KI."
+            }
+          }
+        },
+        {
+          "id": "2026-12-17-mistral-229m-compute-loan",
+          "headline": "Mistral borrows €229M for compute near Paris",
+          "summary": "French banks lend Mistral €229 million to add AI compute at Les Ulis, with a state guarantee covering part of the risk. Mistral frames it as sovereign compute financed in Europe.",
+          "source": {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Mistral leiht 229 Mio. Euro für Rechenleistung bei Paris",
+              "summary": "Französische Banken finanzieren Mistral 229 Millionen Euro für mehr compute in Les Ulis, eine Staatsgarantie deckt einen Teil des Risikos. Mistral betont europäische Souveränität."
+            }
+          }
+        },
+        {
+          "id": "2026-12-17-sabi-noema-open-model",
+          "headline": "Sabi's open 27B model reuses its own layers",
+          "summary": "Sabi released Sabi-Noema-1.5 under Apache 2.0. It runs its middle layers more than once to reason better without extra weights and scored 76% on Terminal-Bench 2.1, versus 73% for its base model.",
+          "source": {
+            "name": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/sabi-open-sources-sabi-noema-1-5/"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Sabis offenes 27B-Modell nutzt eigene Layer mehrfach",
+              "summary": "Sabi veröffentlicht Sabi-Noema-1.5 unter Apache 2.0. Das Modell durchläuft seine mittleren Layer mehrfach, um ohne zusätzliche weights besser zu reasonen, und erreicht 76 % auf Terminal-Bench 2.1 (Basis: 73 %)."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [
@@ -760,126 +894,6 @@
             "de": {
               "headline": "Qwen-SVG erzeugt Bilder, Video und Ton als Code",
               "summary": "Das Qwen-Team von Alibaba stellt ein Forschungsmodell vor, das Bilder, Animation, Text und Audio in eine bearbeitbare SVG-Datei packt. Bisher gibt es Paper und Beispiele, aber keine Model Weights zum Ausführen."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "items": [
-        {
-          "id": "2026-12-10-gemini-agent-goes-global",
-          "headline": "Google opens its Gemini agent to businesses worldwide",
-          "summary": "The agent works inside Workspace and can reach data in other clouds. New no-code \"minis\" take over repeat team tasks, and admins can add models from Anthropic and OpenAI.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
-          },
-          "tag": "Autonomous Agent",
-          "priority": "breaking",
-          "pulseId": "pulse-2026-12-09-gemini-agent-works-in-workspace",
-          "i18n": {
-            "de": {
-              "headline": "Google öffnet seinen Gemini-Agent für Firmen weltweit",
-              "summary": "Der Agent arbeitet direkt in Workspace und greift auch auf Daten in anderen Clouds zu. Neue „minis“ übernehmen ohne Code wiederkehrende Teamaufgaben, Admins können Modelle von Anthropic und OpenAI einbinden."
-            }
-          }
-        },
-        {
-          "id": "2026-12-10-claude-explore-shares-artifacts",
-          "headline": "Claude Explore lets teams reuse coworkers' artifacts",
-          "summary": "A new beta page for Team and Enterprise plans lists dashboards, calculators and other artifacts colleagues have shared. You can use one as is or make a private copy to adapt with Claude.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/changelog/explore-is-now-in-beta"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Claude Explore macht geteilte Artifacts im Team auffindbar",
-              "summary": "Eine neue Beta-Seite für Team- und Enterprise-Pläne zeigt Dashboards, Rechner und andere Artifacts, die Kollegen geteilt haben. Du nutzt sie direkt oder passt eine private Kopie mit Claude an."
-            }
-          }
-        },
-        {
-          "id": "2026-12-10-claude-async-tools",
-          "headline": "Claude keeps working while slow tools run",
-          "summary": "On the Messages API, apps can now mark a tool call as still running and send the result later, so Claude moves on to other steps. It works with Claude Opus 4.8 and newer.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/changelog/async-tools-keep-claude-working"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Claude arbeitet weiter, während langsame Tools laufen",
-              "summary": "Über die Messages API können Apps einen Tool Call als „läuft noch“ markieren und das Ergebnis später nachreichen. Claude erledigt in der Zwischenzeit andere Schritte, ab Claude Opus 4.8."
-            }
-          }
-        },
-        {
-          "id": "2026-12-10-exa-raises-500m",
-          "headline": "Agent search startup Exa raises $500M at $7B valuation",
-          "summary": "The round, led by Menlo Ventures, triples Exa's valuation in seven months. Exa wants agents to search more than the web, adding data such as flight status and financial filings.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Agenten-Suchmaschine Exa sammelt 500 Mio. $ ein",
-              "summary": "Die Runde unter Führung von Menlo Ventures bewertet Exa mit 7 Mrd. $, gut dreimal so hoch wie vor sieben Monaten. Agents sollen künftig neben dem Web auch Daten wie Flugstatus oder Finanzberichte durchsuchen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-10-samsung-buys-modexus-cooling",
-          "headline": "Samsung buys cooling maker Modexus for 14.5 billion dollars",
-          "summary": "Modexus supplies air and liquid cooling to large data center operators and will run as a standalone Samsung unit. The deal is Samsung's push into cooling for AI data centers.",
-          "source": {
-            "name": "Samsung",
-            "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Samsung kauft Kühlspezialist Modexus für 14,5 Mrd. $",
-              "summary": "Modexus liefert Luft- und Flüssigkühlung an große Rechenzentrumsbetreiber und soll als eigenständige Tochter weiterlaufen. Samsung will damit stärker in die Kühlung von KI-Rechenzentren einsteigen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-10-tencent-hy4-open-math-claims",
-          "headline": "Tencent says its open model solved 52 open math problems",
-          "summary": "Tencent built a benchmark of 140 unsolved research problems for Hy4. GPT-6 Astra graded the proofs with input from experts, but independent verification is still missing.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/en/news/Tencent-says-its-open-AI-model-solved-52-math-problems-11553800.html"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "Tencent: Offenes Modell löst 52 offene Matheprobleme",
-              "summary": "Für Hy4 stellte Tencent einen Benchmark aus 140 ungelösten Forschungsproblemen zusammen. Bewertet hat die Beweise GPT-6 Astra mit Hilfe von Fachleuten, eine unabhängige Prüfung fehlt noch."
-            }
-          }
-        },
-        {
-          "id": "2026-12-10-world-mechanics-robot-interpretability",
-          "headline": "World Mechanics raises $30M to look inside robot AI",
-          "summary": "The new startup applies interpretability, the study of what happens inside a neural network, to models that steer robots and machines. a16z led the pre-seed round.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "World Mechanics will mit 30 Mio. $ in Roboter-KI blicken",
-              "summary": "Das neue Start-up überträgt Interpretability, also die Analyse, was in einem neuronalen Netz vorgeht, auf Modelle, die Roboter und Maschinen steuern. a16z führt die Pre-Seed-Runde an."
             }
           }
         }
