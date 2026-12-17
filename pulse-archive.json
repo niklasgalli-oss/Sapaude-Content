@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-16-cut-in-on-gemini",
+    "date": "2026-12-16T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "Gemini listens as it talks",
+    "hook": "Google has introduced Gemini Live Duplex 1, a voice model that can see, listen and talk at the same time, along with Gemini Live 1 for voice agents.",
+    "de": {
+      "headline": "Gemini hört beim Reden zu",
+      "hook": "Google hat Gemini Live Duplex 1 vorgestellt, ein Sprachmodell, das gleichzeitig sehen, zuhören und sprechen kann, dazu Gemini Live 1 für Sprachassistenten."
+    }
+  },
+  {
+    "id": "pulse-2026-12-16-switch-off-generative-ai",
+    "date": "2026-12-16T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Photoshop can switch off AI",
+    "hook": "Adobe has added a setting to Photoshop and Lightroom that turns off all generative AI features in the app, and switches them back on at any time.",
+    "de": {
+      "headline": "Photoshop schaltet KI ab",
+      "hook": "Adobe hat Photoshop und Lightroom eine Einstellung spendiert, die alle generativen KI-Funktionen im Programm abschaltet und jederzeit wieder einschaltet."
+    }
+  },
+  {
     "id": "pulse-2026-12-15-ai-edits-songs-by-section",
     "date": "2026-12-15T12:00:00.000Z",
     "tag": "Model Release",
