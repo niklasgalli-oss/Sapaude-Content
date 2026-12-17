@@ -44,6 +44,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-15-canva-makes-ai-videos",
+    "date": "2026-12-15T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Canva adds AI video",
+    "hook": "Canva has rebuilt Dream Lab into a workspace for AI images, video and audio, with more than 15 models from Canva and its partners in one picker.",
+    "de": {
+      "headline": "Canva erzeugt KI-Videos",
+      "hook": "Canva hat Dream Lab zu einem Arbeitsbereich für KI-Bilder, -Videos und -Audio umgebaut, mit mehr als 15 Modellen von Canva und Partnern in einer Auswahl."
+    }
+  },
+  {
     "id": "pulse-2026-12-15-eight-agents-per-worker",
     "date": "2026-12-15T12:00:00.000Z",
     "tag": "Autonomous Agent",
