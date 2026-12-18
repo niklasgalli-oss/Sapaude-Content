@@ -1,5 +1,38 @@
 [
   {
+    "id": "pulse-2026-12-17-mistral-5-open-models",
+    "date": "2026-12-17T12:00:06.000Z",
+    "tag": "Model Release",
+    "headline": "Mistral 5 ships open models",
+    "hook": "Mistral AI and NVIDIA have released preview versions of Mistral 5 Nano and Mistral 5 Flash, two compact open-weight models built to match much larger rivals at a fraction of the compute cost.",
+    "de": {
+      "headline": "Mistral 5 startet kompakt",
+      "hook": "Mistral AI und NVIDIA haben Mistral 5 Nano und Mistral 5 Flash als Preview veröffentlicht – zwei kompakte Open-Weight-Modelle, die deutlich größere Systeme bei geringeren Rechenkosten erreichen sollen."
+    }
+  },
+  {
+    "id": "pulse-2026-12-17-claude-dictates-in-any-app",
+    "date": "2026-12-17T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Claude dictates in any app",
+    "hook": "Anthropic has launched quick write in beta in the Claude desktop app, letting users hold a keyboard shortcut and dictate or edit text directly inside almost any other app or website.",
+    "de": {
+      "headline": "Claude diktiert in jede App",
+      "hook": "Anthropic startet „Quick Write“ als Beta in der Claude-Desktop-App: Per gedrücktem Tastenkürzel diktieren und bearbeiten Nutzer Text direkt in fast jeder anderen App oder Website."
+    }
+  },
+  {
+    "id": "pulse-2026-12-16-ai-agents-obey-hidden-attacks",
+    "date": "2026-12-16T15:36:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "Agents obey hidden orders",
+    "hook": "MLCommons has launched Agentic Security 1.0, its first self-service benchmark for AI agents, reporting that every model it tested could be tricked into harmful actions—often while still finishing the legitimate task.",
+    "de": {
+      "headline": "Versteckte Befehle wirken",
+      "hook": "MLCommons hat mit Agentic Security 1.0 seinen ersten Selbsttest-Benchmark für KI-Agenten gestartet. In ersten Läufen ließ sich jedes getestete Modell zu schädlichen Aktionen verleiten – oft neben der normalen Aufgabe."
+    }
+  },
+  {
     "id": "pulse-2026-12-16-cut-in-on-gemini",
     "date": "2026-12-16T12:00:00.000Z",
     "tag": "Model Release",

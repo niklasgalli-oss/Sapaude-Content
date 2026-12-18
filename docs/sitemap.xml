@@ -77,6 +77,18 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-17-mistral-5-open-models/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-17-claude-dictates-in-any-app/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-16-ai-agents-obey-hidden-attacks/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-16-meta-ai-makes-30s-clips/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -113,18 +125,6 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-12-14-chatgpt-operates-your-mac/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/2026-12-14-claude-builds-phone-widgets/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/2026-12-14-kling-makes-45-second-videos/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-18/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -151,6 +151,18 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-12/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-17-mistral-5-open-models/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-17-claude-dictates-in-any-app/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-16-ai-agents-obey-hidden-attacks/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-16-meta-ai-makes-30s-clips/</loc>
@@ -189,18 +201,6 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-14-chatgpt-operates-your-mac/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-14-claude-builds-phone-widgets/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-14-kling-makes-45-second-videos/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-18/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -701,11 +701,23 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-14-chatgpt-operates-your-mac/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-14-claude-builds-phone-widgets/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-14-claude-designs-in-chat/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-12-14-gemini-agent-runs-errands/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-14-kling-makes-45-second-videos/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -854,7 +866,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -1325,11 +1337,23 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-14-chatgpt-operates-your-mac/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-14-claude-builds-phone-widgets/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/2026-12-14-claude-designs-in-chat/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-14-gemini-agent-runs-errands/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-14-kling-makes-45-second-videos/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
@@ -1475,6 +1499,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-11/</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-12-17/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-12-16/</loc>
@@ -1766,7 +1794,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-12-17/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-12-16/</loc>
@@ -2058,7 +2090,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>
