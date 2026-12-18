@@ -1,7 +1,126 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T04:40:54+01:00",
+  "updatedAt": "2026-12-18T04:44:46+01:00",
   "days": [
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "id": "2026-12-18-mistral-5-nano-flash",
+          "headline": "Mistral launches open-weight Mistral 5 Nano and Flash",
+          "summary": "Mistral and Nvidia unveiled two open-weight models: Mistral 5 Nano (95B, 7B active) runs on a single Hopper GPU, while Mistral 5 Flash (422B, 24B active) matches Chinese open-weight rivals.",
+          "source": {
+            "name": "Mistral",
+            "url": "https://mistral.ai/news/mistral-5/"
+          },
+          "tag": "Model Release",
+          "priority": "breaking",
+          "i18n": {
+            "de": {
+              "headline": "Mistral veröffentlicht Mistral 5 Nano und Flash",
+              "summary": "Mistral und Nvidia starten zwei Open-Weight-Modelle: Mistral 5 Nano (95B, 7B aktiv) läuft auf einer Hopper-GPU, Mistral 5 Flash (422B) zieht mit chinesischen Rivalen gleich."
+            }
+          }
+        },
+        {
+          "id": "2026-12-18-anthropic-claude-conjectures",
+          "headline": "Anthropic opens AI biology catalog with $100M in grants",
+          "summary": "Anthropic published Claude Conjectures, an open catalog of several hundred biology hypotheses found by Claude agents in public genomics data, backed by up to $100M in research grants.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/conjectures"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic öffnet KI-Biologiekatalog mit 100 Mio. $",
+              "summary": "Mit Claude Conjectures teilt Anthropic Hunderte von Claude-Agenten gefundene Biologie-Hypothesen aus öffentlichen Genomdaten und stellt bis zu 100 Mio. Dollar für Labortests bereit."
+            }
+          }
+        },
+        {
+          "id": "2026-12-18-thinking-machines-inkling-preview",
+          "headline": "Thinking Machines opens real-time AI model preview",
+          "summary": "Thinking Machines Lab launched a limited US web preview of Inkling Interaction, a real-time voice, video and screen-sharing model that listens while speaking and delegates harder work to background agents.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Thinking Machines startet Echtzeit-KI-Vorschau",
+              "summary": "Thinking Machines Lab öffnet in den USA eine Web-Vorschau von Inkling Interaction: Das Echtzeit-Modell hört und spricht zugleich, teilt Bildschirme und delegiert Aufgaben an Hintergrund-Agenten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-18-meta-muse-realtime-voice-api",
+          "headline": "Meta opens Muse Realtime Voice to app developers",
+          "summary": "Meta added Muse Realtime Voice, a low-latency speech-to-speech model with over 200 preset voices and adjustable style, to its developer API for building voice agents inside third-party apps.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Meta öffnet Muse Realtime Voice für Entwickler",
+              "summary": "Meta bringt das Speech-to-Speech-Modell Muse Realtime Voice in seine API. Mit über 200 Stimmen und anpassbarem Stil können Entwickler schnelle Sprach-Agenten direkt in eigene Apps einbauen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-18-cohere-north-code-platform",
+          "headline": "Cohere launches North Code for enterprise developers",
+          "summary": "Cohere released North Code, an enterprise coding platform that combines coding agents, optional security checks on every pull request and centralized governance on company-chosen models.",
+          "source": {
+            "name": "Cohere",
+            "url": "https://cohere.com/blog/introducing-north-code"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Cohere startet North Code für Firmen-Entwickler",
+              "summary": "Mit North Code bietet Cohere eine Coding-Plattform für Unternehmen: Coding-Agenten, Sicherheitsprüfungen bei jedem Pull Request und zentrale Governance laufen auf frei wählbaren Modellen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-18-physical-intelligence-pi1-funding",
+          "headline": "Physical Intelligence raises $1.5B and unveils pi1",
+          "summary": "Robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation and introduced pi1, a multimodal robot model built for multi-step physical tasks like cooking and making wire harnesses.",
+          "source": {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Physical Intelligence sammelt 1,5 Mrd. $ für pi1",
+              "summary": "Das Robotik-Startup steigt nach einer 1,5-Milliarden-Dollar-Runde auf 20,6 Milliarden Dollar Bewertung und zeigt pi1, ein multimodales Robotermodell für komplexe Aufgaben wie Kabelbäume fertigen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-18-openai-gpt6-cyber-live-exploit",
+          "headline": "OpenAI shows GPT-6 Cyber adapting exploits live",
+          "summary": "OpenAI demonstrated dynamic weird machine programming: GPT-6 Cyber adapted a heap-corruption exploit against an NGINX HTTP/2 flaw in real time and achieved code execution in every test run.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+          },
+          "tag": "Benchmarks",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI: GPT-6 Cyber passt Exploits live an",
+              "summary": "OpenAI zeigt Dynamic Weird Machine Programming: Bei einer NGINX-HTTP/2-Lücke passte GPT-6 Cyber einen Heap-Corruption-Exploit in Echtzeit an und erzielte in jedem Testlauf Code-Ausführung."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "items": [
@@ -758,142 +877,6 @@
             "de": {
               "headline": "Gemini-App bekommt Plugins für Arbeit, Reisen und Business",
               "summary": "Plugins bündeln verbundene Apps und fertige Skills nach Thema und lassen sich im Chat per @-Erwähnung aufrufen. Die ersten drei decken Produktivität, Reiseplanung und kleine Firmen ab, ab 18 Jahren."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "items": [
-        {
-          "id": "2026-12-11-claude-duet-drops-waitlist",
-          "headline": "Claude Duet drops its waitlist, but not in the EU",
-          "summary": "Anthropic's proactive work agent checks email and calendar and picks up tasks on its own. It is now open to paid plans in over 150 countries; the EEA, the UK and Switzerland still have to wait.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Claude Duet ohne Warteliste, aber noch nicht in der EU",
-              "summary": "Der proaktive Agent von Anthropic prüft Mail und Kalender und erledigt Aufgaben von selbst. Er steht jetzt Bezahlplänen in über 150 Ländern offen; EWR, UK und Schweiz müssen noch warten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-11-gemini-transcribe-models",
-          "headline": "Google launches two new speech-to-text models",
-          "summary": "Gemini Transcribe Live 1 handles live calls in 88 languages, and Gemini Transcribe 1 turns recordings of up to eight hours into text. Both are in Google AI Studio; updates also reach the Gemini app and YouTube.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-          },
-          "tag": "Model Release",
-          "pulseId": "pulse-2026-12-10-gemini-transcribes-better",
-          "i18n": {
-            "de": {
-              "headline": "Google bringt zwei neue Modelle für Speech-to-Text",
-              "summary": "Gemini Transcribe Live 1 schreibt Live-Gespräche in 88 Sprachen mit, Gemini Transcribe 1 verarbeitet Aufnahmen bis zu acht Stunden. Beide gibt es in Google AI Studio, Updates kommen auch in die Gemini-App und zu YouTube."
-            }
-          }
-        },
-        {
-          "id": "2026-12-11-claude-copilot-eu-boundary",
-          "headline": "Claude in Microsoft Copilot can now stay in the EU",
-          "summary": "According to Microsoft, eligible EU and EFTA organizations can run Claude Opus 5.5 and Sonnet 5.5 in Copilot inside the EU Data Boundary since Dec 9. Admins pick EU hosting and turn off flex routing.",
-          "source": {
-            "name": "Microsoft",
-            "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Claude in Microsoft Copilot bleibt jetzt in der EU",
-              "summary": "Laut Microsoft können berechtigte Organisationen in EU und EFTA Claude Opus 5.5 und Sonnet 5.5 seit 9. Dezember in Copilot innerhalb der EU Data Boundary nutzen. Admins wählen dafür EU-Hosting und schalten Flex Routing ab."
-            }
-          }
-        },
-        {
-          "id": "2026-12-11-eu-product-act-covers-ai",
-          "headline": "EU proposes product rules that also cover AI and software",
-          "summary": "The European Commission's proposed Product Act would bundle product safety rules and add digital product passports. It would also apply to AI systems and software; Parliament and Council still have to agree.",
-          "source": {
-            "name": "heise online",
-            "url": "https://www.heise.de/en/news/Product-passports-and-platform-checks-Online-sales-targeted-with-tougher-rules-11556731.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU-Kommission will Produktregeln auch für KI und Software",
-              "summary": "Der vorgeschlagene Product Act der EU-Kommission soll Produktregeln bündeln und digitale Produktpässe einführen. Er würde auch für KI-Systeme und Software gelten; Parlament und Rat müssen noch zustimmen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-11-alphafold-kinome-cell-signals",
-          "headline": "AlphaFold Kinome maps how cells pass on signals",
-          "summary": "Google DeepMind's new model predicts which enzymes switch proteins on and off inside cells. With EMBL-EBI it released over 150 million predictions for six species to help research into diseases like cancer.",
-          "source": {
-            "name": "Google DeepMind",
-            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "AlphaFold Kinome zeigt, wie Zellen Signale weitergeben",
-              "summary": "Das neue Modell von Google DeepMind sagt voraus, welche Enzyme in Zellen Proteine an- und ausschalten. Mit EMBL-EBI hat es über 150 Millionen Vorhersagen für sechs Arten veröffentlicht, etwa für die Krebsforschung."
-            }
-          }
-        },
-        {
-          "id": "2026-12-11-gpt-astra-molecular-structures",
-          "headline": "OpenAI tests GPT-6.2 Astra on molecular structures",
-          "summary": "With a new benchmark, OpenAI shows its model rebuilding molecular structures from cryo-electron microscopy data, in some cases at expert level by OpenAI's own measure. It hopes to speed up drug research.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI testet GPT-6.2 Astra an Molekülstrukturen",
-              "summary": "Mit einem neuen Benchmark zeigt OpenAI, wie sein Modell Molekülstrukturen aus Daten der Kryo-Elektronenmikroskopie rekonstruiert, laut eigener Messung teils auf Expertenniveau. Das soll Medikamentenforschung beschleunigen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-11-time-person-of-year-amodei",
-          "headline": "TIME names Anthropic CEO Dario Amodei Person of the Year",
-          "summary": "The magazine picked the head of the Claude maker for 2026. TIME points to his role in the AI race and his push for AI safety.",
-          "source": {
-            "name": "TIME",
-            "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "TIME kürt Anthropic-Chef Dario Amodei zur Person des Jahres",
-              "summary": "Das Magazin hat den Chef des Claude-Herstellers für 2026 ausgewählt. TIME begründet das mit seiner Rolle im KI-Wettlauf und seinem Einsatz für KI-Sicherheit."
-            }
-          }
-        },
-        {
-          "id": "2026-12-11-qwen-svg-media-as-code",
-          "headline": "Qwen-SVG writes images, video and sound as code",
-          "summary": "Alibaba's Qwen team presented a research model that puts pictures, animation, text and audio into one editable SVG file. So far there is a paper and sample files, but no model weights to run.",
-          "source": {
-            "name": "GIGAZINE",
-            "url": "https://gigazine.net/gsc_news/en/20261211-qwen-svg"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Qwen-SVG erzeugt Bilder, Video und Ton als Code",
-              "summary": "Das Qwen-Team von Alibaba stellt ein Forschungsmodell vor, das Bilder, Animation, Text und Audio in eine bearbeitbare SVG-Datei packt. Bisher gibt es Paper und Beispiele, aber keine Model Weights zum Ausführen."
             }
           }
         }
