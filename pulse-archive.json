@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-17-perplexity-coding-agent",
+    "date": "2026-12-17T17:39:07.000Z",
+    "tag": "Tools",
+    "headline": "Perplexity ships code agent",
+    "hook": "Perplexity for Engineering moves its coding agent out of the cloud sandbox onto local Macs, Linux machines, and remote GPU servers.",
+    "de": {
+      "headline": "Perplexity als Coding-Agent",
+      "hook": "Mit Perplexity for Engineering verlässt der Coding-Agent die Cloud-Sandbox und arbeitet direkt auf lokalen Macs, Linux-Rechnern und Remote-Servern."
+    }
+  },
+  {
     "id": "pulse-2026-12-17-mistral-5-open-models",
     "date": "2026-12-17T12:00:06.000Z",
     "tag": "Model Release",
@@ -11,6 +22,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-17-claude-biology-conjectures",
+    "date": "2026-12-17T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Claude lists biology leads",
+    "hook": "Anthropic published Claude Conjectures, an open catalog of several hundred AI-generated biology leads backed by up to $100 million in lab grants.",
+    "de": {
+      "headline": "Claude liefert Bio-Thesen",
+      "hook": "Anthropic öffnet mit Claude Conjectures einen Katalog aus mehreren Hundert KI-generierten Biologie-Thesen – und stellt bis zu 100 Millionen Dollar für Labortests bereit."
+    }
+  },
+  {
     "id": "pulse-2026-12-17-claude-dictates-in-any-app",
     "date": "2026-12-17T12:00:00.000Z",
     "tag": "Tools",
@@ -19,6 +41,17 @@
     "de": {
       "headline": "Claude diktiert in jede App",
       "hook": "Anthropic startet „Quick Write“ als Beta in der Claude-Desktop-App: Per gedrücktem Tastenkürzel diktieren und bearbeiten Nutzer Text direkt in fast jeder anderen App oder Website."
+    }
+  },
+  {
+    "id": "pulse-2026-12-17-suno-spin-music-remix",
+    "date": "2026-12-17T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Suno Spin remixes by touch",
+    "hook": "Suno's new mobile-only Spin mode plays a continuous stream of AI songs that you steer by tapping musical ingredients instead of writing prompts.",
+    "de": {
+      "headline": "Suno Spin mixt ohne Prompt",
+      "hook": "Mit dem neuen Mobil-Modus Spin spielt Suno einen endlosen Strom aus KI-Songs, den Nutzer per Tippen auf musikalische Zutaten statt per Text-Prompt steuern."
     }
   },
   {
