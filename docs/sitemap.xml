@@ -77,6 +77,14 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-18-gemini-helium-fast-model/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-18-chatgpt-live-video-chat/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-17-perplexity-coding-agent/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
@@ -117,14 +125,6 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-12-15-eu-plans-human-only-firing/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/2026-12-15-eight-agents-per-worker/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-18/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -151,6 +151,14 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-12/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-18-gemini-helium-fast-model/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-18-chatgpt-live-video-chat/</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-17-perplexity-coding-agent/</loc>
@@ -193,14 +201,6 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-15-eu-plans-human-only-firing/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-15-eight-agents-per-worker/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-18/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -737,6 +737,14 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-15-eight-agents-per-worker/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-15-eu-plans-human-only-firing/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-15-gemini-builds-office-files/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
@@ -878,7 +886,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -1385,6 +1393,14 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-15-eight-agents-per-worker/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-15-eu-plans-human-only-firing/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/2026-12-15-gemini-builds-office-files/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
@@ -1523,6 +1539,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-11/</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-12-18/</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-12-17/</loc>
@@ -1818,7 +1838,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-12-18/</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-12-17/</loc>
@@ -2114,7 +2138,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>
