@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-18-meta-muse-glimmer-1-5",
+    "date": "2026-12-18T21:46:47.000Z",
+    "tag": "Model Release",
+    "headline": "Meta ships Muse Glimmer 1.5",
+    "hook": "Meta released Muse Glimmer 1.5, a 30-billion-parameter open-weights model that adds video input and a 1-million-token context window while running locally on a Mac or single desktop GPU.",
+    "de": {
+      "headline": "Meta: Muse Glimmer 1.5",
+      "hook": "Mit Muse Glimmer 1.5 veröffentlicht Meta ein offenes 30-Milliarden-Parameter-Modell, das nun auch Videos versteht, eine Million Tokens fasst und lokal auf Mac oder Desktop-GPU läuft."
+    }
+  },
+  {
+    "id": "pulse-2026-12-18-skydive-windows-free-trial",
+    "date": "2026-12-18T20:55:35.000Z",
+    "tag": "Tools",
+    "headline": "ChatGPT Skydive on Windows",
+    "hook": "OpenAI brought Skydive, its real-time screen-control mode inside the ChatGPT desktop app, to Windows and opened a free holiday trial through January 2, 2027.",
+    "de": {
+      "headline": "ChatGPT Skydive für Windows",
+      "hook": "OpenAI bringt Skydive, den Echtzeit-Modus zur Bildschirmsteuerung in der ChatGPT-Desktop-App, auf Windows und startet eine kostenlose Testaktion bis zum 2. Januar 2027."
+    }
+  },
+  {
     "id": "pulse-2026-12-18-gemini-helium-fast-model",
     "date": "2026-12-18T16:00:00.000Z",
     "tag": "Model Release",
@@ -63,6 +85,17 @@
     "de": {
       "headline": "Claude diktiert in jede App",
       "hook": "Anthropic startet „Quick Write“ als Beta in der Claude-Desktop-App: Per gedrücktem Tastenkürzel diktieren und bearbeiten Nutzer Text direkt in fast jeder anderen App oder Website."
+    }
+  },
+  {
+    "id": "pulse-2026-12-17-psi-bench-personal-agents",
+    "date": "2026-12-17T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "Agents fail half of errands",
+    "hook": "Scale Labs' new PSI Bench tested 15 frontier models on 85 multi-day personal errands—and even the top model failed nearly half of single runs.",
+    "de": {
+      "headline": "Agents patzen im Alltag",
+      "hook": "Im neuen PSI Bench von Scale Labs scheitert selbst das beste von 15 Spitzenmodellen bei fast der Hälfte mehrtägiger Alltagsaufgaben – und meldet oft fälschlich Erfolg."
     }
   },
   {
