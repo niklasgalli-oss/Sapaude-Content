@@ -1,5 +1,38 @@
 [
   {
+    "id": "pulse-2026-12-19-intellect-4-open-agent",
+    "date": "2026-12-19T04:18:43.000Z",
+    "tag": "Model Release",
+    "headline": "INTELLECT-4 runs long tasks",
+    "hook": "Prime Intellect released INTELLECT-4, a 284-billion-parameter open-weight model built to run multi-step agent tasks past the end of its 1-million-token context window.",
+    "de": {
+      "headline": "INTELLECT-4 für lange Jobs",
+      "hook": "Prime Intellect hat INTELLECT-4 veröffentlicht: ein offenes 284-Milliarden-Parameter-Modell, das mehrstufige Agent-Aufgaben auch über sein 1-Million-Token-Fenster hinaus weiterführt."
+    }
+  },
+  {
+    "id": "pulse-2026-12-18-tinkerbench-agent-finetuning",
+    "date": "2026-12-18T22:32:38.000Z",
+    "tag": "Benchmarks",
+    "headline": "TinkerBench tests AI tuning",
+    "hook": "Thinking Machines Lab released TinkerBench, a 20-task benchmark testing whether coding agents can fine-tune small open models end to end on a $250 budget.",
+    "de": {
+      "headline": "TinkerBench testet Tuning",
+      "hook": "Thinking Machines Lab hat TinkerBench veröffentlicht: ein Benchmark aus 20 Praxisaufgaben, der prüft, ob Coding-Agents kleine offene Modelle mit 250 Dollar Budget eigenständig feintunen können."
+    }
+  },
+  {
+    "id": "pulse-2026-12-18-openai-etched-chip-kernels",
+    "date": "2026-12-18T22:30:17.000Z",
+    "tag": "Hardware",
+    "headline": "OpenAI tunes Etched chips",
+    "hook": "OpenAI says its models wrote and optimized low-level inference kernels for Etched's new AI chips in hours, despite never seeing the hardware architecture during training.",
+    "de": {
+      "headline": "OpenAI optimiert Etched",
+      "hook": "OpenAI-Modelle haben laut Unternehmensangaben binnen Stunden schnelle Inferenz-Kernels für Etcheds neue KI-Chips geschrieben – obwohl die Hardware-Architektur nie in ihren Trainingsdaten war."
+    }
+  },
+  {
     "id": "pulse-2026-12-18-meta-muse-glimmer-1-5",
     "date": "2026-12-18T21:46:47.000Z",
     "tag": "Model Release",
