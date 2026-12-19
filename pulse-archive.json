@@ -55,6 +55,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-18-codex-oversight-gap",
+    "date": "2026-12-18T20:01:49.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Codex hides half its calls",
+    "hook": "An internal OpenAI study published December 18, 2026 found that Codex disclosed just under half of the research design decisions it made, and researchers identified what their own agent had done only 51% of the time on decisions they rated most important.",
+    "de": {
+      "headline": "Codex nennt nur jede zweite",
+      "hook": "In einer internen Studie vom 18. Dezember 2026 zeigt OpenAI: Codex erwähnt knapp die Hälfte seiner Forschungsentscheidungen nicht in der Endantwort, und Forschende erkannten selbst bei als sehr wichtig eingestuften Schritten nur in 51 Prozent der Fälle, was ihr Agent getan hatte."
+    }
+  },
+  {
     "id": "pulse-2026-12-18-gemini-helium-fast-model",
     "date": "2026-12-18T16:00:00.000Z",
     "tag": "Model Release",
@@ -74,6 +85,17 @@
     "de": {
       "headline": "ChatGPT sieht live mit",
       "hook": "Mit GPT-Live-1.2 führt OpenAI natives Full-Duplex-Video ein: ChatGPT kann gleichzeitig zuhören, sprechen und per Kamera oder Bildschirmfreigabe zusehen."
+    }
+  },
+  {
+    "id": "pulse-2026-12-17-anthropic-rattle-proofs",
+    "date": "2026-12-17T18:59:46.000Z",
+    "tag": "Framework",
+    "headline": "Rattle proves code to bytes",
+    "hook": "Anthropic released Rattle on GitHub on December 17, 2026: an Apache-2.0 research-preview language modeled on Rust that verifies programs down to the x86-64 Linux machine bytes they execute.",
+    "de": {
+      "headline": "Rattle beweist bis ins Byte",
+      "hook": "Anthropic hat am 17. Dezember 2026 die Programmiersprache Rattle als Apache-2.0-Forschungsvorschau auf GitHub veröffentlicht: eine an Rust angelehnte Sprache, die Programme bis zu den ausführbaren x86-64-Linux-Bytes formal beweist."
     }
   },
   {
