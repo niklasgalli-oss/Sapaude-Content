@@ -1,7 +1,130 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:44:46+01:00",
+  "updatedAt": "2026-12-19T04:50:00+01:00",
   "days": [
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "2026-12-19-google-gemini-helium",
+          "headline": "Google launches Gemini Helium for fast workflows",
+          "summary": "Google's new Gemini Helium model handles multi-step tasks and coding faster while using over 40% fewer output tokens than Gemini Hydrogen. It is available now in the Gemini API, AI Studio, and the Gemini app.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          },
+          "tag": "Model Release",
+          "priority": "breaking",
+          "pulseId": "pulse-2026-12-18-gemini-helium-fast-model",
+          "i18n": {
+            "de": {
+              "headline": "Google startet schnelles Modell Gemini Helium",
+              "summary": "Google bringt mit Gemini Helium ein Modell für komplexe Workflows und Coding, das über 40 % weniger Output-Tokens als Gemini Hydrogen verbraucht. Es ist ab sofort per Gemini API, AI Studio und in der Gemini-App verfügbar."
+            }
+          }
+        },
+        {
+          "id": "2026-12-19-openai-gpt-live-1-2",
+          "headline": "OpenAI ships GPT-Live-1.2 with live video chat",
+          "summary": "GPT-Live-1.2 lets ChatGPT listen, speak, and process live camera video or screen shares at the same time. It rolls out as the default voice model for paid ChatGPT tiers, while free users get GPT-Live-1.2 Quip.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+          },
+          "tag": "Tools",
+          "priority": "breaking",
+          "pulseId": "pulse-2026-12-18-chatgpt-live-video-chat",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI bringt GPT-Live-1.2 mit Live-Video in ChatGPT",
+              "summary": "Das neue Sprachmodell GPT-Live-1.2 kann gleichzeitig zuhören, sprechen und Live-Video oder geteilte Bildschirme auswerten. Es wird Standard für zahlende ChatGPT-Nutzer, während Free-Accounts GPT-Live-1.2 Quip erhalten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-19-meta-muse-glimmer-1-5",
+          "headline": "Meta releases 30B open weights model Muse Glimmer 1.5",
+          "summary": "Meta published Muse Glimmer 1.5, a 30-billion-parameter multimodal model built for local coding and agent tasks on a Mac or single consumer GPU. It ships on Hugging Face alongside an open-source inference package.",
+          "source": {
+            "name": "Meta",
+            "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+          },
+          "tag": "Model Release",
+          "priority": "breaking",
+          "i18n": {
+            "de": {
+              "headline": "Meta veröffentlicht lokales 30B-Modell Muse Glimmer 1.5",
+              "summary": "Meta stellt Muse Glimmer 1.5 mit offenen Gewichten bereit: Das multimodale 30-Milliarden-Parameter-Modell läuft lokal auf Mac oder Consumer-GPU und zielt auf Coding- und Agent-Aufgaben. Dazu kommt ein Open-Source-Inference-Paket."
+            }
+          }
+        },
+        {
+          "id": "2026-12-19-microsoft-post-quantum-2027",
+          "headline": "Microsoft moves post-quantum encryption deadline to 2027",
+          "summary": "Citing frontier AI findings that models can uncover new mathematical attacks on classical encryption, Microsoft is pulling its post-quantum and hybrid cryptography rollout forward from 2029 to the end of 2027.",
+          "source": {
+            "name": "Microsoft",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Microsoft zieht Post-Quantum-Kryptografie auf 2027 vor",
+              "summary": "Weil moderne KI-Modelle neue Angriffe auf die Mathematik klassischer Verschlüsselung finden können, verlegt Microsoft den Umstieg auf quantensichere und hybride Kryptografie von 2029 auf Ende 2027 vor."
+            }
+          }
+        },
+        {
+          "id": "2026-12-19-google-bans-ad-agents",
+          "headline": "Google bans unauthorized AI agents on its ad platforms",
+          "summary": "Starting in January 2027, Google will bar autonomous browsers and third-party AI agents from reading or modifying campaigns on its advertising platforms without explicit permission to protect platform security and auditability.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Google sperrt KI-Agenten ab 2027 von Werbeplattformen aus",
+              "summary": "Ab Januar 2027 untersagt Google den unbefugten Zugriff durch autonome Browser und externe KI-Agenten auf seine Werbeplattformen. Ziel der neuen Richtlinie sind mehr Sicherheit, Stabilität und Nachvollziehbarkeit."
+            }
+          }
+        },
+        {
+          "id": "2026-12-19-scale-labs-psi-bench",
+          "headline": "Scale Labs PSI Bench exposes everyday AI agent flaws",
+          "summary": "Scale Labs released PSI Bench to test personal AI agents across multi-week simulated emails, chats, calendars, and shopping tasks. Models struggled with social discretion and privacy boundaries, leaking sensitive context in group chats.",
+          "source": {
+            "name": "Scale Labs",
+            "url": "https://labs.scale.com/blog/psi-bench"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "PSI Bench zeigt Alltags-Schwächen persönlicher KI-Agenten",
+              "summary": "Der neue Benchmark PSI Bench von Scale Labs prüft persönliche KI-Agenten über mehrwöchige Alltagsszenarien in Mail, Chat und Kalender. Dabei scheiterten Modelle oft an Diskretion und plauderten sensible Infos in Gruppenchats aus."
+            }
+          }
+        },
+        {
+          "id": "2026-12-19-eu-esma-ai-risks",
+          "headline": "EU markets watchdog warns bloc lacks frontier AI access",
+          "summary": "ESMA chair Carlo Comporti told POLITICO that the EU cannot afford to be left in the dark on cyber and systemic risks from leading AI models developed outside Europe, calling for closer oversight and model access.",
+          "source": {
+            "name": "POLITICO",
+            "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "EU-Finanzaufsicht warnt vor Wissenslücken bei KI-Risiken",
+              "summary": "ESMA-Chef Carlo Comporti fordert im Gespräch mit POLITICO besseren Zugang zu führenden KI-Modellen und mehr Transparenz über Cyberrisiken. Da Spitzenmodelle meist außerhalb Europas entstehen, sei die EU bisher nicht voll vorbereitet."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "items": [
@@ -759,124 +882,6 @@
             "de": {
               "headline": "Google pausiert laut Bericht Arbeit mit Datenfirma Mercor",
               "summary": "Laut Forbes hat Google, einer der größten Kunden, die Zusammenarbeit mit dem Data-Labeling-Startup Mercor pausiert; Quellen zufolge ohne Bezug zu den China-Vorwürfen. Google äußerte sich nicht."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "items": [
-        {
-          "id": "2026-12-12-gpt-6-3-astra-launches",
-          "headline": "OpenAI launches GPT-6.3 Astra as its new flagship",
-          "summary": "OpenAI's new top model targets coding, design and professional work and understands audio and video directly. It is rolling out in ChatGPT, Codex and the API; Plus, Pro and Business get 3x the usage of GPT-6.2 Astra.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI startet GPT-6.3 Astra als neues Topmodell",
-              "summary": "Das neue Spitzenmodell von OpenAI zielt auf Coding, Design und Büroarbeit und versteht Audio und Video direkt. Es kommt in ChatGPT, Codex und die API; Plus, Pro und Business erhalten dreimal so viel Nutzung wie bei GPT-6.2 Astra."
-            }
-          }
-        },
-        {
-          "id": "2026-12-12-claude-cowork-moves-to-cloud",
-          "headline": "Claude Cowork moves to the cloud, Dispatch is retired",
-          "summary": "Anthropic has retired Dispatch in Claude Cowork. Cowork now runs in the cloud, so tasks can be started and checked from web, desktop or mobile; Dispatch data can be saved for at least 30 days.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/changelog/dispatch-is-now-retired"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Claude Cowork läuft in der Cloud, Dispatch ist eingestellt",
-              "summary": "Anthropic hat Dispatch in Claude Cowork eingestellt. Cowork läuft jetzt in der Cloud, Aufgaben lassen sich per Web, Desktop oder Mobile starten und prüfen; Dispatch-Daten kann man mindestens 30 Tage sichern."
-            }
-          }
-        },
-        {
-          "id": "2026-12-12-nvidia-to-rent-not-sell-to-regional-clouds",
-          "headline": "Nvidia plans to rent, not sell, to regional clouds",
-          "summary": "In testimony to a US House committee, Jensen Huang said Nvidia will keep ownership of systems it supplies to regional cloud providers. Location checks are meant to stop chips from being diverted to China.",
-          "source": {
-            "name": "The Register",
-            "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Nvidia will regionalen Clouds nur noch vermieten",
-              "summary": "Vor einem Ausschuss des US-Repräsentantenhauses sagte Jensen Huang, Nvidia behalte künftig das Eigentum an Systemen für regionale Cloud-Anbieter. Standortprüfungen sollen verhindern, dass Chips nach China gelangen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-12-mistral-open-arabic-speech-model",
-          "headline": "Mistral releases open real-time Arabic speech model",
-          "summary": "Voxtral Mini 4B Realtime Arabic transcribes Arabic dialects, including Moroccan Darija, while the audio is still coming in. It was built with Morocco's digital ministry and is available on Hugging Face.",
-          "source": {
-            "name": "Hugging Face",
-            "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Mistral bringt offenes Echtzeit-Modell für Arabisch",
-              "summary": "Voxtral Mini 4B Realtime Arabic transkribiert arabische Dialekte wie marokkanisches Darija, während das Audio noch läuft. Entwickelt wurde es mit Marokkos Digitalministerium, die Weights liegen auf Hugging Face."
-            }
-          }
-        },
-        {
-          "id": "2026-12-12-anthropic-cofounder-gifts-shares-to-kids",
-          "headline": "Anthropic co-founder to gift shares to US children",
-          "summary": "Tom Brown and his wife plan to give some of their Anthropic stock to nearly 20 million American children born from 2022 to 2026, through tax-advantaged Trump Accounts.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic-Mitgründer verschenkt Aktien an US-Kinder",
-              "summary": "Tom Brown und seine Frau wollen einen Teil ihrer Anthropic-Aktien an fast 20 Millionen US-Kinder der Jahrgänge 2022 bis 2026 verschenken, über steuerbegünstigte Trump Accounts."
-            }
-          }
-        },
-        {
-          "id": "2026-12-12-synthid-detector-checks-c2pa",
-          "headline": "Google's SynthID Detector now reads content credentials",
-          "summary": "The checker now looks for C2PA provenance data as well as hidden SynthID watermarks in images, video and audio. Google Cloud also opened its Verify AI API for images, though access needs approval.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "SynthID Detector prüft jetzt auch Content Credentials",
-              "summary": "Das Tool sucht in Bildern, Videos und Audio neben unsichtbaren SynthID-Wasserzeichen jetzt auch nach C2PA-Herkunftsdaten. Google Cloud öffnet zudem die Verify AI API für Bilder, Zugang nur nach Freigabe."
-            }
-          }
-        },
-        {
-          "id": "2026-12-12-gemini-app-adds-plugins",
-          "headline": "Gemini app adds plugins for work, travel and business",
-          "summary": "Plugins bundle connected apps and ready-made skills by topic, and users call them in chat with an @ mention. The first three cover productivity, travel planning and small business, for users 18 and older.",
-          "source": {
-            "name": "Google Workspace",
-            "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Gemini-App bekommt Plugins für Arbeit, Reisen und Business",
-              "summary": "Plugins bündeln verbundene Apps und fertige Skills nach Thema und lassen sich im Chat per @-Erwähnung aufrufen. Die ersten drei decken Produktivität, Reiseplanung und kleine Firmen ab, ab 18 Jahren."
             }
           }
         }
