@@ -1,7 +1,129 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T04:50:00+01:00",
+  "updatedAt": "2026-12-20T04:49:02+01:00",
   "days": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "2026-12-20-anthropic-pretraining-safeguards",
+          "headline": "Anthropic to block LLM pretraining research in next Opus",
+          "summary": "Starting with its next Opus model, Anthropic will block work on LLM pretraining and slow AI R&D gains in public releases to keep capabilities near Opus 5.5. Regular coding and non-LLM machine learning remain allowed.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic blockiert LLM-Pretraining im nächsten Opus",
+              "summary": "Ab dem nächsten Opus-Modell sperrt Anthropic Forschung zum LLM-Pretraining und bremst gezielt KI-F&E-Fortschritte öffentlicher Modelle nahe dem Stand von Opus 5.5. Normales Coding und andere ML-Projekte bleiben erlaubt."
+            }
+          }
+        },
+        {
+          "id": "2026-12-20-prime-intellect-intellect-4",
+          "headline": "Prime Intellect releases 284B open agent model INTELLECT-4",
+          "summary": "Built on DeepSeek-V4-Flash, INTELLECT-4 is an open-weight 284B mixture-of-experts model with 13B active parameters and a 1M-token context window for long tasks. Weights and the full training stack are live on Hugging Face.",
+          "source": {
+            "name": "Prime Intellect",
+            "url": "https://www.primeintellect.ai/blog/intellect-4"
+          },
+          "tag": "Model Release",
+          "pulseId": "pulse-2026-12-19-intellect-4-open-agent",
+          "i18n": {
+            "de": {
+              "headline": "Prime Intellect veröffentlicht offenes Modell INTELLECT-4",
+              "summary": "Das Open-Weight-Modell INTELLECT-4 nutzt 284 Mrd. Parameter (13 Mrd. aktiv) und 1 Mio. Token Kontext für lange Agenten-Aufgaben. Gewichte und der komplette Trainings-Stack stehen auf Hugging Face bereit."
+            }
+          }
+        },
+        {
+          "id": "2026-12-20-nvidia-nemotron-cascade-3",
+          "headline": "NVIDIA opens 30B coding model Nemotron-Labs Cascade-3",
+          "summary": "NVIDIA released Nemotron-Labs Cascade-3, an open 30B mixture-of-experts model with 3B active parameters built for agentic coding. It trained across nearly one million coding, terminal, security, and 3D environments.",
+          "source": {
+            "name": "NVIDIA",
+            "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "NVIDIA öffnet 30B-Coding-Modell Nemotron-Labs Cascade-3",
+              "summary": "NVIDIA hat Nemotron-Labs Cascade-3 als offenes 30B-MoE-Modell mit 3 Mrd. aktiven Parametern für agentisches Coding freigegeben. Trainiert wurde es in fast einer Million Coding-, Terminal-, Security- und 3D-Umgebungen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-20-openai-codex-oversight-gap",
+          "headline": "OpenAI flags oversight gap as Codex makes research calls",
+          "summary": "OpenAI found research design calls by Codex agents grew 16x from April to November while traffic rose 8x. In an internal quiz on key agent choices, researchers identified what their agent actually did only 51% of the time.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/human-oversight-of-ai-research/"
+          },
+          "tag": "Autonomous Agent",
+          "pulseId": "pulse-2026-12-18-codex-oversight-gap",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI-Studie: Forscher verlieren Überblick über Codex",
+              "summary": "Bei OpenAI stiegen Forschungs-Designentscheidungen von Codex-Agenten von April bis November um das 16-Fache. In einem internen Test zu wichtigen Agenten-Schritten erkannten Forscher nur 51 Prozent korrekt."
+            }
+          }
+        },
+        {
+          "id": "2026-12-20-openai-etched-chip-kernels",
+          "headline": "OpenAI models build fast Etched chip kernels in 28 hours",
+          "summary": "Using only hardware docs, OpenAI models wrote an inference kernel for Etched silicon unseen in training and reached 97% of theoretical peak speed in 28 hours. They also sped up Kimi-K3-2.8T and DeepSeek-V3.1 inference.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/faster-inference-with-etched/"
+          },
+          "tag": "Hardware",
+          "level": "advanced",
+          "pulseId": "pulse-2026-12-18-openai-etched-chip-kernels",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI-Modelle optimieren Etched-Chip-Kernel in 28 Stunden",
+              "summary": "Allein anhand der Doku schrieben OpenAI-Modelle einen Inference-Kernel für Etched-Hardware und erreichten in 28 Stunden 97 Prozent der theoretischen Spitzenleistung. Auch Kimi-K3-2.8T und DeepSeek-V3.1 wurden beschleunigt."
+            }
+          }
+        },
+        {
+          "id": "2026-12-20-chatgpt-skydive-windows",
+          "headline": "ChatGPT Skydive voice control arrives on Windows",
+          "summary": "OpenAI brought its Skydive voice-driven computer control mode to the ChatGPT desktop app on Windows. Until January 2, Plus and Business Standard users can try it free for one hour per week alongside Pro plans.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+          },
+          "tag": "Tools",
+          "pulseId": "pulse-2026-12-18-skydive-windows-free-trial",
+          "i18n": {
+            "de": {
+              "headline": "ChatGPT-Sprachsteuerung Skydive startet für Windows",
+              "summary": "OpenAI bringt die Sprach-Computersteuerung Skydive in die ChatGPT-Desktop-App für Windows. Bis zum 2. Januar können Plus- und Business-Standard-Nutzer das Feature eine Stunde pro Woche kostenlos testen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-20-germany-facial-recognition-reform",
+          "headline": "Germany backs foreign facial recognition for intelligence",
+          "summary": "Germany's Bundesrat passed an intelligence reform on December 18 allowing agencies to use non-EU biometric search firms when European tools fall short. Critics warn the rule tests the EU AI Act's national security carve-out.",
+          "source": {
+            "name": "Biometric Update",
+            "url": "https://www.biometricupdate.com/202612/germany-opens-door-to-foreign-facial-recognition-providers-under-intelligence-reforms"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bundesrat erlaubt ausländische Gesichtserkennung für Dienste",
+              "summary": "Der Bundesrat billigte am 18. Dezember eine Reform, die Nachrichtendiensten biometrische Suchen über Nicht-EU-Anbieter erlaubt, wenn europäische Tools nicht reichen. Datenschützer sehen Spannung zur EU-AI-Act-Ausnahme."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "items": [
@@ -764,124 +886,6 @@
             "de": {
               "headline": "OpenAI peilt laut Bericht Börsengang 2027 an",
               "summary": "Laut Business Insider signalisiert OpenAI der IPO-Branche, im ersten Halbjahr 2027 an die Börse gehen zu wollen. Volumen und Bewertung sind offen, OpenAI äußerte sich nicht dazu."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "items": [
-        {
-          "id": "2026-12-13-openai-revenue-slowdown-report",
-          "headline": "OpenAI reportedly missed most November sales goals",
-          "summary": "According to a Wall Street Journal report, OpenAI's enterprise product fell 42% short of its November target and consumer subscriptions also lagged. Corporate sales reportedly grew just 1% month over month.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI verfehlt laut Bericht die meisten Umsatzziele",
-              "summary": "Laut Wall Street Journal lag OpenAIs Enterprise-Produkt im November 42 % unter Plan, auch die Abos blieben hinter den Zielen. Das Firmenkundengeschäft wuchs demnach nur um 1 % zum Vormonat."
-            }
-          }
-        },
-        {
-          "id": "2026-12-13-copilot-decision-models",
-          "headline": "GitHub Copilot adds decision models for automations",
-          "summary": "A public preview lets scripts and agents ask Copilot structured yes/no, multiple-choice or scoring questions and get probabilities back in one pass, via the Copilot SDK or CLI, on all plans.",
-          "source": {
-            "name": "GitHub",
-            "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
-          },
-          "tag": "Tools",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "GitHub Copilot bringt Decision Models für Automationen",
-              "summary": "In einer Public Preview können Skripte und Agents Copilot strukturierte Ja/Nein-, Auswahl- oder Bewertungsfragen stellen und bekommen Wahrscheinlichkeiten zurück, per SDK oder CLI, in allen Plänen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-13-openai-unverified-ai-math-proofs",
-          "headline": "OpenAI posts unverified AI proofs of famous math problems",
-          "summary": "OpenAI added manuscripts by an unnamed internal model to its public math repository that claim proofs of the abc conjecture and an extended Riemann hypothesis. No independent mathematician has confirmed them yet.",
-          "source": {
-            "name": "CuriousLM",
-            "url": "https://curiouslm.com/blog/openai-abc-conjecture-riemann-hypothesis-manuscripts-lean"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI veröffentlicht ungeprüfte KI-Mathebeweise",
-              "summary": "OpenAI hat Manuskripte eines internen Modells in sein öffentliches Mathe-Repo gestellt, die Beweise der abc-Vermutung und einer erweiterten Riemann-Vermutung beanspruchen. Unabhängig bestätigt ist noch keiner."
-            }
-          }
-        },
-        {
-          "id": "2026-12-13-gemini-live-talk-and-type",
-          "headline": "Gemini Live now lets you talk and type at once",
-          "summary": "A redesign rolling out in the Gemini app on Android and iOS lets you type a prompt while a voice conversation stays active, and interrupt a spoken answer with a new question.",
-          "source": {
-            "name": "9to5Google",
-            "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "In Gemini Live kann man jetzt sprechen und tippen",
-              "summary": "Ein Redesign in der Gemini-App für Android und iOS erlaubt Texteingaben, während das Sprachgespräch aktiv bleibt; gesprochene Antworten lassen sich per Stimme mit einer neuen Frage unterbrechen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-13-eu-ai-cyber-grand-challenge",
-          "headline": "EU funds a €15M contest for AI that fixes security bugs",
-          "summary": "The European Commission's new Grand Challenge seeks AI tools that help remediate software vulnerabilities and rewards solutions with a credible path to deployment. Mistral AI, AIT and KTH will run it.",
-          "source": {
-            "name": "European Commission",
-            "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU startet 15-Mio.-Wettbewerb für KI gegen Sicherheitslücken",
-              "summary": "Die EU-Kommission sucht per Grand Challenge KI-Tools, die beim Beheben von Software-Schwachstellen helfen; prämiert werden Lösungen mit realistischem Weg in den Einsatz. Ausrichter sind Mistral AI, AIT und KTH."
-            }
-          }
-        },
-        {
-          "id": "2026-12-13-safety-staff-back-ai-slowdown-bill",
-          "headline": "Former lab safety staff push for an AI slowdown law",
-          "summary": "Two former safety employees of Anthropic and OpenAI joined the nonprofit Encode, which co-sponsors California bill SB 27. The proposal would let the state limit compute for frontier AI research.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Frühere Safety-Leute werben für eine KI-Bremse per Gesetz",
-              "summary": "Zwei frühere Safety-Mitarbeitende von Anthropic und OpenAI sind zur NGO Encode gewechselt, die den kalifornischen Gesetzentwurf SB 27 unterstützt. Er würde dem Staat erlauben, Compute für Frontier-KI zu begrenzen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-13-google-reportedly-pauses-mercor",
-          "headline": "Google reportedly pauses work with data firm Mercor",
-          "summary": "Forbes reports that Google, one of Mercor's biggest customers, has paused work with the AI data labeling startup; sources say it is unrelated to claims about its China business. Google declined to comment.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Google pausiert laut Bericht Arbeit mit Datenfirma Mercor",
-              "summary": "Laut Forbes hat Google, einer der größten Kunden, die Zusammenarbeit mit dem Data-Labeling-Startup Mercor pausiert; Quellen zufolge ohne Bezug zu den China-Vorwürfen. Google äußerte sich nicht."
             }
           }
         }
