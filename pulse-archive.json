@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-20-openai-bsd-lean-proof",
+    "date": "2026-12-20T01:19:36.000Z",
+    "tag": "Benchmarks",
+    "headline": "OpenAI claims math proof",
+    "hook": "OpenAI merged pull request #10 in openai/math, claiming a Lean-formalized proof of the rank part of the Birch and Swinnerton-Dyer conjecture.",
+    "de": {
+      "headline": "OpenAI meldet Mathe-Beweis",
+      "hook": "OpenAI hat in openai/math Pull Request #10 gemerged und beansprucht einen Lean-Beweis für den Rangteil der Birch-und-Swinnerton-Dyer-Vermutung."
+    }
+  },
+  {
     "id": "pulse-2026-12-19-intellect-4-open-agent",
     "date": "2026-12-19T04:18:43.000Z",
     "tag": "Model Release",
@@ -121,6 +132,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-18-factory-cve-remediation",
+    "date": "2026-12-18T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Factory agents patch bugs",
+    "hook": "Factory detailed its CVE Remediation Workstream, where cloud agents triage scanner alerts, chain exploits in sandboxes, write patches, and rescan releases.",
+    "de": {
+      "headline": "Factory patchet mit Agents",
+      "hook": "Factory beschreibt seinen CVE Remediation Workstream: Cloud-Agents prüfen Scanner-Funde in Sandboxes, schreiben Patches und testen das Release nach."
+    }
+  },
+  {
     "id": "pulse-2026-12-18-intelligence-index-v5-1",
     "date": "2026-12-18T12:00:00.000Z",
     "tag": "Benchmarks",
@@ -129,6 +151,17 @@
     "de": {
       "headline": "Physiktests drücken Scores",
       "hook": "Artificial Analysis hat am 18. Dezember 2026 den Intelligence Index v5.1 veröffentlicht: Im Schnitt sinken die Modellwerte um rund 3 Punkte, die Spitze bleibt stabil."
+    }
+  },
+  {
+    "id": "pulse-2026-12-18-morgan-stanley-claude-agents",
+    "date": "2026-12-18T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Morgan Stanley runs Claude",
+    "hook": "Anthropic published a case study showing Morgan Stanley using Claude agents to investigate 18,000 month-end finance breaks and scale fund administration.",
+    "de": {
+      "headline": "Morgan Stanley nutzt Claude",
+      "hook": "Morgan Stanley prüft im Monatsabschluss 18.000 Buchungsdifferenzen per Claude-Agent und baut KI-Agents für die Fondsverwaltung aus."
     }
   },
   {

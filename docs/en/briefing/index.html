@@ -63,38 +63,38 @@
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "OpenAI claims math proof",
+            "url": "https://sapaude.app/en/briefing/2026-12-20-openai-bsd-lean-proof/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "INTELLECT-4 runs long tasks",
             "url": "https://sapaude.app/en/briefing/2026-12-19-intellect-4-open-agent/"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Higgsfield launches Anime",
             "url": "https://sapaude.app/en/briefing/2026-12-19-higgsfield-anime-studio/"
           },
           {
             "@type": "ListItem",
-            "position": 3,
-            "name": "TinkerBench tests AI tuning",
-            "url": "https://sapaude.app/en/briefing/2026-12-18-tinkerbench-agent-finetuning/"
-          },
-          {
-            "@type": "ListItem",
             "position": 4,
-            "name": "OpenAI tunes Etched chips",
-            "url": "https://sapaude.app/en/briefing/2026-12-18-openai-etched-chip-kernels/"
+            "name": "Codex hides half its calls",
+            "url": "https://sapaude.app/en/briefing/2026-12-18-codex-oversight-gap/"
           },
           {
             "@type": "ListItem",
             "position": 5,
-            "name": "Meta ships Muse Glimmer 1.5",
-            "url": "https://sapaude.app/en/briefing/2026-12-18-meta-muse-glimmer-1-5/"
+            "name": "Factory agents patch bugs",
+            "url": "https://sapaude.app/en/briefing/2026-12-18-factory-cve-remediation/"
           },
           {
             "@type": "ListItem",
             "position": 6,
-            "name": "Codex hides half its calls",
-            "url": "https://sapaude.app/en/briefing/2026-12-18-codex-oversight-gap/"
+            "name": "Morgan Stanley runs Claude",
+            "url": "https://sapaude.app/en/briefing/2026-12-18-morgan-stanley-claude-agents/"
           },
           {
             "@type": "ListItem",
@@ -175,6 +175,11 @@
       <h2>Long articles</h2>
       <ul>
       <li>
+        <p class="meta"><time datetime="2026-12-20">20 December 2026</time> · Study</p>
+        <h2><a href="2026-12-20-openai-bsd-lean-proof/">OpenAI claims math proof</a></h2>
+        <p>OpenAI merged pull request #10 in openai/math, claiming a Lean-formalized proof of the rank part of the Birch and Swinnerton-Dyer conjecture.</p>
+      </li>
+      <li>
         <p class="meta"><time datetime="2026-12-19">19 December 2026</time> · New model</p>
         <h2><a href="2026-12-19-intellect-4-open-agent/">INTELLECT-4 runs long tasks</a></h2>
         <p>Prime Intellect released INTELLECT-4, a 284-billion-parameter open-weight model built to run multi-step agent tasks past the end of its 1-million-token context window.</p>
@@ -185,24 +190,19 @@
         <p>Higgsfield launched Anime Studio on December 19, 2026, turning scripts, manga, or short prompts into 1080p anime scenes up to 45 seconds long.</p>
       </li>
       <li>
-        <p class="meta"><time datetime="2026-12-18">18 December 2026</time> · Study</p>
-        <h2><a href="2026-12-18-tinkerbench-agent-finetuning/">TinkerBench tests AI tuning</a></h2>
-        <p>Thinking Machines Lab released TinkerBench, a 20-task benchmark testing whether coding agents can fine-tune small open models end to end on a $250 budget.</p>
-      </li>
-      <li>
-        <p class="meta"><time datetime="2026-12-18">18 December 2026</time> · Device</p>
-        <h2><a href="2026-12-18-openai-etched-chip-kernels/">OpenAI tunes Etched chips</a></h2>
-        <p>OpenAI says its models wrote and optimized low-level inference kernels for Etched's new AI chips in hours, despite never seeing the hardware architecture during training.</p>
-      </li>
-      <li>
-        <p class="meta"><time datetime="2026-12-18">18 December 2026</time> · New model</p>
-        <h2><a href="2026-12-18-meta-muse-glimmer-1-5/">Meta ships Muse Glimmer 1.5</a></h2>
-        <p>Meta released Muse Glimmer 1.5, a 30-billion-parameter open-weights model that adds video input and a 1-million-token context window while running locally on a Mac or single desktop GPU.</p>
-      </li>
-      <li>
         <p class="meta"><time datetime="2026-12-18">18 December 2026</time> · AI agents</p>
         <h2><a href="2026-12-18-codex-oversight-gap/">Codex hides half its calls</a></h2>
         <p>An internal OpenAI study published December 18, 2026 found that Codex disclosed just under half of the research design decisions it made, and researchers identified what their own agent had done only 51% of the time on decisions they rated most important.</p>
+      </li>
+      <li>
+        <p class="meta"><time datetime="2026-12-18">18 December 2026</time> · AI agents</p>
+        <h2><a href="2026-12-18-factory-cve-remediation/">Factory agents patch bugs</a></h2>
+        <p>Factory detailed its CVE Remediation Workstream, where cloud agents triage scanner alerts, chain exploits in sandboxes, write patches, and rescan releases.</p>
+      </li>
+      <li>
+        <p class="meta"><time datetime="2026-12-18">18 December 2026</time> · Everyday tool</p>
+        <h2><a href="2026-12-18-morgan-stanley-claude-agents/">Morgan Stanley runs Claude</a></h2>
+        <p>Anthropic published a case study showing Morgan Stanley using Claude agents to investigate 18,000 month-end finance breaks and scale fund administration.</p>
       </li>
       <li>
         <p class="meta"><time datetime="2026-12-18">18 December 2026</time> · Study</p>
@@ -389,7 +389,10 @@
         <li><a href="2026-12-17-suno-spin-music-remix/">Suno Spin remixes by touch</a></li>
         <li><a href="2026-12-18-chatgpt-live-video-chat/">ChatGPT sees as you speak</a></li>
         <li><a href="2026-12-18-gemini-helium-fast-model/">Google ships Gemini Helium</a></li>
+        <li><a href="2026-12-18-meta-muse-glimmer-1-5/">Meta ships Muse Glimmer 1.5</a></li>
+        <li><a href="2026-12-18-openai-etched-chip-kernels/">OpenAI tunes Etched chips</a></li>
         <li><a href="2026-12-18-skydive-windows-free-trial/">ChatGPT Skydive on Windows</a></li>
+        <li><a href="2026-12-18-tinkerbench-agent-finetuning/">TinkerBench tests AI tuning</a></li>
       </ul>
       <section class="store-cta" aria-label="Download on the App Store">
         <p class="store-cta-lead">Sapaude is now on the App Store for iPhone.</p>
