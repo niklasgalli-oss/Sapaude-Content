@@ -77,6 +77,28 @@
     }
   },
   {
+    "id": "pulse-2026-12-18-anthropic-blocks-llm-research",
+    "date": "2026-12-18T12:00:00.000Z",
+    "tag": "Tools",
+    "headline": "Claude blocks LLM training",
+    "hook": "Anthropic's next Claude Opus model will block LLM pretraining research and fall back to an earlier model.",
+    "de": {
+      "headline": "Claude blockt LLM-Training",
+      "hook": "Anthropics nächstes Claude-Opus-Modell blockiert Forschung zum LLM-Pretraining und fällt auf ein älteres Modell zurück."
+    }
+  },
+  {
+    "id": "pulse-2026-12-18-chatgpt-intelligent-ui",
+    "date": "2026-12-18T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "ChatGPT builds live UIs",
+    "hook": "OpenAI detailed Intelligent UI, the response stack that lets ChatGPT stream custom interactive interfaces instead of plain text.",
+    "de": {
+      "headline": "ChatGPT baut eigene UIs",
+      "hook": "OpenAI erklärt mit Intelligent UI, wie ChatGPT statt bloßem Text live maßgeschneiderte Oberflächen direkt in den Chat streamt."
+    }
+  },
+  {
     "id": "pulse-2026-12-18-chatgpt-live-video-chat",
     "date": "2026-12-18T12:00:00.000Z",
     "tag": "Tools",
@@ -85,6 +107,17 @@
     "de": {
       "headline": "ChatGPT sieht live mit",
       "hook": "Mit GPT-Live-1.2 führt OpenAI natives Full-Duplex-Video ein: ChatGPT kann gleichzeitig zuhören, sprechen und per Kamera oder Bildschirmfreigabe zusehen."
+    }
+  },
+  {
+    "id": "pulse-2026-12-18-nvidia-cascade-3-coding",
+    "date": "2026-12-18T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "NVIDIA ships 30B code model",
+    "hook": "NVIDIA published Nemotron-Labs Cascade-3, an open-weight 30B MoE model with 3B active parameters built for coding agents.",
+    "de": {
+      "headline": "NVIDIA zeigt 30B-Code-LLM",
+      "hook": "NVIDIA veröffentlicht mit Nemotron-Labs Cascade-3 ein offenes 30B-MoE-Modell mit 3 Milliarden aktiven Parametern für Coding-Agents."
     }
   },
   {
