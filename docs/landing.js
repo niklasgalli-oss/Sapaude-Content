@@ -219,6 +219,7 @@ async function loadBriefing() {
   if (!list) return;
   const locale = root.dataset.locale === "de" ? "de" : "en";
   await freshenSampleDate(root, locale);
+  root.setAttribute("aria-busy", "true");
   try {
     const response = await fetch(SAPAUDE_BRIEFING_URL, {
       credentials: "omit",
@@ -243,6 +244,8 @@ async function loadBriefing() {
     root.dataset.briefingState = "live";
   } catch {
     /* Static fallback stays. */
+  } finally {
+    root.removeAttribute("aria-busy");
   }
 }
 

@@ -120,7 +120,7 @@ test("homepage FAQ schema matches the visible questions", () => {
     assert.equal(logo.height, 512);
   }
   assert.match(read("docs/index.html"), /Es gibt nicht die eine App für alle\./);
-  assert.match(read("docs/index.html"), /<title>Sapaude — KI lernen wie eine Sprache, ab 5 Minuten am Tag<\/title>/);
+  assert.match(read("docs/index.html"), /<title>Sapaude \| KI lernen wie eine Sprache, ab 5 Minuten am Tag<\/title>/);
   assert.equal(meta(read("docs/index.html"), "description").length, 137);
   assert.equal(meta(read("docs/en/index.html"), "description").length, 126);
 });

@@ -428,9 +428,11 @@ function pageShell({ file, locale, title, description, canonical, deUrl, enUrl, 
   <meta name="theme-color" content="#F3EEE4" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#101614" media="(prefers-color-scheme: dark)">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" href="${asset("favicon.ico")}" sizes="any">
   <link rel="icon" href="${asset("favicon.svg")}" type="image/svg+xml">
   <link rel="icon" href="${asset("favicon-32.png")}" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="${asset("apple-touch-icon.png")}">
+  <link rel="manifest" href="${asset("site.webmanifest")}">
   <link rel="preload" href="${asset("assets/fraunces-latin-500.woff2")}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="${asset("assets/source-sans-3-latin-400.woff2")}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${asset("styles.css")}">

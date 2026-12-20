@@ -198,6 +198,9 @@ test("landing assets stay self-hosted and flat-colored", () => {
   assert.equal(existsSync(join(root, "docs/og.png")), true);
   assert.equal(existsSync(join(root, "docs/og-de.png")), true);
   assert.equal(existsSync(join(root, "docs/favicon.svg")), true);
+  assert.equal(existsSync(join(root, "docs/favicon.ico")), true);
+  assert.equal(existsSync(join(root, "docs/site.webmanifest")), true);
+  assert.match(read("docs/index.html"), /rel="manifest" href="site\.webmanifest"/);
   assert.equal(existsSync(join(root, "docs/robots.txt")), true);
   assert.equal(existsSync(join(root, "docs/sitemap.xml")), true);
   const robots = read("docs/robots.txt");
@@ -368,7 +371,7 @@ test("story row, path, briefing fallback, and teams copy stay in sync", () => {
   assert.doesNotMatch(stakes(en), /Duolingo/);
   assert.doesNotMatch(de, /müssen Unternehmen, die KI einsetzen, ihre Mitarbeitenden schulen/);
   assert.doesNotMatch(en, /have to train their staff/);
-  assert.match(de, /Das Monatsabo hat keine Testphase/);
+  assert.match(de, /Das Monatsabo hat keine Probezeit/);
   assert.match(en, /The monthly plan has no trial/);
   assert.match(de, /Auf die Warteliste/);
   assert.match(en, /Join the waitlist/);
@@ -448,10 +451,10 @@ test("sapaude wordmark, claims, and app mismatches", () => {
   assert.match(de, /aria-label="EN, English">EN</);
   assert.match(en, /aria-label="DE, Deutsch">DE</);
   assert.match(de, /Tägliches KI-Briefing/);
-  assert.match(de, /Basics 1 &amp; 2 gratis/);
+  assert.match(de, /Basics 1 &amp; 2 inklusive/);
   assert.doesNotMatch(de, /auch zum Hören/);
   assert.doesNotMatch(en, /listening included/);
-  assert.match(en, /Basics 1 &amp; 2 free/);
+  assert.match(en, /Basics 1 &amp; 2 included/);
   const withoutNews = (html) => html.replace(/<a href="(?:\.\.\/)?briefing\/[^"]+">[^<]+<\/a>/g, "");
   assert.doesNotMatch(withoutNews(de), /Copilot|Lernpfad|Arbeit 01/);
   assert.doesNotMatch(withoutNews(en), /Copilot|Learning path|Work 01/);
