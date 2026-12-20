@@ -11,6 +11,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-19-higgsfield-anime-studio",
+    "date": "2026-12-19T02:38:00.000Z",
+    "tag": "Tools",
+    "headline": "Higgsfield launches Anime",
+    "hook": "Higgsfield launched Anime Studio on December 19, 2026, turning scripts, manga, or short prompts into 1080p anime scenes up to 45 seconds long.",
+    "de": {
+      "headline": "Higgsfield startet Anime",
+      "hook": "Higgsfield hat am 19. Dezember 2026 Anime Studio gestartet: Das Tool macht aus Skripten, Manga oder kurzen Prompts Anime-Szenen bis 45 Sekunden in 1080p."
+    }
+  },
+  {
     "id": "pulse-2026-12-18-tinkerbench-agent-finetuning",
     "date": "2026-12-18T22:32:38.000Z",
     "tag": "Benchmarks",
@@ -110,6 +121,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-18-intelligence-index-v5-1",
+    "date": "2026-12-18T12:00:00.000Z",
+    "tag": "Benchmarks",
+    "headline": "Physics tasks cut AI scores",
+    "hook": "Artificial Analysis released Intelligence Index v5.1 on December 18, 2026, pulling average model scores down about 3 points while keeping the top three in order.",
+    "de": {
+      "headline": "Physiktests drücken Scores",
+      "hook": "Artificial Analysis hat am 18. Dezember 2026 den Intelligence Index v5.1 veröffentlicht: Im Schnitt sinken die Modellwerte um rund 3 Punkte, die Spitze bleibt stabil."
+    }
+  },
+  {
     "id": "pulse-2026-12-18-nvidia-cascade-3-coding",
     "date": "2026-12-18T12:00:00.000Z",
     "tag": "Model Release",
@@ -118,6 +140,17 @@
     "de": {
       "headline": "NVIDIA zeigt 30B-Code-LLM",
       "hook": "NVIDIA veröffentlicht mit Nemotron-Labs Cascade-3 ein offenes 30B-MoE-Modell mit 3 Milliarden aktiven Parametern für Coding-Agents."
+    }
+  },
+  {
+    "id": "pulse-2026-12-18-deepseek-3fs-kvcache",
+    "date": "2026-12-18T07:26:55.000Z",
+    "tag": "Framework",
+    "headline": "DeepSeek 3FS scales KVCache",
+    "hook": "DeepSeek published the MIT-licensed vnext branch of its 3FS file system on December 18, 2026, detailing a 300-node SSD cluster storing ~100 PiB of KVCache.",
+    "de": {
+      "headline": "DeepSeek 3FS skaliert Cache",
+      "hook": "DeepSeek hat am 18. Dezember 2026 den MIT-lizenzierten vnext-Zweig seines Dateisystems 3FS veröffentlicht — samt Daten zu 100 PiB KVCache auf SSDs."
     }
   },
   {
