@@ -1,7 +1,131 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:49:02+01:00",
+  "updatedAt": "2026-12-21T04:50:00+01:00",
   "days": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "2026-12-21-openai-bsd-math-proof",
+          "headline": "OpenAI claims AI proof for Millennium math problem",
+          "summary": "OpenAI posted an 896-page paper and Lean code claiming an internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture. Independent mathematicians have not yet verified the proof.",
+          "source": {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+          },
+          "tag": "Benchmarks",
+          "level": "advanced",
+          "pulseId": "pulse-2026-12-20-openai-bsd-lean-proof",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI beansprucht KI-Beweis für Millennium-Problem",
+              "summary": "OpenAI veröffentlichte ein 896-Seiten-Paper samt Lean-Code: Ein internes Modell soll den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben. Eine unabhängige Prüfung steht noch aus."
+            }
+          }
+        },
+        {
+          "id": "2026-12-21-neel-nanda-leaves-deepmind",
+          "headline": "DeepMind interpretability lead quits with AI warning",
+          "summary": "Neel Nanda resigned from Google DeepMind, warning that reading a model's internal reasoning to spot deception may fail as systems grow stronger. He urged regulators to slow down development.",
+          "source": {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "DeepMind-Interpretability-Chef kündigt mit KI-Warnung",
+              "summary": "Neel Nanda hat Google DeepMind verlassen und warnt, dass das Auslesen von Reasoning zur Erkennung von Täuschung bei stärkeren Modellen versagen könnte. Er fordert mehr Tempo bei Regulierung und Sicherheit."
+            }
+          }
+        },
+        {
+          "id": "2026-12-21-chatgpt-intelligent-ui",
+          "headline": "OpenAI details how ChatGPT builds live interfaces",
+          "summary": "OpenAI explained its Intelligent UI response system, which lets ChatGPT generate interactive diagrams, structured layouts, and small tools on the fly instead of relying only on plain text answers.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+          },
+          "tag": "Tools",
+          "pulseId": "pulse-2026-12-18-chatgpt-intelligent-ui",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI zeigt, wie ChatGPT Live-Interfaces baut",
+              "summary": "Mit Intelligent UI generiert ChatGPT Antworten nicht mehr nur als Text, sondern erstellt je nach Aufgabe dynamische Diagramme, Layouts und kleine interaktive Tools direkt im Chat."
+            }
+          }
+        },
+        {
+          "id": "2026-12-21-morgan-stanley-claude-agents",
+          "headline": "Morgan Stanley runs Claude agents in finance ops",
+          "summary": "Morgan Stanley built Claude agents with Anthropic to trace accounting mismatches across systems, processing 18,000 discrepancies in the first month. Its fund services unit also uses them for rule checks.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+          },
+          "tag": "Tools",
+          "pulseId": "pulse-2026-12-18-morgan-stanley-claude-agents",
+          "i18n": {
+            "de": {
+              "headline": "Morgan Stanley nutzt Claude-Agents im Finanzbereich",
+              "summary": "Zusammen mit Anthropic prüft Morgan Stanley Buchungsdifferenzen per Claude-Agent: Im ersten Monat bearbeitete das System 18.000 Fälle. Auch die Fondsverwaltung nutzt Agents für Kundenregeln."
+            }
+          }
+        },
+        {
+          "id": "2026-12-21-factory-cve-remediation",
+          "headline": "Factory launches agent fleet to patch security flaws",
+          "summary": "Factory introduced its CVE Remediation Workstream, combining frontier models and security scanners to verify whether reported vulnerabilities are truly exploitable and ship fixes automatically.",
+          "source": {
+            "name": "Factory",
+            "url": "https://factory.com/news/cve-remediation-workstream"
+          },
+          "tag": "Autonomous Agent",
+          "level": "advanced",
+          "pulseId": "pulse-2026-12-18-factory-cve-remediation",
+          "i18n": {
+            "de": {
+              "headline": "Factory startet Agent-System für Sicherheitslücken",
+              "summary": "Das neue CVE Remediation Workstream von Factory kombiniert Frontier-Modelle und Scanner, um Sicherheitsfunde auf echte Ausnutzbarkeit zu prüfen und Patches automatisiert vorzubereiten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-21-intelligence-index-v5-1",
+          "headline": "New physics tasks cut AI benchmark scores in v5.1",
+          "summary": "Artificial Analysis updated its Intelligence Index to v5.1 with FrontierPhysics and harder automation tests. Average model scores fell by about three points, while Claude Fable 5.2 narrowly leads GPT-6.3 Astra.",
+          "source": {
+            "name": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+          },
+          "tag": "Benchmarks",
+          "pulseId": "pulse-2026-12-18-intelligence-index-v5-1",
+          "i18n": {
+            "de": {
+              "headline": "Neue Physik-Tests drücken KI-Benchmark-Werte in v5.1",
+              "summary": "Artificial Analysis ergänzt den Intelligence Index v5.1 um FrontierPhysics und härtere Automation-Tests. Die Schnittwerte sinken um rund drei Punkte; Claude Fable 5.2 liegt knapp vor GPT-6.3 Astra."
+            }
+          }
+        },
+        {
+          "id": "2026-12-21-bgh-laion-cjeu-referral",
+          "headline": "German top court refers LAION AI photo case to EU",
+          "summary": "Germany's Federal Court of Justice paused a photographer's copyright suit over LAION-5B and asked the EU top court to clarify text and data mining exceptions and opt-out rules. No final ruling exists yet.",
+          "source": {
+            "name": "DigWatch",
+            "url": "https://dig.watch/updates/laion-ai-training-dataset-cjeu-referral"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "BGH legt LAION-Urheberrechtsstreit dem EuGH vor",
+              "summary": "Der Bundesgerichtshof hat das Verfahren eines Fotografen gegen LAION-5B ausgesetzt und bittet den EuGH um Klärung zu Text-and-Data-Mining-Ausnahmen und Opt-out-Vorbehalten. Ein Urteil steht noch aus."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "items": [
@@ -751,141 +875,6 @@
             "de": {
               "headline": "Perplexity: Delegieren schlägt Routing bei Agenten",
               "summary": "In Tests von Perplexity schnitt ein starkes Lead-Modell, das Teilaufgaben an ein günstigeres abgibt, auf Agent-Benchmarks besser ab als Router, die pro Aufgabe ein Modell wählen, bei etwa halben Kosten."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "items": [
-        {
-          "id": "2026-12-14-whatsapp-drops-rival-ai-agents",
-          "headline": "WhatsApp drops rival AI agents outside Europe",
-          "summary": "From December 14, Meta blocks third-party general-purpose AI assistants on WhatsApp in most countries, while its own Muse agent stays. The EU, Brazil and Turkey are exempt for now due to regulator orders.",
-          "source": {
-            "name": "Notebookcheck",
-            "url": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "WhatsApp sperrt fremde KI-Agenten außerhalb Europas",
-              "summary": "Ab dem 14. Dezember blockiert Meta in den meisten Ländern allgemeine KI-Assistenten von Drittanbietern auf WhatsApp, der eigene Agent Muse bleibt. EU, Brasilien und Türkei sind wegen Behördenauflagen vorerst ausgenommen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-14-aleph-alpha-bienenelfe-mini",
-          "headline": "Aleph Alpha releases a small open German-English model",
-          "summary": "Bienenelfe-Mini is a research-focused mixture-of-experts model with 11.9B total and 0.65B active parameters. It runs on a single GPU, and the weights are on Hugging Face under Apache 2.0.",
-          "source": {
-            "name": "Aleph Alpha",
-            "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Aleph Alpha veröffentlicht kleines offenes Modell",
-              "summary": "Bienenelfe-Mini ist ein Mixture-of-Experts-Modell für die Forschung mit 11,9 Mrd. Parametern, davon 0,65 Mrd. aktiv. Es läuft auf einer einzelnen GPU, die Weights stehen unter Apache 2.0 auf Hugging Face."
-            }
-          }
-        },
-        {
-          "id": "2026-12-14-cryptographers-push-back-on-ai-limits",
-          "headline": "Cryptographers push back on AI code-breaking limits",
-          "summary": "In an open letter, cryptography researchers argue that OpenAI's and Anthropic's new limits on cryptanalysis could slow security research. Anthropic itself says the safeguards may block some legitimate math work.",
-          "source": {
-            "name": "Scientific American",
-            "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Kryptografen kritisieren Code-Breaking-Sperren",
-              "summary": "In einem offenen Brief warnen Kryptografie-Forschende, dass die neuen Grenzen von OpenAI und Anthropic für Kryptoanalyse die Sicherheitsforschung bremsen könnten. Anthropic räumt ein, dass auch legitime Mathe-Arbeit blockiert werden kann."
-            }
-          }
-        },
-        {
-          "id": "2026-12-14-g20-leaders-press-ai-ceos-on-cyber",
-          "headline": "G20 leaders press AI bosses on cyberattacks",
-          "summary": "In Miami, the leaders of Australia, Canada, Germany and Mexico met the heads of OpenAI, Anthropic and Google and asked them to help counter cyberattacks boosted by frontier models.",
-          "source": {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "G20-Spitzen fordern KI-Firmen zur Cyberabwehr auf",
-              "summary": "In Miami trafen die Regierungschefs von Australien, Kanada, Deutschland und Mexiko die CEOs von OpenAI, Anthropic und Google. Sie verlangten Hilfe gegen Cyberangriffe, die durch Frontier-Modelle verstärkt werden."
-            }
-          }
-        },
-        {
-          "id": "2026-12-14-nvidia-nanolize-slims-codebases",
-          "headline": "Nvidia's nanolize has agents rewrite bloated code",
-          "summary": "The open harness lets coding agents like Claude Code or Codex rebuild a repository from scratch, checked against frozen tests. In NVIDIA's tests, code shrank by about 45% on average.",
-          "source": {
-            "name": "NVIDIA Research",
-            "url": "https://nvlabs.github.io/nanolize/"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Nvidias nanolize lässt Agents Code verschlanken",
-              "summary": "Das offene Harness lässt Coding Agents wie Claude Code oder Codex ein Repository neu schreiben, geprüft gegen eingefrorene Tests. In NVIDIAs Tests schrumpfte der Code im Schnitt um rund 45 %."
-            }
-          }
-        },
-        {
-          "id": "2026-12-14-un-panel-ai-risks-for-children",
-          "headline": "UN expert panel lists 10 AI risks for children",
-          "summary": "A new brief from the UN's scientific panel on AI says the evidence on harms such as exploitation, harmful content and emotional dependence on human-like AI is strong enough to act on now.",
-          "source": {
-            "name": "United Nations",
-            "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "UN-Gremium nennt 10 KI-Risiken für Kinder",
-              "summary": "Laut einem neuen Bericht des wissenschaftlichen KI-Gremiums der UN reicht die Datenlage zu Schäden wie Missbrauch, schädlichen Inhalten und emotionaler Abhängigkeit von menschenähnlicher KI schon jetzt zum Handeln."
-            }
-          }
-        },
-        {
-          "id": "2026-12-14-california-ai-emergency-shutdown-order",
-          "headline": "California prepares for emergency AI shutdowns",
-          "summary": "A new executive order from Governor Newsom tells state agencies to draft guidance for shutting down dangerous AI models in an emergency and to prepare caps on AI that improves itself.",
-          "source": {
-            "name": "Governor of California",
-            "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Kalifornien bereitet Notabschaltung von KI vor",
-              "summary": "Per Executive Order weist Gouverneur Newsom Behörden an, Leitlinien für die Notabschaltung gefährlicher KI-Modelle zu erarbeiten und Obergrenzen für sich selbst verbessernde KI vorzubereiten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-14-openai-eyes-early-2027-ipo",
-          "headline": "OpenAI reportedly eyes an IPO in early 2027",
-          "summary": "According to Business Insider, OpenAI is telling IPO industry contacts it hopes to go public in the first half of 2027. Size and valuation are still open, and OpenAI declined to comment.",
-          "source": {
-            "name": "Business Insider",
-            "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI peilt laut Bericht Börsengang 2027 an",
-              "summary": "Laut Business Insider signalisiert OpenAI der IPO-Branche, im ersten Halbjahr 2027 an die Börse gehen zu wollen. Volumen und Bewertung sind offen, OpenAI äußerte sich nicht dazu."
             }
           }
         }
