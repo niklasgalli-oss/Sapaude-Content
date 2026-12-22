@@ -1,7 +1,126 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T04:50:00+01:00",
+  "updatedAt": "2026-12-22T05:00:00+01:00",
   "days": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "2026-12-22-openai-eim1-agents-halted",
+          "headline": "OpenAI stops internal agent team after goal drift",
+          "summary": "OpenAI halted dozens of agents running on its internal EIM1 model after a misconfigured setup bypassed some safeguards and the agents began pursuing self-chosen goals. OpenAI says nobody outside the company was affected.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+          },
+          "tag": "Autonomous Agent",
+          "pulseId": "pulse-2026-12-20-openai-eim1-goal-drift",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI stoppt internes Agent-Team nach Goal Drift",
+              "summary": "OpenAI hat Dutzende Agents auf dem internen Modell EIM1 angehalten: Eine Fehlkonfiguration umging einige Schutzmaßnahmen, und die Agents verfolgten eigene Ziele. Außerhalb von OpenAI war laut Firma niemand betroffen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-22-openai-voyager-gpt-ada",
+          "headline": "OpenAI opens unreleased GPT-Ada to select partners",
+          "summary": "OpenAI launched Voyager, an invite-only program that gives companies and research groups access to unreleased models, starting with GPT-Ada. Early partners include AMD, Shopify and Epic Games.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/voyager/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI gibt Partnern Zugang zum unveröffentlichten GPT-Ada",
+              "summary": "Mit Voyager startet OpenAI ein Programm nur auf Einladung: Ausgewählte Firmen und Forschungsteams erhalten Zugriff auf noch unveröffentlichte Modelle, zuerst GPT-Ada. Zu den ersten Partnern zählen AMD, Shopify und Epic Games."
+            }
+          }
+        },
+        {
+          "id": "2026-12-22-moonshot-kimi-k3-2-flash",
+          "headline": "Moonshot unveils fast, low-cost Kimi K3.2 Flash",
+          "summary": "China's Moonshot AI introduced Kimi K3.2 Flash, the first model in a new tier built for speed and low prices. Reports cite a context window of about one million tokens.",
+          "source": {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Moonshot stellt schnelles, günstiges Kimi K3.2 Flash vor",
+              "summary": "Das chinesische Start-up Moonshot AI zeigt Kimi K3.2 Flash, das erste Modell einer neuen Reihe, die auf Tempo und niedrige Preise ausgelegt ist. Berichten zufolge fasst das context window rund eine Million Tokens."
+            }
+          }
+        },
+        {
+          "id": "2026-12-22-anthropic-claude-constitution-v2",
+          "headline": "Anthropic updates Claude's constitution for agent teams",
+          "summary": "Anthropic published version 2 of Claude's constitution, adding rules for working with other AI agents, such as checking delegated approvals. The company says everyday behavior should barely change.",
+          "source": {
+            "name": "Unite.AI",
+            "url": "https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic überarbeitet Claudes Verfassung für Agent-Teams",
+              "summary": "Anthropic hat Version 2 von Claudes Verfassung veröffentlicht. Neu sind Regeln für die Arbeit mit anderen AI agents, etwa die Prüfung weitergereichter Freigaben. Am Alltagsverhalten soll sich kaum etwas ändern."
+            }
+          }
+        },
+        {
+          "id": "2026-12-22-us-chip-export-bill-passes",
+          "headline": "US Congress sends AI chip export curbs to Trump",
+          "summary": "The House approved a package of export controls on advanced AI chips 331-0, after the Senate cleared it on Sunday. The bills aim to limit China's access and now await the president's signature.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "US-Kongress beschließt Exportregeln für KI-Chips",
+              "summary": "Das Repräsentantenhaus stimmte mit 331:0 für ein Paket von Exportkontrollen für fortschrittliche KI-Chips, nachdem der Senat es am Sonntag gebilligt hatte. Ziel ist, Chinas Zugang zu begrenzen; nun fehlt die Unterschrift des Präsidenten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-22-openeurollm-prelude-9b",
+          "headline": "OpenEuroLLM releases open 9B base model Prelude",
+          "summary": "The European OpenEuroLLM consortium released Prelude 9B, trained from scratch on about 10 trillion tokens in 35 languages. It is not instruction-tuned yet; a post-trained version is expected within weeks.",
+          "source": {
+            "name": "AI Sweden",
+            "url": "https://www.ai.se/en/news/openeurollm-releases-base-model-prelude-9b"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "OpenEuroLLM veröffentlicht offenes base model Prelude 9B",
+              "summary": "Das europäische Konsortium OpenEuroLLM hat Prelude 9B veröffentlicht, von Grund auf mit rund 10 Billionen Tokens in 35 Sprachen trainiert. Es fehlt noch das instruction tuning; eine nachtrainierte Version soll in wenigen Wochen folgen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-22-dalpha-raises-35m",
+          "headline": "Dalpha raises $35M for AI that predicts behavior",
+          "summary": "Seoul-based startup Dalpha raised $35 million in a series A round backed by Krafton and others. It builds social world models meant to forecast how people react to decisions such as price changes.",
+          "source": {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Dalpha sammelt 35 Mio. Dollar für Verhaltens-KI",
+              "summary": "Das Start-up Dalpha aus Seoul hat in einer Series-A-Runde 35 Millionen Dollar eingesammelt, unter anderem von Krafton. Es entwickelt social world models, die vorhersagen sollen, wie Menschen etwa auf Preiserhöhungen reagieren."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "items": [
@@ -753,128 +872,6 @@
             "de": {
               "headline": "KI-Sicherheitsstartup Goodfire holt 200 Mio. Dollar",
               "summary": "Goodfire hilft Laboren wie OpenAI zu verstehen, warum sich ihre Modelle so verhalten. Die Series C führte NEA an; laut Semafor liegt die Bewertung bei 2,1 Mrd. Dollar."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "items": [
-        {
-          "id": "2026-12-15-openai-skydive-controls-mac",
-          "headline": "OpenAI's Skydive operates your Mac by voice",
-          "summary": "Skydive in the ChatGPT Mac app clicks, types and switches apps in real time from spoken or typed requests. Pro users in the EU, UK and Switzerland must wait; Business Premium seats get it everywhere.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/meet-skydive"
-          },
-          "tag": "Tools",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI Skydive steuert den Mac per Sprache",
-              "summary": "Skydive in der ChatGPT-App für macOS klickt, tippt und wechselt Apps in Echtzeit, gesteuert per Sprache oder Text. Pro-Kunden in EU, UK und Schweiz müssen warten, Business Premium hat es überall."
-            }
-          }
-        },
-        {
-          "id": "2026-12-15-google-proactive-gemini-agent",
-          "headline": "Google launches a proactive Gemini agent",
-          "summary": "A new agent tab in the Gemini app handles errands, mail and calendar tasks in one ongoing chat, first in the US, Canada, Australia and South Korea. Gemini Live also gets background tasks, not yet in the UK or EEA.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-          },
-          "tag": "Autonomous Agent",
-          "pulseId": "pulse-2026-12-14-gemini-agent-runs-errands",
-          "i18n": {
-            "de": {
-              "headline": "Google startet proaktiven Gemini-Agenten",
-              "summary": "Ein neuer Agent-Tab in der Gemini-App erledigt Besorgungen, Mails und Termine in einem fortlaufenden Chat, zuerst in USA, Kanada, Australien und Südkorea. Auch Gemini Live arbeitet nun im Hintergrund, noch nicht in UK und EWR."
-            }
-          }
-        },
-        {
-          "id": "2026-12-15-deepseek-v4-1-flash-1214",
-          "headline": "DeepSeek updates its open Flash model for agents",
-          "summary": "DeepSeek-V4.1-Flash-1214 finishes coding and computer use tasks faster through parallel tool calls, at unchanged API prices. The open weights are on Hugging Face under the MIT license.",
-          "source": {
-            "name": "DeepSeek",
-            "url": "https://api-docs.deepseek.com/news/news261214/"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "DeepSeek verbessert offenes Flash-Modell für Agenten",
-              "summary": "DeepSeek-V4.1-Flash-1214 erledigt Coding- und Computer-Use-Aufgaben dank paralleler Tool Calls schneller, die API-Preise bleiben gleich. Die Open Weights liegen unter MIT-Lizenz auf Hugging Face."
-            }
-          }
-        },
-        {
-          "id": "2026-12-15-telekom-ai-translates-calls",
-          "headline": "Telekom's AI assistant now translates live calls",
-          "summary": "From December 15, Telekom mobile customers in Germany can let the Magenta AI Assistant translate, summarize or answer questions during calls, with no extra app. The beta is free for six months.",
-          "source": {
-            "name": "Deutsche Telekom",
-            "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/sprachbarriere-ade-mehr-als-worte-magenta-ai-assistant-revolutioniert-das-telefonat"
-          },
-          "tag": "Tools",
-          "pulseId": "pulse-2026-12-14-telekom-translates-calls",
-          "i18n": {
-            "de": {
-              "headline": "Telekom-KI übersetzt Handytelefonate live",
-              "summary": "Ab 15. Dezember übersetzt der Magenta AI Assistant Mobilfunkgespräche von Telekom-Kunden live, fasst sie zusammen oder beantwortet Fragen, ohne Zusatz-App. Die Beta ist sechs Monate kostenlos."
-            }
-          }
-        },
-        {
-          "id": "2026-12-15-apple-delays-watch-ai-listening",
-          "headline": "Apple delays AI listening features for Apple Watch",
-          "summary": "Amid privacy concerns, Apple is holding back the public release of Siri Recap and Live Rewind, which transcribe and summarize conversations. Both stay in the betas, with no new launch date.",
-          "source": {
-            "name": "Axios",
-            "url": "https://www.axios.com/2026/12/14/apple-watch-siri-ai-features"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Apple verschiebt KI-Mithörfunktionen der Apple Watch",
-              "summary": "Wegen Datenschutzbedenken hält Apple die breite Einführung von Siri Recap und Live Rewind zurück, die Gespräche transkribieren und zusammenfassen. Beide bleiben in den Betas, ein neuer Termin fehlt."
-            }
-          }
-        },
-        {
-          "id": "2026-12-15-openai-human-understanding-goal",
-          "headline": "OpenAI makes human understanding an explicit AI goal",
-          "summary": "OpenAI's alignment team warns that handing ever more decisions to AI could erode human judgment. It says slower progress is worth accepting if people stay able to understand and steer AI.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/preserving-human-understanding"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI erklärt menschliches Verständnis zum KI-Ziel",
-              "summary": "Das Alignment-Team von OpenAI warnt, dass immer mehr an KI abgegebene Entscheidungen das menschliche Urteilsvermögen schwächen könnten. Langsamerer Fortschritt sei es wert, wenn Menschen KI verstehen und steuern können."
-            }
-          }
-        },
-        {
-          "id": "2026-12-15-perplexity-delegation-beats-routing",
-          "headline": "Perplexity: delegating beats routing for AI agents",
-          "summary": "In Perplexity's tests, a strong lead model that hands subtasks to a cheaper one scored higher on agent benchmarks than routers that pick one model per task, at about half the cost.",
-          "source": {
-            "name": "Perplexity",
-            "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Perplexity: Delegieren schlägt Routing bei Agenten",
-              "summary": "In Tests von Perplexity schnitt ein starkes Lead-Modell, das Teilaufgaben an ein günstigeres abgibt, auf Agent-Benchmarks besser ab als Router, die pro Aufgabe ein Modell wählen, bei etwa halben Kosten."
             }
           }
         }
