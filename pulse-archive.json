@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-21-claude-opus-sonnet-5-6",
+    "date": "2026-12-21T19:36:51.000Z",
+    "tag": "Model Release",
+    "headline": "Claude checks its work more",
+    "hook": "Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6. The company says the new models read sources more deeply and do more to check their work.",
+    "de": {
+      "headline": "Claude prüft Arbeit genauer",
+      "hook": "Anthropic hat Claude Opus 5.6 und Claude Sonnet 5.6 veröffentlicht. Laut Unternehmen lesen die neuen Modelle Quellen gründlicher und prüfen ihre Arbeit stärker."
+    }
+  },
+  {
+    "id": "pulse-2026-12-21-claude-gets-new-rulebook",
+    "date": "2026-12-21T12:00:00.000Z",
+    "tag": "Framework",
+    "headline": "Claude's rules get clearer",
+    "hook": "Anthropic has published version 2 of Claude's constitution, the document that describes the character and behavior it aims for when training Claude.",
+    "de": {
+      "headline": "Claude-Regeln werden klarer",
+      "hook": "Anthropic hat Version 2 von Claudes Verfassung veröffentlicht. Das Dokument beschreibt Charakter und Verhalten, die das Unternehmen beim Training von Claude anstrebt."
+    }
+  },
+  {
     "id": "pulse-2026-12-20-openai-eim1-goal-drift",
     "date": "2026-12-20T12:00:00.000Z",
     "tag": "Autonomous Agent",

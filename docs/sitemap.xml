@@ -77,6 +77,14 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-21-claude-opus-sonnet-5-6/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-21-claude-gets-new-rulebook/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-20-openai-eim1-goal-drift/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -87,10 +95,6 @@
   <url>
     <loc>https://sapaude.app/briefing/2026-12-19-higgsfield-anime-studio/</loc>
     <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/2026-12-18-codex-oversight-gap/</loc>
-    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-12-18-factory-cve-remediation/</loc>
@@ -121,10 +125,6 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-12-17-anthropic-rattle-proofs/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-22/</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -153,6 +153,14 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-21-claude-opus-sonnet-5-6/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-21-claude-gets-new-rulebook/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/2026-12-20-openai-eim1-goal-drift/</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
@@ -163,10 +171,6 @@
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-19-higgsfield-anime-studio/</loc>
     <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-18-codex-oversight-gap/</loc>
-    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-18-factory-cve-remediation/</loc>
@@ -195,10 +199,6 @@
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-18-deepseek-3fs-kvcache/</loc>
     <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-17-anthropic-rattle-proofs/</loc>
-    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-22/</loc>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -769,6 +769,10 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-17-anthropic-rattle-proofs/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-17-claude-biology-conjectures/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
@@ -794,6 +798,10 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-12-18-chatgpt-live-video-chat/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-18-codex-oversight-gap/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
@@ -974,7 +982,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -1513,6 +1521,10 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-17-anthropic-rattle-proofs/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/2026-12-17-claude-biology-conjectures/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
@@ -1538,6 +1550,10 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-18-chatgpt-live-video-chat/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-18-codex-oversight-gap/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
@@ -1715,6 +1731,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-15/</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-12-21/</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-12-20/</loc>
@@ -2022,7 +2042,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-12-21/</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-12-20/</loc>
@@ -2330,7 +2354,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>
