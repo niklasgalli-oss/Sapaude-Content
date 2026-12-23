@@ -1,14 +1,13 @@
 /**
  * Sapaude landing config.
  *
- * SAPAUDE_APP_STORE_URL is the only App Store link in this file. The home
+ * SAPAUDE_APP_STORE_URL is the App Store link in this file. The home
  * pages also render Apple's official badge in HTML, so the link works with
  * JavaScript off. English says "Download on the App Store" and "Now on the
  * App Store". German says "Laden im App Store" and "Jetzt im App Store".
- * SAPAUDE_PLAY_STORE_URL stays "" until the public Play listing exists.
- * An empty value leaves the muted line: English "Coming soon to Google Play",
- * German "Demnächst bei Google Play". A https://play.google.com product URL
- * turns that line into a link and uses data-play-label.
+ * SAPAUDE_PLAY_STORE_URL is the public Google Play listing. The home pages
+ * also render that link in HTML, so it works with JavaScript off. English
+ * says "Now on Google Play". German says "Jetzt bei Google Play".
  * Do not set either constant to a placeholder.
  *
  * Apple's badge links to the product page, unmodified, once, at 48px
@@ -17,7 +16,7 @@
  * English on the badge.
  */
 const SAPAUDE_APP_STORE_URL = "https://apps.apple.com/app/sapaude/id6825464359";
-const SAPAUDE_PLAY_STORE_URL = "";
+const SAPAUDE_PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=app.sapaude&hl=de";
 
 const SAPAUDE_BRIEFING_URL = "https://sapaude.app/briefing.json";
 
@@ -77,10 +76,17 @@ function wirePlay() {
   if (!href) return;
   const pending = root.querySelector("[data-store-play]");
   if (!pending) return;
+  const label = pending.dataset.playLabel || pending.textContent;
+  if (pending.tagName === "A") {
+    pending.href = href;
+    pending.textContent = label;
+    pending.classList.add("store-play");
+    return;
+  }
   const link = document.createElement("a");
-  link.className = "store-pending store-play";
+  link.className = "store-play";
   link.href = href;
-  link.textContent = pending.dataset.playLabel || pending.textContent;
+  link.textContent = label;
   pending.replaceWith(link);
 }
 

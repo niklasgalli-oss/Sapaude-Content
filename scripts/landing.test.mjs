@@ -104,11 +104,11 @@ test("apple-app-site-association is not a file", () => {
   assert.deepEqual(hit, []);
 });
 
-test("App Store URL is one empty constant", () => {
+test("App Store and Play Store URLs are one constant each", () => {
   const js = read("docs/landing.js");
   assert.match(js, /const SAPAUDE_APP_STORE_URL = "https:\/\/apps\.apple\.com\/app\/sapaude\/id6825464359";/);
   assert.equal((js.match(/const SAPAUDE_APP_STORE_URL/g) || []).length, 1);
-  assert.match(js, /const SAPAUDE_PLAY_STORE_URL = "";/);
+  assert.match(js, /const SAPAUDE_PLAY_STORE_URL = "https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.sapaude&hl=de";/);
   assert.equal((js.match(/const SAPAUDE_PLAY_STORE_URL/g) || []).length, 1);
   assert.match(js, /const SAPAUDE_BRIEFING_URL = "https:\/\/sapaude\.app\/briefing\.json"/);
   assert.doesNotMatch(js, /AILA_/);
@@ -136,17 +136,21 @@ test("English and German pages carry the landing sections", () => {
   }
   assert.match(en, /Now on the App Store/);
   assert.match(en, /Download on the App Store/);
-  assert.match(en, /Coming soon to Google Play/);
+  assert.match(en, /Now on Google Play/);
   assert.match(en, /apple-itunes-app" content="app-id=6825464359"/);
   assert.match(en, /https:\/\/apps\.apple\.com\/app\/sapaude\/id6825464359/);
+  assert.match(en, /https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.sapaude&amp;hl=de|https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.sapaude&hl=de/);
   assert.match(en, /Learn AI/);
-  assert.match(en, /Android is not available/);
+  assert.match(en, /Android is now available on Google Play/);
+  assert.doesNotMatch(en, /Coming soon to Google Play|Android is not available/);
   assert.match(de, /Jetzt im App Store/);
   assert.match(de, /Laden im App Store/);
-  assert.match(de, /Demnächst bei Google Play/);
+  assert.match(de, /Jetzt bei Google Play/);
   assert.match(de, /apple-itunes-app" content="app-id=6825464359"/);
   assert.match(de, /https:\/\/apps\.apple\.com\/app\/sapaude\/id6825464359/);
-  assert.match(de, /Android ist nicht verfügbar/);
+  assert.match(de, /https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.sapaude&amp;hl=de|https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.sapaude&hl=de/);
+  assert.match(de, /Android ist jetzt bei Google Play verfügbar/);
+  assert.doesNotMatch(de, /Demnächst bei Google Play|Android ist nicht verfügbar/);
   assert.match(de, /KI lernen/);
   assert.match(en, /<html lang="en">/);
   assert.match(de, /<html lang="de">/);
@@ -380,6 +384,8 @@ test("story row, path, briefing fallback, and teams copy stay in sync", () => {
   assert.match(de, /Die Preise siehst du in der App/);
   assert.match(en, /You see the prices in the app/);
   assert.match(de, /Abonnements/);
+  assert.match(de, /store-play" href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.sapaude&amp;hl=de"/);
+  assert.match(en, /store-play" href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.sapaude&amp;hl=de"/);
   assert.match(en, /Subscriptions/);
   assert.match(de, /Deutsch und Englisch/);
   assert.match(en, /German and English/);
@@ -533,7 +539,8 @@ test("legal hygiene, SEO files, and JSON-LD on landing pages", () => {
   assert.match(llms, /Sapaude Premium/);
   assert.match(llms, /not affiliated with Duolingo/);
   assert.match(llms, /Free tier: \[TBD\]/);
-  assert.match(llms, /Android release: \[TBD\]/);
+  assert.match(llms, /https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.sapaude&hl=de/);
+  assert.doesNotMatch(llms, /Android release: \[TBD\]|coming soon to Google Play|Android is not available/);
   assert.doesNotMatch(llms, /Niklas Galli|\bSapi\b|AILA/);
 
   const de = read("docs/index.html");
@@ -567,15 +574,18 @@ test("legal hygiene, SEO files, and JSON-LD on landing pages", () => {
     const listed = (value) => (Array.isArray(value) ? value : [value]);
     const store = "https://apps.apple.com/app/sapaude/id6825464359";
     assert.equal(app.name, "Sapaude");
-    assert.equal(app.operatingSystem, "iOS");
+    const play = "https://play.google.com/store/apps/details?id=app.sapaude&hl=de";
+    assert.equal(app.operatingSystem, "iOS, Android");
     assert.equal(app.url, store);
     assert.equal(app.installUrl, store);
     assert.equal(app.aggregateRating, undefined);
     assert.ok(listed(app.sameAs).includes(store));
+    assert.ok(listed(app.sameAs).includes(play));
     assert.equal(org.name, "Sapaude");
     assert.equal(org.email, "support@sapaude.app");
     assert.ok(listed(org.sameAs).includes("https://www.instagram.com/sapaude.app/"));
     assert.ok(listed(org.sameAs).includes(store));
+    assert.ok(listed(org.sameAs).includes(play));
     const offers = listed(app.offers);
     assert.ok(offers.some((offer) => offer.price === "0" && offer.priceCurrency === "EUR"));
     assert.ok(offers.some((offer) => offer.name === "Sapaude Premium" && offer.price === "7.99" && offer.priceCurrency === "EUR"));
