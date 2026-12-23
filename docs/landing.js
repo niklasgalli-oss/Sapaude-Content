@@ -40,6 +40,7 @@ const TAG_LABEL = {
 };
 
 const JARGON = /open[- ]?weights|benchmarks?|per million|pro Million|\bAPI\b|\$\s?\d|\d\s?\$|parameter|MoE|context window|\binference\b|GPT-\d|\bvon\s+\d{2,}\b|\bof\s+\d{2,}\b|llama|vLLM|Token-Limit|pro Token/i;
+const HOMEPAGE_BLOCKED = /free|gratis|kostenlos/i;
 
 function appStoreProductUrl(value) {
   if (typeof value !== "string") return "";
@@ -148,10 +149,16 @@ function formatDay(iso, locale) {
   }).format(date);
 }
 
+function homepageSafe(text) {
+  return !HOMEPAGE_BLOCKED.test(String(text || ""));
+}
+
 function plainEnough(item, locale) {
   if (textOrEmpty(item && item.level) === "advanced") return false;
   const copy = copyFor(item, locale);
-  return !JARGON.test(`${copy.headline} ${copy.summary}`);
+  const blob = `${copy.headline} ${copy.summary}`;
+  const sourceUrl = textOrEmpty(item && item.source && item.source.url);
+  return !JARGON.test(blob) && homepageSafe(blob) && homepageSafe(sourceUrl);
 }
 
 function renderItem(item, locale) {

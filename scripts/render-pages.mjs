@@ -19,6 +19,7 @@ import { GLOSSARY } from "./glossary-data.mjs";
 const ORIGIN = "https://sapaude.app";
 
 const JARGON = /open[- ]?weights|benchmarks?|per million|pro Million|\bAPI\b|\$\s?\d|\d\s?\$|parameter|MoE|context window|\binference\b|GPT-\d|\bvon\s+\d{2,}\b|\bof\s+\d{2,}\b|llama|vLLM|Token-Limit|pro Token/i;
+const HOMEPAGE_BLOCKED = /free|gratis|kostenlos/i;
 
 const TAG_LABEL = {
   en: {
@@ -347,10 +348,16 @@ function copyForBriefing(item, locale) {
   };
 }
 
+function homepageSafe(text) {
+  return !HOMEPAGE_BLOCKED.test(String(text || ""));
+}
+
 function plainEnough(item, locale) {
   if (textOrEmpty(item && item.level) === "advanced") return false;
   const copy = copyForBriefing(item, locale);
-  return !JARGON.test(`${copy.headline} ${copy.summary}`);
+  const blob = `${copy.headline} ${copy.summary}`;
+  const sourceUrl = textOrEmpty(item && item.source && item.source.url);
+  return !JARGON.test(blob) && homepageSafe(blob) && homepageSafe(sourceUrl);
 }
 
 export function pickBriefing(day, locale) {
@@ -779,7 +786,7 @@ ${meta}          <h3>${escapeHtml(text.headline)}</h3>
 function renderMore(day, items, locale) {
   const copy = COPY[locale];
   const label = formatDay(day.date, locale);
-  const top = items.slice(0, 4).map((item) => {
+  const top = items.filter((item) => homepageSafe(textOrEmpty(pulseCopy(item, locale).headline))).slice(0, 4).map((item) => {
     const text = pulseCopy(item, locale);
     const slug = slugFromPulseId(item.id);
     return `        <li><a href="briefing/${slug}/">${escapeHtml(textOrEmpty(text.headline))}</a></li>`;
