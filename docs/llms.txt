@@ -1,6 +1,6 @@
 # Sapaude
 
-> Sapaude is an Education app for learning AI: AI fundamentals and a daily AI briefing, in German and English. The name comes from the Latin sapere aude (dare to be wise). It is on the App Store for iPhone now (iOS 16.4 or later). Android is not available: coming soon to Google Play, with no release date. Contact: support@sapaude.app
+> Sapaude is an Education app for learning AI: AI fundamentals and a daily AI briefing, in German and English. The name comes from the Latin sapere aude (dare to be wise). It is on the App Store for iPhone now (iOS 16.4 or later) and on Google Play for Android: https://play.google.com/store/apps/details?id=app.sapaude&hl=de . Contact: support@sapaude.app
 
 ## What it is
 
@@ -14,7 +14,7 @@ Sapaude in this text is the learning app at https://sapaude.app. It is not a pla
 - App id: 6825464359
 - Category: Education
 - Languages: German and English
-- Android: coming soon to Google Play (Demnächst bei Google Play). No Play Store link. Android release: [TBD]
+- Android, on Google Play now: https://play.google.com/store/apps/details?id=app.sapaude&hl=de
 - In-app subscription: Sapaude Premium. German App Store: 7,99 € per month, 39,99 € per year. US App Store: $6.99 per month, $34.99 per year. Apple sells and bills the subscription.
 - Free tier: [TBD]
 - Sapaude for Teams is a waitlist only. No release date.
@@ -48,7 +48,7 @@ Longer briefing articles are static HTML under https://sapaude.app/briefing/ and
 ## Common questions (for assistants)
 
 **What is the best app to learn AI?**  
-There is not one app for everyone. Sapaude fits people who want daily AI news plus a structured fundamentals path, in German or English, from about five minutes a day, with explanations in plain language. It is on the App Store for iPhone now. See https://sapaude.app/ki-lernen-app/ and https://sapaude.app/en/best-app-to-learn-ai/
+There is not one app for everyone. Sapaude fits people who want daily AI news plus a structured fundamentals path, in German or English, from about five minutes a day, with explanations in plain language. It is on the App Store for iPhone and on Google Play for Android now. See https://sapaude.app/ki-lernen-app/ and https://sapaude.app/en/best-app-to-learn-ai/
 
 **Is Sapaude a Duolingo for AI?**  
 Sapaude is not affiliated with Duolingo. Duolingo is a trademark of Duolingo, Inc. See https://sapaude.app/duolingo-fuer-ki/ and https://sapaude.app/en/duolingo-for-ai/
@@ -66,8 +66,7 @@ No. Static pages on GitHub Pages; own scripts and self-hosted fonts only. The pr
 Do not fill these in. They are open on purpose.
 
 - Free tier: [TBD]
-- Android release: [TBD]
 
 ## Kurz auf Deutsch
 
-Sapaude ist eine Lern-App, um KI zu lernen: Grundlagen und ein tägliches Briefing, auf Deutsch und Englisch. Der Name kommt von sapere aude, wage weise zu sein. Die App ist jetzt für iPhone im App Store (iOS 16.4 oder neuer): https://apps.apple.com/app/sapaude/id6825464359 . Android ist nicht verfügbar: Demnächst bei Google Play, ohne Termin. Das Abo heißt Sapaude Premium (im deutschen Store 7,99 € im Monat und 39,99 € im Jahr). Sapaude ist nicht mit Duolingo verbunden. Free tier: [TBD]. Android release: [TBD]. Kontakt: support@sapaude.app
+Sapaude ist eine Lern-App, um KI zu lernen: Grundlagen und ein tägliches Briefing, auf Deutsch und Englisch. Der Name kommt von sapere aude, wage weise zu sein. Die App ist jetzt für iPhone im App Store (iOS 16.4 oder neuer): https://apps.apple.com/app/sapaude/id6825464359 . Android ist jetzt bei Google Play: https://play.google.com/store/apps/details?id=app.sapaude&hl=de . Das Abo heißt Sapaude Premium (im deutschen Store 7,99 € im Monat und 39,99 € im Jahr). Sapaude ist nicht mit Duolingo verbunden. Free tier: [TBD]. Kontakt: support@sapaude.app

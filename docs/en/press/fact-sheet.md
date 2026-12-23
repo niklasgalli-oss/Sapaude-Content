@@ -13,8 +13,7 @@
 | Slogan EN | Be brave. Get smart. |
 | Was es ist | Lern-App für KI-Grundlagen plus tägliches KI-Briefing |
 | Was es nicht ist | kein Chatbot, kein allgemeiner News-Aggregator, kein Tracking-Produkt |
-| Plattform heute | iPhone, App Store (id 6825464359) |
-| Plattform später | Android geplant, noch nicht bei Google Play |
+| Plattform heute | iPhone, App Store (id 6825464359); Android, Google Play (app.sapaude) |
 | Sprachen | Deutsch, Englisch |
 | Lektionen | geführter Pfad Basics, Core, Depth; 5 / 10 / 15 Minuten |
 | News | täglicher Pulse / Briefing in eigenen Worten, mit Quelle |

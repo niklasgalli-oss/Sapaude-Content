@@ -18,11 +18,11 @@ Viele Menschen nutzen ChatGPT, Claude oder Gemini, ohne die Ideen dahinter zu ke
 
 Der tägliche Pulse und die ersten Basics-Lektionen sind frei. Sapaude Premium öffnet den Rest des Lernpfads. Die App verlangt kein Konto, zeigt keine Werbung und setzt kein Tracking. Der Fortschritt bleibt auf dem Gerät.
 
-Sapaude ist eine eigenständige Lern-App, kein Chatbot und kein Nachrichten-Ticker. Android folgt, ist aber noch nicht im Play Store.
+Sapaude ist eine eigenständige Lern-App, kein Chatbot und kein Nachrichten-Ticker. Android ist jetzt bei Google Play.
 
 **Fakten**
 
-- Plattform: iPhone (iOS), App Store
+- Plattform: iPhone (iOS), App Store; Android, Google Play
 - Sprachen: Deutsch, Englisch
 - Preis der App: kostenlos mit optionalem Abo „Sapaude Premium“ (Preise in der App)
 - Kontakt: support@sapaude.app

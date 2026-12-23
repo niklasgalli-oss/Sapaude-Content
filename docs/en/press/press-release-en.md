@@ -18,11 +18,11 @@ Many people already use ChatGPT, Claude or Gemini without knowing the ideas behi
 
 The daily Pulse and the first Basics lessons are free. Sapaude Premium unlocks the rest of the path. There is no account, no ads and no tracking. Progress stays on the device.
 
-Sapaude is a learning app, not a chatbot and not a news ticker. Android will follow and is not yet on Google Play.
+Sapaude is a learning app, not a chatbot and not a news ticker. Android is now on Google Play.
 
 **Facts**
 
-- Platform: iPhone (iOS), App Store
+- Platform: iPhone (iOS), App Store; Android, Google Play
 - Languages: German, English
 - Price: free to download, with an optional Sapaude Premium subscription (prices are shown in the app)
 - Contact: support@sapaude.app
