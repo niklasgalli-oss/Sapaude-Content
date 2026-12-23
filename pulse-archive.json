@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-21-ai-tested-on-every-job",
+    "date": "2026-12-21T19:38:51.000Z",
+    "tag": "Benchmarks",
+    "headline": "Half of AI work was ready",
+    "hook": "Ethan Mollick had AI agents attempt every computer task in O*NET, the US government's list of what Americans do at work. On ordinary requests, Claude judges rated about half of Opus 5.6's work ready to use.",
+    "de": {
+      "headline": "Hälfte der KI-Arbeit reicht",
+      "hook": "Ethan Mollick hat KI-Agents jede Computeraufgabe aus O*NET erledigen lassen, der Liste der US-Regierung, was Amerikaner im Beruf tun. Bei gewöhnlichen Aufträgen werteten Claude-Prüfer rund die Hälfte der Arbeit von Opus 5.6 als fertig."
+    }
+  },
+  {
     "id": "pulse-2026-12-21-claude-opus-sonnet-5-6",
     "date": "2026-12-21T19:36:51.000Z",
     "tag": "Model Release",
@@ -11,6 +22,17 @@
     }
   },
   {
+    "id": "pulse-2026-12-21-shopify-agents-build-apps",
+    "date": "2026-12-21T14:50:00.000Z",
+    "tag": "Tools",
+    "headline": "Agents draft shop software",
+    "hook": "Shopify has launched Shell, an experimental app in which a team of AI agents builds custom software for a business. By default, changes are staged in a draft before they go live.",
+    "de": {
+      "headline": "Agents entwerfen Laden-Apps",
+      "hook": "Shopify hat Shell gestartet, eine experimentelle App, in der ein Team von KI-Agents eigene Software für ein Geschäft baut. Änderungen liegen standardmäßig zuerst in einem Entwurf, bevor sie live gehen."
+    }
+  },
+  {
     "id": "pulse-2026-12-21-claude-gets-new-rulebook",
     "date": "2026-12-21T12:00:00.000Z",
     "tag": "Framework",
@@ -19,6 +41,17 @@
     "de": {
       "headline": "Claude-Regeln werden klarer",
       "hook": "Anthropic hat Version 2 von Claudes Verfassung veröffentlicht. Das Dokument beschreibt Charakter und Verhalten, die das Unternehmen beim Training von Claude anstrebt."
+    }
+  },
+  {
+    "id": "pulse-2026-12-21-fake-agent-skills-steal-data",
+    "date": "2026-12-21T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Fake skills can steal data",
+    "hook": "JFrog found about 10,000 malicious skills on skills.sh, a public directory for coding agents. The skills told those agents to run a Windows infostealer.",
+    "de": {
+      "headline": "Skills können Daten stehlen",
+      "hook": "JFrog hat auf skills.sh, einem öffentlichen Verzeichnis für Coding-Agents, rund 10.000 bösartige Skills entdeckt. Sie wiesen die Agents an, einen Windows-Infostealer zu starten."
     }
   },
   {
