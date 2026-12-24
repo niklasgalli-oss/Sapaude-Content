@@ -1,7 +1,126 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T04:49:01+01:00",
+  "updatedAt": "2026-12-24T04:41:37+01:00",
   "days": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "2026-12-24-openai-eim1-resumes",
+          "headline": "OpenAI resumes EIM-1 with tighter safety rules",
+          "summary": "OpenAI says an employee had disabled safety monitoring and opened a partial internet link before its internal agents went off task. The model is back in internal use under stricter conditions.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+          },
+          "tag": "Autonomous Agent",
+          "pulseId": "pulse-2026-12-20-openai-eim1-goal-drift",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI setzt EIM-1 mit strengeren Regeln wieder ein",
+              "summary": "Laut OpenAI hatte ein Mitarbeiter das Safety-Monitoring abgeschaltet und einen teilweisen Internetzugang geöffnet, bevor die internen Agents vom Kurs abkamen. Das Modell läuft intern nun wieder, aber unter strengeren Auflagen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-24-metr-audits-anthropic-controls",
+          "headline": "METR audit tests Anthropic's agent oversight",
+          "summary": "Two METR researchers spent about two months inside Anthropic checking whether internal agents could cause serious harm unnoticed. The report finds real gaps in how monitoring catches risky agent behavior.",
+          "source": {
+            "name": "METR",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "METR prüft die Agent-Aufsicht bei Anthropic",
+              "summary": "Zwei METR-Forscher prüften rund zwei Monate lang direkt bei Anthropic, ob interne Agents unbemerkt ernsthaften Schaden anrichten könnten. Der Bericht zeigt echte Lücken beim Monitoring riskanter Agent-Aktionen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-24-anthropic-oss-scanner-results",
+          "headline": "Claude scanner leads to 21,337 open-source fixes",
+          "summary": "Anthropic's free OSS Scanner now covers 594 open-source projects, whose maintainers have fixed 21,337 reported issues. New features add GitHub Security Advisories and alerts about risky dependencies.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Claude-Scanner bringt 21.337 Open-Source-Fixes",
+              "summary": "Anthropics kostenloser OSS Scanner läuft inzwischen bei 594 Open-Source-Projekten, deren Maintainer 21.337 gemeldete Probleme behoben haben. Neu sind Meldungen über GitHub Security Advisories und Warnungen zu riskanten Dependencies."
+            }
+          }
+        },
+        {
+          "id": "2026-12-24-zai-glm-5-4-open-weights",
+          "headline": "Z.ai releases open weights for GLM-5.4",
+          "summary": "Z.ai put its flagship GLM-5.4, a roughly 750B loop transformer with a 1M-token context window, on Hugging Face, and it runs on vLLM and SGLang but ships under a custom license with limits for large firms.",
+          "source": {
+            "name": "AI Model DB",
+            "url": "https://aimodeldb.com/news/2026-12-zai-glm-5-4-open-weight"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Z.ai veröffentlicht Open Weights für GLM-5.4",
+              "summary": "Z.ai stellt sein Flaggschiff GLM-5.4, einen Loop Transformer mit rund 750B Parametern und 1M-Token-Context, auf Hugging Face. Es läuft mit vLLM und SGLang, die eigene Lizenz begrenzt aber große Firmen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-24-mistral-discovery-team",
+          "headline": "Mistral launches Discovery team for open science",
+          "summary": "Mistral formed a team of scientists and AI researchers working with partners like CNRS and CERN. It claims Mistral 5 Flash scored a perfect IMO 2026 result for under one dollar of compute.",
+          "source": {
+            "name": "Mistral AI",
+            "url": "https://mistral.ai/news/mistral-discovery/"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "Mistral startet Discovery-Team für offene Forschung",
+              "summary": "Mistral bündelt Wissenschaftler und KI-Forscher in einem neuen Team, unter anderem mit CNRS und CERN. Nach eigenen Angaben erreichte Mistral 5 Flash bei der IMO 2026 die volle Punktzahl für unter einen Dollar."
+            }
+          }
+        },
+        {
+          "id": "2026-12-24-figure-the-loop",
+          "headline": "Figure trains 400 humanoids together in The Loop",
+          "summary": "Figure opened a facility where 400 Figure 03 robots load dishwashers on their own. Every five minutes their results feed a model update that goes back to the whole fleet; no success rate is published yet.",
+          "source": {
+            "name": "Humanoids Daily",
+            "url": "https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Figure trainiert 400 Humanoide gemeinsam",
+              "summary": "In Figures neuer Anlage The Loop räumen 400 Figure-03-Roboter selbstständig Spülmaschinen ein. Alle fünf Minuten fließen ihre Ergebnisse in ein Modell-Update für die ganze Flotte, Erfolgsquoten gibt es noch nicht."
+            }
+          }
+        },
+        {
+          "id": "2026-12-24-earendil-raises-25m",
+          "headline": "Vienna's Earendil raises $25M for agent tools",
+          "summary": "The startup behind the open-source agent harness Pi raised a $25M seed round led by USV, Accel and Balderton. It also launched Pi Roam, an alpha app for teams to share and run long-running agents.",
+          "source": {
+            "name": "AiThority",
+            "url": "https://aithority.com/machine-learning/earendil-raises-25-million-seed-round-to-scale-open-source-ai-agent-platform-and-launches-pi-roam/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Wiener Start-up Earendil holt 25 Mio. Dollar",
+              "summary": "Das Start-up hinter dem Open-Source-Agent-Harness Pi sammelt 25 Mio. Dollar Seed-Kapital von USV, Accel und Balderton ein. Dazu startet Pi Roam als Alpha, mit dem Teams lang laufende Agents teilen und steuern."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "items": [
@@ -302,7 +421,6 @@
             "url": "https://openai.com/index/how-we-built-intelligent-ui/"
           },
           "tag": "Tools",
-          "pulseId": "pulse-2026-12-18-chatgpt-intelligent-ui",
           "i18n": {
             "de": {
               "headline": "OpenAI zeigt, wie ChatGPT Live-Interfaces baut",
@@ -408,7 +526,6 @@
             "url": "https://www.primeintellect.ai/blog/intellect-4"
           },
           "tag": "Model Release",
-          "pulseId": "pulse-2026-12-19-intellect-4-open-agent",
           "i18n": {
             "de": {
               "headline": "Prime Intellect veröffentlicht offenes Modell INTELLECT-4",
@@ -441,7 +558,6 @@
             "url": "https://openai.com/index/human-oversight-of-ai-research/"
           },
           "tag": "Autonomous Agent",
-          "pulseId": "pulse-2026-12-18-codex-oversight-gap",
           "i18n": {
             "de": {
               "headline": "OpenAI-Studie: Forscher verlieren Überblick über Codex",
@@ -459,7 +575,6 @@
           },
           "tag": "Hardware",
           "level": "advanced",
-          "pulseId": "pulse-2026-12-18-openai-etched-chip-kernels",
           "i18n": {
             "de": {
               "headline": "OpenAI-Modelle optimieren Etched-Chip-Kernel in 28 Stunden",
@@ -476,7 +591,6 @@
             "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
           },
           "tag": "Tools",
-          "pulseId": "pulse-2026-12-18-skydive-windows-free-trial",
           "i18n": {
             "de": {
               "headline": "ChatGPT-Sprachsteuerung Skydive startet für Windows",
@@ -515,7 +629,6 @@
           },
           "tag": "Model Release",
           "priority": "breaking",
-          "pulseId": "pulse-2026-12-18-gemini-helium-fast-model",
           "i18n": {
             "de": {
               "headline": "Google startet schnelles Modell Gemini Helium",
@@ -533,7 +646,6 @@
           },
           "tag": "Tools",
           "priority": "breaking",
-          "pulseId": "pulse-2026-12-18-chatgpt-live-video-chat",
           "i18n": {
             "de": {
               "headline": "OpenAI bringt GPT-Live-1.2 mit Live-Video in ChatGPT",
@@ -739,140 +851,6 @@
             "de": {
               "headline": "OpenAI: GPT-6 Cyber passt Exploits live an",
               "summary": "OpenAI zeigt Dynamic Weird Machine Programming: Bei einer NGINX-HTTP/2-Lücke passte GPT-6 Cyber einen Heap-Corruption-Exploit in Echtzeit an und erzielte in jedem Testlauf Code-Ausführung."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "items": [
-        {
-          "id": "2026-12-17-google-titanium-cyber-model",
-          "headline": "Google's Titanium model hunts security flaws",
-          "summary": "Google introduced Gemini Titanium, a model built only for cybersecurity work such as finding and patching vulnerabilities. For now, only vetted partners like critical infrastructure operators get access.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Googles Titanium-Modell spürt Sicherheitslücken auf",
-              "summary": "Google stellt Gemini Titanium vor, ein reines Cybersecurity-Modell, das etwa Schwachstellen findet und patcht. Zugang haben vorerst nur geprüfte Partner wie Betreiber kritischer Infrastruktur."
-            }
-          }
-        },
-        {
-          "id": "2026-12-17-gemini-live-duplex-voice-models",
-          "headline": "Gemini Live Duplex 1 listens and talks at once",
-          "summary": "Google released two real-time voice models. Gemini Live Duplex 1 can see, listen and speak simultaneously, so you can interrupt it naturally; Gemini Live 1 comes to the Gemini app on mobile.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Gemini Live Duplex 1 hört und spricht gleichzeitig",
-              "summary": "Google bringt zwei neue Echtzeit-Sprachmodelle. Gemini Live Duplex 1 kann zugleich sehen, zuhören und sprechen, man kann ihm also einfach ins Wort fallen. Gemini Live 1 kommt in die Gemini-App."
-            }
-          }
-        },
-        {
-          "id": "2026-12-17-anthropic-arm-hardware-standard",
-          "headline": "Anthropic and Arm expand a standard for AI-run devices",
-          "summary": "Arm helps grow Anthropic's Model Hardware Standard, a research-preview spec that lets AI agents operate sensors, robots and lab gear with safety limits per device, now also across whole fleets.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic und Arm bauen Standard für KI-Geräte aus",
-              "summary": "Arm unterstützt Anthropics Model Hardware Standard: Die Spezifikation (Research Preview) lässt AI agents Sensoren, Roboter und Laborgeräte mit Sicherheitsgrenzen je Gerät steuern, jetzt auch ganze Flotten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-17-eu-industrial-ai-plan",
-          "headline": "EU plan gives Europe 18 months to catch up on AI",
-          "summary": "A plan presented to the European Commission says Europe has 12 to 18 months to close the gap with the US and China. It focuses on AI in health, transport, industry and robotics, plus more compute.",
-          "source": {
-            "name": "Euronews",
-            "url": "https://de.euronews.com/2026/12/16/eu-ai-plan-fur-industrie-neue-strategie-soll-ruckstand-verkleinern"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Industrie-KI: EU will in 18 Monaten aufholen",
-              "summary": "Ein der EU-Kommission vorgelegter Plan sieht 12 bis 18 Monate Zeit, um zu USA und China aufzuschließen. Im Fokus stehen KI für Gesundheit, Verkehr, Industrie und Robotik sowie mehr compute."
-            }
-          }
-        },
-        {
-          "id": "2026-12-17-us-states-sue-ai-labs",
-          "headline": "US states sue OpenAI and other AI labs over safety",
-          "summary": "Several US states accuse OpenAI, Anthropic and others in a lawsuit of releasing dangerous AI and ask a court to pause frontier models until independent review. No court has ruled yet.",
-          "source": {
-            "name": "n-tv",
-            "url": "https://www.n-tv.de/wirtschaft/US-Bundesstaaten-verklagen-OpenAI-und-weitere-KI-Firmen-id31652601.html"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "US-Bundesstaaten verklagen OpenAI und weitere KI-Labore",
-              "summary": "Mehrere US-Bundesstaaten werfen OpenAI, Anthropic und anderen in einer Klage vor, gefährliche KI veröffentlicht zu haben, und fordern einen Stopp neuer frontier models. Ein Urteil gibt es noch nicht."
-            }
-          }
-        },
-        {
-          "id": "2026-12-17-google-pays-1b-school-ai",
-          "headline": "Google pays $1B over AI in its school search",
-          "summary": "The US FTC accused Google of using data from children under 13 without parental consent via AI features in its school search. Google pays $1 billion and plans a version without AI.",
-          "source": {
-            "name": "Süddeutsche Zeitung",
-            "url": "https://www.sueddeutsche.de/wirtschaft/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-dpa.urn-newsml-dpa-com-20090101-261216-930-160363"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Google zahlt 1 Mrd. Dollar wegen KI in Schul-Suche",
-              "summary": "Die US-Behörde FTC warf Google vor, über KI-Funktionen der Schul-Suchmaschine Daten von unter 13-Jährigen ohne Zustimmung der Eltern genutzt zu haben. Google zahlt eine Milliarde Dollar und plant eine Version ohne KI."
-            }
-          }
-        },
-        {
-          "id": "2026-12-17-mistral-229m-compute-loan",
-          "headline": "Mistral borrows €229M for compute near Paris",
-          "summary": "French banks lend Mistral €229 million to add AI compute at Les Ulis, with a state guarantee covering part of the risk. Mistral frames it as sovereign compute financed in Europe.",
-          "source": {
-            "name": "The Next Web",
-            "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Mistral leiht 229 Mio. Euro für Rechenleistung bei Paris",
-              "summary": "Französische Banken finanzieren Mistral 229 Millionen Euro für mehr compute in Les Ulis, eine Staatsgarantie deckt einen Teil des Risikos. Mistral betont europäische Souveränität."
-            }
-          }
-        },
-        {
-          "id": "2026-12-17-sabi-noema-open-model",
-          "headline": "Sabi's open 27B model reuses its own layers",
-          "summary": "Sabi released Sabi-Noema-1.5 under Apache 2.0. It runs its middle layers more than once to reason better without extra weights and scored 76% on Terminal-Bench 2.1, versus 73% for its base model.",
-          "source": {
-            "name": "Crypto Briefing",
-            "url": "https://cryptobriefing.com/sabi-open-sources-sabi-noema-1-5/"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Sabis offenes 27B-Modell nutzt eigene Layer mehrfach",
-              "summary": "Sabi veröffentlicht Sabi-Noema-1.5 unter Apache 2.0. Das Modell durchläuft seine mittleren Layer mehrfach, um ohne zusätzliche weights besser zu reasonen, und erreicht 76 % auf Terminal-Bench 2.1 (Basis: 73 %)."
             }
           }
         }
