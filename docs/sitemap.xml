@@ -77,6 +77,10 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-24-chatgpt-makes-sound/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-22-claude-projects-talk/</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -117,10 +121,6 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-12-18-factory-cve-remediation/</loc>
-    <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/2026-12-18-morgan-stanley-claude-agents/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -151,6 +151,10 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-19/</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-24-chatgpt-makes-sound/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-22-claude-projects-talk/</loc>
@@ -193,10 +197,6 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-18-factory-cve-remediation/</loc>
-    <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/en/briefing/2026-12-18-morgan-stanley-claude-agents/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -817,6 +817,10 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-18-factory-cve-remediation/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-18-gemini-helium-fast-model/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -1014,7 +1018,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -1601,6 +1605,10 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-18-factory-cve-remediation/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/2026-12-18-gemini-helium-fast-model/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -1795,6 +1803,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-18/</loc>
     <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-12-24/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-12-22/</loc>
@@ -2110,7 +2122,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-12-24/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-12-22/</loc>
@@ -2426,7 +2442,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>

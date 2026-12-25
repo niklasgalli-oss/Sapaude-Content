@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-24-chatgpt-makes-sound",
+    "date": "2026-12-24T00:21:18.185Z",
+    "tag": "Tools",
+    "headline": "ChatGPT now makes sound",
+    "hook": "OpenAI has added sound generation to ChatGPT and Codex: describe what you want to hear, and a new model builds layered stereo effects, ambience, instrumental music and speech.",
+    "de": {
+      "headline": "ChatGPT erzeugt jetzt Ton",
+      "hook": "OpenAI bringt Tonerzeugung in ChatGPT und Codex: Wer beschreibt, was zu hören sein soll, bekommt von einem neuen Modell geschichtete Geräusche, Atmo, Instrumentalmusik und Sprache in Stereo."
+    }
+  },
+  {
     "id": "pulse-2026-12-22-ai-watchdog-finds-gaps",
     "date": "2026-12-22T12:00:00.000Z",
     "tag": "Autonomous Agent",
