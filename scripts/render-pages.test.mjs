@@ -3,7 +3,6 @@ import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import test from "node:test";
-import { pickBriefing } from "./render-pages.mjs";
 
 const root = join(import.meta.dirname, "..");
 
@@ -85,20 +84,10 @@ test("every pulse item has a German and an English article", () => {
   }
 });
 
-test("homepage cards match the briefing filter", () => {
-  const briefing = JSON.parse(read("briefing.json"));
-  const day = briefing.days[0];
-  for (const [locale, path] of [["de", "docs/index.html"], ["en", "docs/en/index.html"]]) {
-    const html = read(path);
-    const picked = pickBriefing(day, locale);
-    assert.equal(picked.length, 3);
-    const cards = html.slice(html.indexOf("<!-- briefing:cards -->"), html.indexOf("<!-- /briefing:cards -->"));
-    for (const item of picked) {
-      const copy = locale === "de" && item.i18n && item.i18n.de ? item.i18n.de : item;
-      assert.match(cards, new RegExp(copy.headline.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
-    }
-    assert.match(html, new RegExp(`data-briefing-date datetime="${day.date}"`));
-  }
+test("the daily job leaves the homepage alone", () => {
+  const source = read("scripts/render-pages.mjs");
+  assert.doesNotMatch(source, /files\.set\("docs\/(en\/)?index\.html"/);
+  for (const path of ["docs/index.html", "docs/en/index.html"]) assert.doesNotMatch(read(path), /<!-- briefing:/);
 });
 
 test("homepage FAQ schema matches the visible questions", () => {
@@ -120,9 +109,9 @@ test("homepage FAQ schema matches the visible questions", () => {
     assert.equal(logo.height, 512);
   }
   assert.match(read("docs/index.html"), /Es gibt nicht die eine App für alle\./);
-  assert.match(read("docs/index.html"), /<title>Sapaude \| KI lernen wie eine Sprache, ab 5 Minuten am Tag<\/title>/);
-  assert.equal(meta(read("docs/index.html"), "description").length, 137);
-  assert.equal(meta(read("docs/en/index.html"), "description").length, 126);
+  assert.match(read("docs/index.html"), /<title>Sapaude \| KI verstehen, Karte für Karte<\/title>/);
+  assert.equal(meta(read("docs/index.html"), "description").length, 142);
+  assert.equal(meta(read("docs/en/index.html"), "description").length, 125);
 });
 
 test("logo is a square PNG of at least 112 pixels", () => {

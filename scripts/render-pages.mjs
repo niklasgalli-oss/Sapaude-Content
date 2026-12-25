@@ -754,65 +754,6 @@ ${storeCta(file, locale)}`;
   };
 }
 
-function renderBriefingCards(day, locale) {
-  const picked = pickBriefing(day, locale);
-  if (picked.length < 3) {
-    throw new Error(`Need 3 plain briefing items for ${locale}, found ${picked.length}`);
-  }
-  return picked.map((item) => {
-    const text = copyForBriefing(item, locale);
-    const tag = textOrEmpty(item.tag);
-    const label = (tag && TAG_LABEL[locale][tag]) || tag;
-    const sourceName = textOrEmpty(item.source && item.source.name);
-    const sourceUrl = httpsUrl(item.source && item.source.url);
-    const meta = label ? `          <p class="item-meta">${escapeHtml(label)}</p>\n` : "";
-    const source = sourceName
-      ? `\n          <p class="item-source">${sourceUrl ? `<a href="${escapeHtml(sourceUrl)}">${escapeHtml(sourceName)}</a>` : escapeHtml(sourceName)}</p>`
-      : "";
-    return `        <li class="brief-item">
-${meta}          <h3>${escapeHtml(text.headline)}</h3>
-          <p>${escapeHtml(text.summary)}</p>${source}
-        </li>`;
-  }).join("\n");
-}
-
-function renderMore(day, items, locale) {
-  const copy = COPY[locale];
-  const label = formatDay(day.date, locale);
-  const top = items.slice(0, 4).map((item) => {
-    const text = pulseCopy(item, locale);
-    const slug = slugFromPulseId(item.id);
-    return `        <li><a href="briefing/${slug}/">${escapeHtml(textOrEmpty(text.headline))}</a></li>`;
-  }).join("\n");
-  const learn = locale === "de" ? "ki-lernen-app/" : "best-app-to-learn-ai/";
-  const daily = locale === "de" ? "duolingo-fuer-ki/" : "duolingo-for-ai/";
-  return `      <nav class="brief-more" aria-label="${escapeHtml(copy.moreLabel)}">
-        <p class="prose"><a href="briefing/tag/${day.date}/">${escapeHtml(copy.allShort(label))}</a></p>
-        <ul>
-${top}
-        </ul>
-        <p class="prose"><a href="briefing/">${escapeHtml(copy.allLong)}</a> · <a href="${learn}">${escapeHtml(copy.learn)}</a> · <a href="${daily}">${escapeHtml(copy.daily)}</a></p>
-      </nav>`;
-}
-
-function fillMarked(html, name, inner, indent) {
-  const start = `<!-- ${name} -->`;
-  const end = `<!-- /${name} -->`;
-  const pattern = new RegExp(`${start}[\\s\\S]*?${end}`);
-  if (!pattern.test(html)) throw new Error(`Missing marker ${name}`);
-  return html.replace(pattern, `${start}\n${inner}\n${indent}${end}`);
-}
-
-function patchHome(html, day, items, locale) {
-  const label = formatDay(day.date, locale);
-  const next = html.replace(
-    /<time data-briefing-date datetime="[^"]*">[^<]*<\/time>/,
-    `<time data-briefing-date datetime="${day.date}">${label}</time>`
-  );
-  const withCards = fillMarked(next, "briefing:cards", renderBriefingCards(day, locale), "        ");
-  return fillMarked(withCards, "briefing:more", renderMore(day, items, locale), "      ");
-}
-
 function sitemapXml(entries) {
   const seen = new Set();
   const urls = [];
@@ -1318,10 +1259,6 @@ export function buildSite(rootDir) {
   }
 
   const homeDate = String(briefing.updatedAt).slice(0, 10);
-  const deHome = patchHome(readFileSync(path.join(rootDir, "docs/index.html"), "utf8"), days[0], items, "de");
-  const enHome = patchHome(readFileSync(path.join(rootDir, "docs/en/index.html"), "utf8"), days[0], items, "en");
-  files.set("docs/index.html", deHome);
-  files.set("docs/en/index.html", enHome);
 
   const entries = STATIC_URLS.map(([loc, lastmod]) => ({
     loc: `${ORIGIN}${loc}`,
