@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { dirname, join, normalize } from "node:path";
 import test from "node:test";
-import { timeline } from "../web/time.js";
+import { GOTO, INNER, SCENES, filmPlan, nearest, share } from "../web/time.js";
 
 const root = join(import.meta.dirname, "..");
 const read = (path) => readFileSync(join(root, path), "utf8");
@@ -16,12 +16,12 @@ test("no price words and no long dashes in public copy", () => {
   }
 });
 
-test("official store badges in the page language, hero and end", () => {
+test("official store badges in the page language: hero, end and touch menu", () => {
   for (const [lang, path] of Object.entries(PAGES)) {
     const html = read(path);
-    assert.equal(html.split(`app-store-badge-${lang}.svg`).length - 1, 2, path);
-    assert.equal(html.split(`google-play-badge-${lang}.png`).length - 1, 2, path);
-    assert.equal(html.split("https://apps.apple.com/app/sapaude/id6825464359\"><img").length - 1, 2, path);
+    assert.equal(html.split(`app-store-badge-${lang}.svg`).length - 1, 3, path);
+    assert.equal(html.split(`google-play-badge-${lang}.png`).length - 1, 3, path);
+    assert.equal(html.split("https://apps.apple.com/app/sapaude/id6825464359\"><img").length - 1, 3, path);
   }
 });
 
@@ -41,6 +41,10 @@ test("the page sells the feed, not the old course or a news ticker", () => {
   for (const path of Object.values(PAGES)) assert.doesNotMatch(visible(read(path)), /Quiz|Kurze Lektionen|short lessons|Niklas|Basics|Tägliches? |tägliche|daily|KI-News|AI news|guided path|geführter Pfad|briefing passend|7 von 10/i, path);
 });
 
+test("the price question and Sapaude for Teams stay off the homepage", () => {
+  for (const path of Object.values(PAGES)) assert.doesNotMatch(read(path), /Was kostet Sapaude|What does Sapaude Premium cost|for Teams|EU AI Act/, path);
+});
+
 test("legal information stays on the page", () => {
   const must = {
     de: ["impressum/", "privacy/", "daten-loeschen/", "nutzungsbedingungen/", "mailto:support@sapaude.app", "setzt keine Cookies", "keine Tracker von Dritten", "mit KI erstellt oder unterstützt", "Marken von Apple Inc.", "Google Play ist eine Marke von Google LLC"],
@@ -49,7 +53,7 @@ test("legal information stays on the page", () => {
   for (const [lang, path] of Object.entries(PAGES)) { const footer = read(path).split("<footer")[1]; for (const part of must[lang]) assert.ok(footer.includes(part), `${path} ${part}`); }
 });
 
-test("price, trial and cancellation name both stores", () => {
+test("cancellation names both stores", () => {
   for (const [lang, path] of Object.entries(PAGES)) {
     const html = read(path);
     for (const q of { de: ["Wie kündige ich?"], en: ["How do I cancel?"] }[lang]) {
@@ -59,14 +63,30 @@ test("price, trial and cancellation name both stores", () => {
   }
 });
 
-test("one stage from top to footer, every jump mark exists", () => {
+test("one stage from top to footer, every scene and jump mark exists", () => {
   for (const path of Object.values(PAGES)) {
     const html = read(path), stage = html.split('<div class="stage">')[1].split("</body>")[0];
     assert.equal(html.split('class="stage"').length - 1, 1, path);
-    for (const part of ["<main>", "</main>", "<footer", 'id="karten"', 'id="suche"', 'id="faq"']) assert.ok(stage.includes(part), `${path} ${part}`);
-    for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(id in timeline().goto, `${path} #${id}`);
+    for (const name of SCENES) assert.equal(stage.split(`data-cap="${name}"`).length - 1, 1, `${path} ${name}`);
+    for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(GOTO[id] in SCENES, `${path} #${id}`);
+    assert.match(html, /<button class="next" type="button"><span>(Weiter|Next)<\/span>/, path);
   }
-  for (const faq of [0, 1.5]) { const T = timeline(faq, 0.4); let at = 0; for (const [k, v] of Object.entries(T)) if (Array.isArray(v)) { assert.equal(v[0], at, k); at = v[1]; } assert.equal(at, T.end); for (const [k, v] of Object.entries(T.goto)) assert.ok(v >= 0 && v <= T.end, k); }
+});
+
+test("scroll film: every scene rests complete, shorter than before, a stop in between finds a whole scene", () => {
+  const plan = filmPlan(); assert.ok(plan.end + 1 < 16, String(plan.end)); assert.equal(plan.rest.length, SCENES.length);
+  plan.rest.forEach(([a, b], i) => { assert.ok(b > a, SCENES[i]); if (i) assert.equal(plan.x(a + 1e-9), i); assert.equal(plan.x((a + b) / 2), i); if (i && i < SCENES.length - 1) assert.ok(b - a >= 0.5, SCENES[i]); });
+  let last = 0; for (let s = 0; s <= plan.end; s += 0.01) { const x = plan.x(s); assert.ok(x >= last - 1e-9); last = x; const n = nearest(x); assert.ok(Number.isInteger(n) && n >= 0 && n < SCENES.length && Math.abs(n - x) <= 1); }
+  for (const name of Object.keys(INNER)) assert.equal(share(SCENES.indexOf(name)), 0.5);
+});
+
+test("the page picks its version from input, width and height", () => {
+  const code = read(PAGES.de).match(/<script>(window\.sapaudeMode[\s\S]*?)<\/script>/)[1]; assert.ok(read(PAGES.en).includes(code));
+  const pick = (w, h, { coarse = false, reduce = false, mac = false, touch = 0 } = {}) => { const window = {}; new Function("window", "matchMedia", "navigator", "innerWidth", "innerHeight", "document", code.replace("(sapaudeMode()", "(window.sapaudeMode()"))(window, (q) => ({ matches: q.includes("coarse") ? coarse : reduce }), { platform: mac ? "MacIntel" : "Win32", maxTouchPoints: touch }, w, h, { documentElement: { classList: { add() {} } } }); return window.sapaudeMode(); };
+  assert.equal(pick(1440, 860), "film"); assert.equal(pick(1440, 860, { mac: true }), "film"); assert.equal(pick(1440, 860, { touch: 10 }), "film", "Windows laptop with touch screen");
+  assert.equal(pick(393, 660, { coarse: true, touch: 5 }), "pages"); assert.equal(pick(820, 1135, { coarse: true, mac: true, touch: 5 }), "pages");
+  assert.equal(pick(1180, 775, { coarse: true, mac: true, touch: 5 }), "pages"); assert.equal(pick(1366, 950, { mac: true, touch: 5 }), "pages", "iPad with keyboard and trackpad");
+  assert.equal(pick(800, 860), "pages"); assert.equal(pick(1440, 860, { reduce: true }), "");
 });
 
 test("both languages share one structure, no gradients, no external files", () => {

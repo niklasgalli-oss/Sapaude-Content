@@ -1,84 +1,117 @@
-import { timeline } from "./time.js";
+// Eine Seite, zwei Fassungen. film: Scrollfilm für Maus und Trackpad. pages: ganze Szenen zum Wischen für Handy und iPad.
+import { SCENES, GOTO, INNER, filmPlan, nearest, share } from "./time.js";
 import { createStage } from "./scene.js";
-import { clamp, smooth, out, ramp, lum } from "./draw.js";
+import { clamp, smooth, ramp, lum } from "./draw.js";
 const root = document.documentElement, $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
-const nav = $("#nav"), btn = $(".menu-btn"), track = $("#film"), stageEl = $(".stage");
+const nav = $("#nav"), btn = $(".menu-btn"), scroller = $("#scroll"), track = $("#film"), stageEl = $(".stage"), next = $(".next"), N = SCENES.length;
 
 /* Menü */
 const menu = (on) => { nav.classList.toggle("open", on); btn.setAttribute("aria-expanded", String(on)); };
 btn.addEventListener("click", () => menu(!nav.classList.contains("open")));
 $$("#menu a").forEach((a) => a.addEventListener("click", () => menu(false)));
 addEventListener("keydown", (e) => { if (e.key === "Escape") menu(false); });
-matchMedia("(prefers-reduced-motion: reduce),(max-height: 599px) and (min-aspect-ratio: 17/20),(max-height: 479px)").addEventListener("change", () => location.reload());
 
-/* Jedes Wort steigt aus seiner Zeile. Für Screenreader bleibt der Satz ganz */
-function words(el) {
-  const str = el.textContent; el.textContent = ""; const sr = document.createElement("span"), vis = document.createElement("span"); sr.className = "sr"; sr.textContent = str; vis.setAttribute("aria-hidden", "true");
-  str.split(" ").forEach((w) => { const s = document.createElement("span"), i = document.createElement("span"); s.className = "w"; i.textContent = w; s.append(i); vis.append(s, " "); }); el.append(sr, vis); return $$(".w>span", vis);
-}
-
-function film() {
-  const FADE = ["map", "kinds", "order", "search", "level", "teams", "claim"], LEAVE = ["next", "where"]; // die übrigen Texte legt die Bewegung der Fläche frei
-  // Der Suchtext liegt zweimal übereinander: dunkel auf Khaki, hell auf Grün. Die Kante der Fläche schneidet beide
-  const s1 = $("[data-cap=search]"), s2 = s1.cloneNode(true); s2.dataset.cap = "search2"; s2.setAttribute("aria-hidden", "true"); s1.classList.remove("green"); s1.after(s2);
-  const caps = $$(".cap").map((el) => { const name = el.dataset.cap, h = $("h2", el), split = [...FADE, ...LEAVE].includes(name); return { el, name, words: split ? words(h) : [], rest: split ? $$(".in > :not(h2)", el) : [] }; }), cap = (n) => caps.find((c) => c.name === n).el;
-  const kinds = $$(".kind li"), view = $(".faq-view"), list = $(".faq-list"), questions = $$(".faq-list details"), left = $(".brand", nav), right = [$("#menu"), $(".pill", nav), btn], point = $(".dot");
+function start() {
+  const plan = filmPlan(), caps = Object.fromEntries($$(".cap").map((el) => [el.dataset.cap, el])), inner = Object.fromEntries(SCENES.map((n) => [n, (n !== "kinds" && $(".in", caps[n])) || caps[n]]));
+  const kinds = $$(".kind li"), view = $(".faq-view"), questions = $$(".faq-list details"), left = $(".brand", nav), right = [$("#menu"), $(".pill", nav), btn], point = $(".dot"), reduced = matchMedia("(prefers-reduced-motion: reduce)");
   left.classList.add("l"); right.forEach((e) => e.classList.add("r"));
-  let T, WIN, tall = false, vw = 0, vh = 0, faqTravel = 0, footH = 0, footTravel = 0;
-  const pos = (el) => { let x = el.offsetWidth / 2, y = el.offsetHeight / 2; for (let e = el; e && e !== stageEl; e = e.offsetParent) { x += e.offsetLeft; y += e.offsetTop; if (getComputedStyle(e).translate === "0px -50%") y -= e.offsetHeight / 2; } return [x, y, el.offsetWidth / 2]; };
-  const low = (sel) => Math.max(0, ...$$(sel).map((el) => { let y = el.offsetHeight; for (let e = el; e && e !== stageEl; e = e.offsetParent) y += e.offsetTop; return y; }));
-  const goal = () => Math.max(0, -track.getBoundingClientRect().top / stageEl.clientHeight);
+  // Der Nutzensatz baut sich Wort für Wort auf. Der Platz steht von Anfang an, Screenreader lesen ihn am Stück
+  const words = (() => { const el = $("h2", caps.said), str = el.textContent, sr = document.createElement("span"), vis = document.createElement("span"); sr.className = "sr"; sr.textContent = str; vis.setAttribute("aria-hidden", "true"); str.split(" ").forEach((w, i) => { if (i) vis.append(" "); const s = document.createElement("span"); s.textContent = w; vis.append(s); }); el.replaceChildren(sr, vis); return $$("span", vis); })();
 
-  function measure() {
-    vw = stageEl.clientWidth; vh = stageEl.clientHeight; tall = vw / vh < 0.85; root.classList.toggle("tall", tall);
-    faqTravel = Math.max(0, list.offsetHeight - view.clientHeight + 8); view.toggleAttribute("data-more", faqTravel > 0); const top = nav.offsetHeight + 40; footH = cap("foot").offsetHeight; footTravel = Math.max(0, footH - (vh - top));
-    T = timeline(faqTravel / vh, footTravel / vh); track.style.height = `${((T.end + 1) * 100).toFixed(1)}svh`;
-    WIN = { hero: [0, T.shrink[1]], one: [T.shrink[0], T.side1[0]], said: [T.lift[0] + 0.45, T.side1[1]], side: [T.side1[0], T.up[1]], next: [T.up[0], T.out[0] + 0.34], map: [T.out[0] + 0.5, T.types[0] + 0.3], kinds: [T.types[0] + 0.4, T.full[0] + 0.3], order: [T.full[1] - 0.32, T.pill[0] + 0.32], search: [T.pill[0] + 0.36, T.open[1]], search2: [T.open[0], T.gold[1]], where: [T.gold[0], T.bars[0] + 0.3], level: [T.profile[0] + 0.52, T.team[0] + 0.3], teams: [T.team[0] + 0.42, T.rows[1]], faq: [T.rows[0] + 0.3, T.flood[1]], claim: [T.flood[0] + 0.42, 99], foot: [T.foot[0], 99] };
-    const label = Math.max(...kinds.map((e) => e.offsetHeight)) + 14;
-    return { T, tall, nav: nav.offsetHeight, edge: parseFloat(getComputedStyle(nav).paddingLeft), room: Math.max(...["one", "side", "next", "search", "where", "level"].map((n) => low(`[data-cap=${n}] .in`))), teamRoom: low("[data-cap=teams] .in"), heroFoot: low("[data-cap=hero] .in"), claimFoot: low("[data-cap=claim] .in"), kindsTop: low("[data-cap=kinds] .in") + (tall ? 14 : Math.min(34, vh * 0.035)), label, dot: () => pos(point) };
+  let mode, still, tall = false, vw = 0, vh = 0, cover = false, footH = 0, x = 0, u = {}, clock = 0, calm = false, raw = 0, idle = 0, hold = null, busy = false, anim = null, drag = null;
+  const max = Math.min(devicePixelRatio || 1, 2), st = createStage({ canvas: $("#stage"), lang: root.lang, dpr: max }); let dpr = max;
+
+  /* ---------- Maße und Fassung ---------- */
+  const wants = () => window.sapaudeMode();
+  function layout(to = nearest(x)) {
+    mode = wants(); if (!mode) return location.reload();
+    still = mode === "pages" && reduced.matches; const pages = mode === "pages"; root.classList.add("film"); root.classList.toggle("pages", pages); root.classList.toggle("still", still); st.setStill(still || calm);
+    vw = stageEl.clientWidth; vh = stageEl.clientHeight; tall = pages && vw / vh < 0.95; root.classList.toggle("tall", tall); root.classList.toggle("flat", !tall && vh < 520);
+    SCENES.forEach((n) => { inner[n].style.transform = ""; }); caps.foot.style.transform = "none";
+    const o = stageEl.getBoundingClientRect(), box = (el) => { const r = el.getBoundingClientRect(); return { x: r.left - o.left, y: r.top - o.top, w: r.width, h: r.height, b: r.bottom - o.top }; }, foot = (n) => box(inner[n]).b;
+    const most = (...n) => Math.max(...n.map(foot)), room = most("one", "said", "side", "next"), room2 = most("search", "where", "level"), content = $(".foot").scrollHeight + parseFloat(getComputedStyle(caps.foot).paddingTop) + parseFloat(getComputedStyle(caps.foot).paddingBottom), navH = nav.offsetHeight;
+    footH = Math.min(content, vh - navH); cover = footH > vh * 0.56; caps.foot.style.height = `${footH}px`;
+    const d = box(point), info = { pages, mirror: !pages, tall, nav: navH, edge: parseFloat(getComputedStyle(nav).paddingLeft), low: tall ? 78 : 74, room, room2, mapRoom: foot("map"), noteRoom: foot("order"), heroFoot: foot("hero"), heroLine: box($("h1", caps.hero)).b, claimFoot: foot("claim"), claimLine: box($("h2", caps.claim)).b, kindsTop: box($("h2", caps.kinds)).b + (tall ? 18 : 26), label: Math.max(...kinds.map((e) => e.offsetHeight)) + 14, dot: [d.x + d.w / 2, d.y + d.h / 2, d.w / 2], cover, foot: footH, rows: questions.slice(0, 4).map((q) => { const r = box(q); return [r.x, r.y + view.scrollTop, r.w]; }) };
+    for (let n = 0; n < 2; n++) { st.resize(vw, vh, info); st.layout.SLOTS.forEach((s, i) => { kinds[i].style.width = `${s.lw.toFixed(1)}px`; }); info.label = Math.max(...kinds.map((e) => e.offsetHeight)) + 14; delete info.under; } st.resize(vw, vh, info); // Beschriftung und Karten brauchen einander
+    st.layout.SLOTS.forEach((s, i) => { const el = kinds[i]; el.style.left = `${s.lx.toFixed(1)}px`; el.style.top = `${(s.side ? s.ly - el.offsetHeight / 2 : s.ly).toFixed(1)}px`; });
+    root.classList.toggle("under", tall && !!info.under); track.style.height = pages ? "" : `${Math.round((plan.end + 1) * vh)}px`; place(to);
+  }
+  const goal = () => plan.x(Math.max(0, -track.getBoundingClientRect().top / vh)), here = () => (mode === "film" ? nearest(x) : anim ? anim.to : Math.round(x));
+  const top = (i) => track.offsetTop + (i ? plan.rest[i][0] + Math.min(0.24, (plan.rest[i][1] - plan.rest[i][0]) / 2) : 0) * vh;
+  function place(i, smoothly) { if (mode === "film") scrollTo({ top: top(i), behavior: smoothly ? "smooth" : "instant" }); else if (smoothly) return slide(i); anim = drag = null; if (!smoothly) { x = raw = i; hold = null; for (const n in INNER) { const j = SCENES.indexOf(n); if (j < i) u[n] = 1; else if (j > i) u[n] = 0; } } }
+  const slide = (to, fast = 1) => { anim = { from: x, to, t: 0, d: Math.max(0.26, 0.78 * Math.sqrt(Math.abs(to - x))) / fast }; };
+  // Ein Schritt läuft durch den Übergang. Weite Sprünge blenden, statt alle Szenen dazwischen abzuspielen
+  function go(i, wait) {
+    i = clamp(i, 0, N - 1); const from = here(); if (busy || (i === from && Math.abs(x - i) < 0.01)) return; if (still || wait === false) return place(i);
+    if (Math.abs(i - from) <= 1) return place(i, true);
+    busy = true; stageEl.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 150, easing: "ease-out", fill: "forwards" }).finished.then((a) => { place(i); draw(state()); a.cancel(); stageEl.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, easing: "ease-out" }); busy = false; });
   }
 
-  function captions(s) {
-    for (const c of caps) {
-      const [a, b] = WIN[c.name], vis = s >= a && s < b; c.el.toggleAttribute("data-off", !vis); if (!vis || !c.words.length) continue;
-      const n = c.words.length, leave = LEAVE.includes(c.name), o = c.name === "search" || c.name === "search2" || c.name === "claim" || c.name === "teams" ? 0 : clamp((s - b + 0.3) / 0.3), step = Math.min(0.045, 0.26 / n);
-      c.words.forEach((el, i) => { const k = leave ? 1 : out((s - a - i * step) / 0.42), e = smooth(o * 1.5 - (i / n) * 0.5); el.style.transform = `translate3d(0,${((1 - k) * 118 - e * 118).toFixed(2)}%,0)`; });
-      c.rest.forEach((el, i) => { const k = leave ? 1 : out((s - a - 0.2 - i * 0.06) / 0.4), e = smooth(o * 1.6); el.style.opacity = (smooth(k) * (1 - e)).toFixed(3); el.style.transform = `translate3d(0,${((1 - k) * 28 - e * 16).toFixed(1)}px,0)`; });
-    }
-    { cap("hero").style.opacity = 1 - ramp(s, T.shrink[0] + 0.34, T.shrink[0] + 0.52); cap("one").style.opacity = 1 - ramp(s, T.lift[0], T.lift[0] + 0.2); if (tall) cap("claim").style.opacity = 1 - ramp(s, T.foot[0] + 0.1, T.foot[0] + 0.4); }
-    { const k = ramp(s, WIN.said[0], WIN.said[0] + 0.3); cap("said").style.opacity = k; }
-    { const h = $("h2", cap("faq")), k = out((s - WIN.faq[0] - 0.26) / 0.3); h.style.opacity = smooth(k); h.style.transform = `translate3d(0,${((1 - k) * 34).toFixed(1)}px,0)`; list.style.transform = `translate3d(0,${(-faqTravel * clamp((s - T.faqRun[0]) / Math.max(0.001, T.faqRun[1] - T.faqRun[0]))).toFixed(1)}px,0)`; questions.forEach((q, i) => { const d = out((s - WIN.faq[0] - i * 0.035) / 0.42); q.style.opacity = smooth(d).toFixed(3); q.style.transform = `translate3d(0,${((1 - d) * (50 + i * 16)).toFixed(1)}px,0)`; }); }
-    { const k = smooth((s - T.foot[0]) / (T.foot[1] - T.foot[0])), r = clamp((s - T.footRun[0]) / Math.max(0.001, T.footRun[1] - T.footRun[0])); cap("foot").style.transform = `translate3d(0,${(vh - footH * k + footTravel * k * (1 - r)).toFixed(1)}px,0)`; cap("foot").toggleAttribute("data-off", k <= 0); }
+  /* ---------- Bild ---------- */
+  function state() { // aus der Stelle x wird: Szene i, Übergang k, Aufbau u und v
+    if (still) return { i: Math.round(x), k: 0, u: 1, v: 1 };
+    let i = Math.min(N - 1, Math.floor(x + 1e-4)), f = Math.max(0, x - i), s; if (mode === "pages") s = { i, k: f, u: u[SCENES[i]] ?? 1, v: u[SCENES[i + 1]] ?? 1 }; else { const q = share(i + 1); s = { i, k: Math.min(1, f / q), u: 1, v: q < 1 ? clamp((f - q) / (1 - q)) : 1 }; }
+    return s.k > 0.9995 ? { i: i + 1, k: 0, u: s.v, v: 1 } : s;
   }
   let sides = "";
-  function attach(r) {
-    for (const c of caps) { const v = r.clip[c.name] || ""; if (v.startsWith("translate:")) { c.el.style.translate = `${v.slice(10)}px 0`; continue; } if (c.name === "said") c.el.style.translate = ""; if (c.clip !== v) { c.clip = v; c.el.style.clipPath = v === "none" ? "" : v; } }
-    kinds.forEach((el, i) => { const q = r.slots?.[i]; el.style.opacity = q ? q.k.toFixed(3) : 0; if (q) { el.style.setProperty("--w", `${q.w.toFixed(1)}px`); el.style.transform = `translate3d(${q.x.toFixed(1)}px,${(q.y + 12 + (1 - q.k) * 14).toFixed(1)}px,0)`; } });
-    const L = lum(r.bar(60)) < 0.2, R = lum(r.bar(vw - 90)) < 0.2, key = `${L}${R}`; if (key !== sides) { sides = key; left.classList.toggle("lit", L); right.forEach((e) => e.classList.toggle("lit", R)); }
+  function draw(s) {
+    const { i, k } = s, r = st.render(s, still || calm ? Math.max(clock, 3) : clock), name = SCENES[i], coming = SCENES[i + 1];
+    for (const n of SCENES) { if (n === "foot") continue; let a = n === name ? 1 - ramp(k, 0, n === "hero" ? 0.18 : 0.28) : n === coming ? ramp(k, 0.7, 0.98) : 0; if (n === "claim" && (name === "foot" || (name === "claim" && k > 0))) a = cover ? 1 - (name === "foot" ? 1 : ramp(k, 0, 0.3)) : 1; const el = caps[n]; if (el.a !== a) { el.a = a; el.toggleAttribute("data-off", a <= 0.01); inner[n].style.opacity = a.toFixed(3); inner[n].style.transform = n === coming && a < 1 && !still ? `translate3d(0,${((1 - a) * 12).toFixed(1)}px,0)` : ""; if (n === "faq") $("h2", el).style.opacity = view.style.opacity = a.toFixed(3); } }
+    { const p = name === "said" ? Math.max(s.u, clamp(k / 0.1)) : coming === "said" ? s.v : 0, m = words.length; words.forEach((el, j) => { el.style.opacity = smooth((p - (j / m) * 0.72) / 0.28).toFixed(3); }); }
+    { const f = name === "foot" ? 1 : coming === "foot" ? smooth(k) : 0; caps.foot.style.transform = `translate3d(0,${(vh - footH * f).toFixed(1)}px,0)`; caps.foot.toggleAttribute("data-off", f <= 0); }
+    const L = lum(r.bar(60)) < 0.2, R = lum(r.bar(vw - 90)) < 0.2, B = lum(r.page) < 0.2, key = `${L}${R}${B}`; if (key !== sides) { sides = key; left.classList.toggle("lit", L); right.forEach((e) => e.classList.toggle("lit", R)); next.classList.toggle("lit", B); }
+    next.toggleAttribute("data-off", i >= N - 2 && (i === N - 1 || k > 0.06));
   }
 
-  const max = Math.min(devicePixelRatio || 1, 2), st = createStage({ canvas: $("#stage"), lang: root.lang, dpr: max });
-  let s = goal(), last = performance.now(), prev = -1, w = 0, h = 0, clock = 0, dpr = max, slow = 0, calm = false;
-  const draw = (s, t) => { captions(s); attach(st.render(s, t)); };
-  const size = (force) => { if (!force && stageEl.clientWidth === w && stageEl.clientHeight === h) return; w = stageEl.clientWidth; h = stageEl.clientHeight; kinds.forEach((el) => el.style.setProperty("--w", `${(vw = w, w / h < 0.85 ? (w - 54) / 2 : w * 0.205).toFixed(0)}px`)); st.resize(w, h, measure()); prev = -1; draw(s, clock); };
-  size(); addEventListener("resize", () => size());
-  // Eine Antwort macht die Liste länger: Der Film bekommt an dieser Stelle mehr Weg
-  questions.forEach((q) => q.addEventListener("toggle", () => { st.resize(w, h, measure()); prev = -1; }));
+  // Ein Zeitschritt in Sekunden
+  function step(dt) {
+    if (stageEl.clientWidth !== vw || stageEl.clientHeight !== vh || wants() !== mode) layout();
+    if (!calm) clock += dt;
+    if (mode === "pages") {
+      if (anim) { anim.t += dt; const p = clamp(anim.t / anim.d); x = anim.from + (anim.to - anim.from) * (1 - Math.pow(1 - p, 1.7)); if (p >= 1) { x = anim.to; anim = null; } }
+      for (const n in INNER) { const j = SCENES.indexOf(n); if (x <= j - 0.98) u[n] = 0; else if (x >= j + 0.5) u[n] = 1; else if (Math.abs(x - j) < 0.03) u[n] = Math.min(1, (u[n] || 0) + dt / INNER[n].zeit); }
+    } else {
+      const to = goal(); if (Math.abs(to - raw) > 1e-4) { raw = to; idle = 0; } else idle += dt;
+      if (!hold && idle > 0.32 && Math.abs(raw - Math.round(raw)) > 1e-3) hold = { n: nearest(raw), from: raw };
+      if (hold && !(hold.n > hold.from ? raw >= hold.from - 0.06 && raw < hold.n : raw <= hold.from + 0.06 && raw > hold.n)) hold = null;
+      const aim = hold ? hold.n : raw; x += (aim - x) * (1 - Math.exp(-dt / (hold ? 0.2 : 0.105))); if (Math.abs(aim - x) < 4e-4) x = aim;
+    }
+    draw(state());
+  }
+
+  /* ---------- Bedienung ---------- */
+  next.addEventListener("click", () => go(here() + 1));
+  // Wischen: das Bild folgt dem Finger, hoch und runter oder seitlich. Eine Geste, eine Szene. Unterwegs greifbar
+  stageEl.addEventListener("touchstart", (e) => { if (mode !== "pages" || busy) return; if (e.touches.length > 1) { if (drag?.on) settle(); drag = null; return; } const t = e.touches[0]; drag = { x: t.clientX, y: t.clientY, at: x, box: e.target.closest(".faq-view,footer"), v: 0, last: 0, time: e.timeStamp }; }, { passive: true });
+  stageEl.addEventListener("touchmove", (e) => {
+    if (!drag) return; const t = e.touches[0], dx = t.clientX - drag.x, dy = t.clientY - drag.y;
+    if (!drag.on) {
+      if (Math.hypot(dx, dy) < 7) return; drag.side = Math.abs(dx) > Math.abs(dy) * 1.2; const b = drag.box; if (b && !drag.side && (dy < 0 ? b.scrollTop + b.clientHeight < b.scrollHeight - 1 : b.scrollTop > 0)) { drag = null; return; } // die Liste rollt erst selbst zu Ende
+      drag.on = true; drag.at = x; drag.zero = drag.side ? dx : dy; anim = null; menu(false);
+    }
+    if (e.cancelable) e.preventDefault(); const d = -((drag.side ? dx : dy) - drag.zero) / (drag.side ? vw : vh) * 1.15, whole = Math.abs(drag.at - Math.round(drag.at)) < 1e-3, lo = whole ? Math.round(drag.at) - 1 : Math.floor(drag.at), hi = whole ? Math.round(drag.at) + 1 : Math.ceil(drag.at), dt = Math.max(1, e.timeStamp - drag.time);
+    drag.v = drag.v * 0.4 + ((d - drag.last) / dt) * 600; drag.last = d; drag.time = e.timeStamp; drag.lo = Math.max(0, lo); drag.hi = Math.min(N - 1, hi); if (!still) x = clamp(drag.at + d, drag.lo, drag.hi);
+  }, { passive: false });
+  const settle = () => { const { last, v, lo, hi, at } = drag, way = Math.abs(last) < 0.05 && Math.abs(v) < 0.25 ? 0 : Math.sign(Math.abs(v) > 0.25 ? v : last), back = Math.round(at); drag = null; const to = way > 0 ? hi : way < 0 ? lo : back; still ? place(to) : slide(to); };
+  ["touchend", "touchcancel"].forEach((n) => stageEl.addEventListener(n, () => { if (drag?.on) settle(); drag = null; }, { passive: true }));
+  // Schmales Fenster am PC: ein Dreh am Rad, eine Szene
+  { let quiet = 0, lock = 0, was = 0; stageEl.addEventListener("wheel", (e) => { if (mode !== "pages" || e.ctrlKey) return; const b = e.target.closest(".faq-view,footer"), d = Math.abs(e.deltaY) > Math.abs(e.deltaX) ? e.deltaY : e.deltaX; if (b && (d > 0 ? b.scrollTop + b.clientHeight < b.scrollHeight - 1 : b.scrollTop > 0)) { lock = e.timeStamp + 250; return; } e.preventDefault(); const fresh = e.timeStamp - quiet > 140 || Math.abs(d) > was * 1.6 + 8; quiet = e.timeStamp; was = Math.abs(d); if (Math.abs(d) < 4 || !fresh || e.timeStamp < lock) return; lock = e.timeStamp + 620; go(here() + Math.sign(d)); }, { passive: false }); }
+  addEventListener("keydown", (e) => { if (mode !== "pages" || e.altKey || e.ctrlKey || e.metaKey) return; const press = e.target.closest?.("a,button,summary"), d = { ArrowDown: 1, ArrowRight: 1, PageDown: 1, ArrowUp: -1, ArrowLeft: -1, PageUp: -1 }[e.key] || (e.key === " " && !press ? (e.shiftKey ? -1 : 1) : 0); if (d) { e.preventDefault(); go(here() + d); } });
   if (matchMedia("(hover:hover)").matches) { addEventListener("pointermove", (e) => st.setPointer({ x: e.clientX, y: e.clientY }), { passive: true }); document.addEventListener("pointerleave", () => st.setPointer(null)); }
-  // Sprungmarken und Tastatur führen an die passende Stelle im Film
-  const jump = (id, smoothly = true) => { if (!(id in T.goto)) return false; scrollTo({ top: track.offsetTop + T.goto[id] * vh, behavior: smoothly ? "smooth" : "instant" }); return true; };
-  addEventListener("click", (e) => { const a = e.target.closest?.("a[href^='#']"); if (a && jump(a.hash.slice(1))) { e.preventDefault(); history.replaceState(null, "", a.hash); } });
-  stageEl.addEventListener("focusin", (e) => { stageEl.scrollTop = 0; view.scrollTop = 0; if (!e.target.closest("[data-off]")) return; jump({ hero: "film", foot: "fuss", claim: "app-holen", teams: "teams", faq: "faq" }[e.target.closest("[data-cap]")?.dataset.cap], false); });
-  if (location.hash) jump(location.hash.slice(1), false);
-  const stop = $(".calm"), label = stop.textContent; stop.addEventListener("click", () => { calm = !calm; stop.textContent = calm ? stop.dataset.go : label; });
-  window.__film = { st, draw, size, get T() { return T; } };
+  addEventListener("click", (e) => { const id = e.target.closest?.("a[href^='#']")?.hash.slice(1); if (id in GOTO) { e.preventDefault(); go(GOTO[id]); history.replaceState(null, "", `#${id}`); } });
+  stageEl.addEventListener("focusin", (e) => { stageEl.scrollTop = scroller.scrollTop = 0; const c = e.target.closest("[data-cap]"); if (c?.hasAttribute("data-off")) go(SCENES.indexOf(c.dataset.cap), false); });
+  { const stop = $(".calm"), label = stop.textContent; stop.addEventListener("click", () => { calm = !calm; stop.textContent = calm ? stop.dataset.go : label; st.setStill(calm || still); }); }
+  reduced.addEventListener("change", () => layout());
+
+  layout(GOTO[location.hash.slice(1)] || 0); draw(state());
+  window.__film = { st, step, go, place, SCENES, plan, get x() { return x; }, get mode() { return mode; }, set clock(v) { clock = v; }, get vh() { return vh; }, set x(v) { x = raw = v; } };
   if (window.__manual) return;
+  let last = performance.now(), slow = 0;
   (function loop(now) {
-    requestAnimationFrame(loop); if (document.hidden) { last = now; return; }
-    const real = now - last, dt = Math.min(real, 100); last = now; if (!calm) clock += dt / 1000;
-    s += (goal() - s) * (1 - Math.exp(-dt / 105)); if (calm && Math.abs(s - prev) < 1e-4) return;
-    prev = s; draw(s, clock); if (clock > 1.8 && clock < 20) st.warm(); // Karten für die Übersicht vorbereiten, eine je Bild
-    slow = slow * 0.95 + (real > 22 ? 1 : 0) * 0.05; if (slow > 0.6 && dpr > 1 && clock > 3) { dpr = Math.max(1, dpr - 0.5); slow = 0; st.setRatio(dpr); size(true); }
+    requestAnimationFrame(loop); const real = now - last; last = now; if (document.hidden) return; step(clamp(real, 0, 100) / 1000); if (clock > 1.8 && clock < 30) st.warm(); // Karten für die Übersicht vorbereiten, eine je Bild
+    slow = slow * 0.95 + (real > 22 ? 1 : 0) * 0.05; if (slow > 0.6 && dpr > 1 && clock > 3) { dpr = Math.max(1, dpr - 0.5); slow = 0; st.setRatio(dpr); layout(); }
   })(last);
 }
-if (root.classList.contains("film")) Promise.all([["400 20px Inter"], ["600 20px Inter"], ["700 20px Inter"], ["600 20px 'Inter Display'"], ["600 20px Fraunces"]].map(([f]) => document.fonts.load(f))).finally(film);
+const fonts = ["400 20px Inter", "600 20px Inter", "700 20px Inter", "600 20px 'Inter Display'", "600 20px Fraunces"];
+if (window.sapaudeMode()) Promise.all(fonts.map((f) => document.fonts.load(f))).finally(start);
+else ["resize", "orientationchange"].forEach((e) => addEventListener(e, () => window.sapaudeMode() && location.reload()));

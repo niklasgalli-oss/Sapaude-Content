@@ -175,17 +175,18 @@
   ]
 }
   </script>
-  <script>if(!matchMedia("(prefers-reduced-motion: reduce),(max-height: 599px) and (min-aspect-ratio: 17/20),(max-height: 479px)").matches)document.documentElement.classList.add("film")</script>
+  <script>window.sapaudeMode=function(){var m=function(q){return matchMedia(q).matches},w=innerWidth,h=innerHeight,touch=m("(pointer: coarse)")||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);if(!touch&&m("(prefers-reduced-motion: reduce)"))return"";return!touch&&w>=1000&&h>=600&&w/h>=1.15?"film":"pages"};(function(m,c){if(m)c.add("film");if(m=="pages"){c.add("pages");if(innerWidth/innerHeight<.95)c.add("tall")}})(sapaudeMode(),document.documentElement.classList)</script>
   <script type="module" src="../start.js"></script>
 </head>
 <body>
 <a class="skip" href="#karten">Skip to content</a>
 <header class="nav" id="nav">
   <a class="brand" href="./" aria-label="sapaude.">sapaude<i aria-hidden="true"></i></a>
-  <nav aria-label="Navigation" id="menu"><a href="#karten">Cards</a><a href="#suche">Search</a><a href="#level">AI level</a><a href="#faq">Questions</a><a href="../" hreflang="de" lang="de">Deutsch</a></nav>
+  <nav aria-label="Navigation" id="menu"><a href="#karten">Cards</a><a href="#suche">Search</a><a href="#level">AI level</a><a href="#faq">Questions</a><a href="../" hreflang="de" lang="de">Deutsch</a><div class="store"><a class="badge ios" href="https://apps.apple.com/app/sapaude/id6825464359"><img src="../assets/app-store-badge-en.svg" alt="Download on the App Store" width="144" height="48"></a><a class="badge play" href="https://play.google.com/store/apps/details?id=app.sapaude&amp;hl=en"><img src="../assets/start/google-play-badge-en.png" alt="Get it on Google Play" width="186" height="72"></a></div></nav>
   <a class="pill" href="#app-holen">Get the app</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
 </header>
+<div id="scroll">
 <div class="film-track" id="film">
 <div class="stage">
 <canvas id="stage" aria-hidden="true"></canvas>
@@ -197,11 +198,11 @@
   <section class="cap mid" data-cap="one">
     <div class="in"><h2>Every card explains exactly one idea.</h2><p>A drawn scene shows it, a short text puts it in context.</p></div><img class="still" src="../assets/start/still-one-en.webp" alt="The app with the card What UI motion does." width="1200" height="900" loading="lazy">
   </section>
-  <section class="cap said" data-cap="said">
-    <div class="in"><p class="lead">It always ends with what you can do with it.</p><p class="big">Now you can tell whether an animation gives direction or only decorates.</p></div>
+  <section class="cap said mid" data-cap="said">
+    <div class="in"><h2>Now you can tell whether an animation gives direction or only decorates.</h2><p>It always ends with what you can do with it.</p></div>
   </section>
-  <section class="cap mid wine3" data-cap="side">
-    <div class="in"><h2>Sideways takes you deeper.</h2><p>The next card stays on the topic and gets more precise.</p></div><img class="still" src="../assets/start/still-side-en.webp" alt="The card Interruptible transitions, two levels deeper in the same topic." width="1200" height="900" loading="lazy">
+  <section class="cap mid wine2" data-cap="side">
+    <div class="in"><h2>Sideways takes you deeper.</h2><p>The next card stays on the topic and gets more precise.</p></div><img class="still" src="../assets/start/still-side-en.webp" alt="The card Duration and curve, one level deeper in the same topic." width="1200" height="900" loading="lazy">
   </section>
   <section class="cap mid olive" data-cap="next">
     <div class="in"><h2>Up opens the next topic.</h2><p>Down takes you back to the previous card.</p></div><img class="still" src="../assets/start/still-next-en.webp" alt="The card What leaves the window is gone." width="1200" height="900" loading="lazy">
@@ -271,6 +272,8 @@
     <p class="fine">This page sets no cookies and loads no third-party trackers. Some content is generated or assisted by AI. The cards and profiles shown are examples. Apple, App Store, and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. Google Play is a trademark of Google LLC.</p>
   </div>
 </footer>
+<button class="next" type="button"><span>Next</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
 </div>
 </div>
 </body>

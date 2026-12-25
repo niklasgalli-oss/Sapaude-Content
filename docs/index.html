@@ -175,17 +175,18 @@
   ]
 }
   </script>
-  <script>if(!matchMedia("(prefers-reduced-motion: reduce),(max-height: 599px) and (min-aspect-ratio: 17/20),(max-height: 479px)").matches)document.documentElement.classList.add("film")</script>
+  <script>window.sapaudeMode=function(){var m=function(q){return matchMedia(q).matches},w=innerWidth,h=innerHeight,touch=m("(pointer: coarse)")||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);if(!touch&&m("(prefers-reduced-motion: reduce)"))return"";return!touch&&w>=1000&&h>=600&&w/h>=1.15?"film":"pages"};(function(m,c){if(m)c.add("film");if(m=="pages"){c.add("pages");if(innerWidth/innerHeight<.95)c.add("tall")}})(sapaudeMode(),document.documentElement.classList)</script>
   <script type="module" src="start.js"></script>
 </head>
 <body>
 <a class="skip" href="#karten">Zum Inhalt</a>
 <header class="nav" id="nav">
   <a class="brand" href="./" aria-label="sapaude.">sapaude<i aria-hidden="true"></i></a>
-  <nav aria-label="Navigation" id="menu"><a href="#karten">Karten</a><a href="#suche">Suche</a><a href="#level">KI-Level</a><a href="#faq">Fragen</a><a href="en/" hreflang="en" lang="en">English</a></nav>
+  <nav aria-label="Navigation" id="menu"><a href="#karten">Karten</a><a href="#suche">Suche</a><a href="#level">KI-Level</a><a href="#faq">Fragen</a><a href="en/" hreflang="en" lang="en">English</a><div class="store"><a class="badge ios" href="https://apps.apple.com/app/sapaude/id6825464359"><img src="assets/app-store-badge-de.svg" alt="Laden im App Store" width="144" height="48"></a><a class="badge play" href="https://play.google.com/store/apps/details?id=app.sapaude&amp;hl=de"><img src="assets/start/google-play-badge-de.png" alt="Jetzt bei Google Play" width="186" height="72"></a></div></nav>
   <a class="pill" href="#app-holen">App holen</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü"><span></span><span></span></button>
 </header>
+<div id="scroll">
 <div class="film-track" id="film">
 <div class="stage">
 <canvas id="stage" aria-hidden="true"></canvas>
@@ -197,11 +198,11 @@
   <section class="cap mid" data-cap="one">
     <div class="in"><h2>Jede Karte erklärt genau eine Idee.</h2><p>Eine gezeichnete Szene zeigt sie, ein kurzer Text ordnet sie ein.</p></div><img class="still" src="assets/start/still-one-de.webp" alt="Die App mit der Karte Was UI Motion leistet." width="1200" height="900" loading="lazy">
   </section>
-  <section class="cap said" data-cap="said">
-    <div class="in"><p class="lead">Am Ende steht immer, was du damit anfangen kannst.</p><p class="big">Damit kannst du prüfen, ob eine Animation Orientierung gibt oder nur schmückt.</p></div>
+  <section class="cap said mid" data-cap="said">
+    <div class="in"><h2>Damit kannst du prüfen, ob eine Animation Orientierung gibt oder nur schmückt.</h2><p>Am Ende steht immer, was du damit anfangen kannst.</p></div>
   </section>
-  <section class="cap mid wine3" data-cap="side">
-    <div class="in"><h2>Seitwärts gehst du tiefer.</h2><p>Die nächste Karte bleibt beim Thema und wird genauer.</p></div><img class="still" src="assets/start/still-side-de.webp" alt="Die Karte Unterbrechbare Übergänge, zwei Ebenen tiefer im selben Thema." width="1200" height="900" loading="lazy">
+  <section class="cap mid wine2" data-cap="side">
+    <div class="in"><h2>Seitwärts gehst du tiefer.</h2><p>Die nächste Karte bleibt beim Thema und wird genauer.</p></div><img class="still" src="assets/start/still-side-de.webp" alt="Die Karte Dauer und Kurve, eine Ebene tiefer im selben Thema." width="1200" height="900" loading="lazy">
   </section>
   <section class="cap mid olive" data-cap="next">
     <div class="in"><h2>Hoch öffnet das nächste Thema.</h2><p>Runter bringt dich zur vorherigen Karte zurück.</p></div><img class="still" src="assets/start/still-next-de.webp" alt="Die Karte Was aus dem Fenster fällt, ist weg." width="1200" height="900" loading="lazy">
@@ -271,6 +272,8 @@
     <p class="fine">Diese Seite setzt keine Cookies und lädt keine Tracker von Dritten. Teile der Inhalte werden mit KI erstellt oder unterstützt. Die gezeigten Karten und Profile sind Beispiele. Apple, App Store und iPhone sind Marken von Apple Inc., eingetragen in den USA und anderen Ländern. Google Play ist eine Marke von Google LLC.</p>
   </div>
 </footer>
+<button class="next" type="button"><span>Weiter</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
 </div>
 </div>
 </body>

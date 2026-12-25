@@ -75,7 +75,7 @@ const S = {
     const vis = 1 - off; if (vis <= 0) return; g.globalAlpha = vis; text(g, tx.before, 39, 184, 20, 600, C.paper, { track: -0.02 });
     const wild = [[45, 217, 119, 211], [118, 211, 161, 218], [53, 243, 167, 249], [41, 268, 93, 261], [117, 273, 173, 278], [50, 301, 146, 296], [105, 328, 173, 320], [43, 333, 78, 338], [59, 360, 147, 363]];
     const wide = 1 - io(p * 1.25); wild.forEach(([a, b, c, d], i) => { const k = 1 + wide * 0.98, dx = 41 + (a - 41) * k, ex = 41 + (c - 41) * k; line(g, [[dx, b], [ex, d]], 10, "rgba(176,173,163,.92)"); });
-    g.save(); g.beginPath(); g.rect(mid, y, 400, h); g.clip(); text(g, tx.after, 217, 184, 20, 600, C.ink, { track: -0.02 }); g.restore();
+    { const a = ramp(p, 0.56, 0.74); if (a > 0) { g.globalAlpha = vis * a; text(g, tx.after, 217, 184, 20, 600, C.ink, { track: -0.02 }); g.globalAlpha = vis; } }
     [0, 1, 2].forEach((r) => { const yy = 231 + r * 55, k = ramp(p, 0.42 + r * 0.13, 0.66 + r * 0.13); if (k > 0) { const s = spring(k); dot(g, 232, yy, 15 * s, C.ink); g.save(); g.translate(232, yy); g.scale(s, s); line(g, [[-5.5, 0.5], [-1.5, 4.5], [6, -4]], 3, C.paper); g.restore(); }
       [[wild[r * 3], [262, yy - 7, 262 + [87, 69, 80][r], yy - 7], C.ink], [wild[r * 3 + 1], [262, yy + 9, 262 + [48, 58, 37][r], yy + 9], C.mute]].forEach(([a, b, c], n) => { const q = io((p - 0.3 - r * 0.1 - n * 0.05) / 0.36); if (q <= 0) return; const arc = Math.sin(q * Math.PI) * -26; line(g, [[lerp(a[0], b[0], q), lerp(a[1], b[1], q) + arc], [lerp(a[2], b[2], q), lerp(a[3], b[3], q) + arc * 0.7]], 10, mix("#B0ADA3", c, q)); }); });
     g.globalAlpha = 1;
@@ -87,7 +87,7 @@ const S = {
     a.forEach((w, i) => { const r = L(w, b[i]); rr(g, ...r, C.ink); if (i < 2) [0, 1, 2].forEach((n) => dot(g, r[0] + lerp(14, 22, k) + n * lerp(11.5, 15, k), r[1] + lerp(15, 21, k), lerp(3.6, 4.6, k), "#7B7774")); else rr(g, r[0] + r[2] / 2 - lerp(16, 23, k), r[1] + lerp(11, 14, k), lerp(32, 46, k), lerp(9, 12, k), 6, "#7B7774"); });
     a.forEach((w, i) => { const x = w[0] + w[2] / 2 - 29.5, ys = [181, 240, 299]; if (fade > 0) { g.globalAlpha = fade; ys.forEach((y, n) => n && rr(g, x, y, 59, 39, 9, ["", "#6E6A67", "#403F3B"][n])); g.globalAlpha = 1; }
       const c = (t + i * 0.35) % 5.4, f = [(x) => io(x), (x) => spring(x), (x) => out(x)][i]; const yy = fade > 0 ? lerp(181, 299, c < 1.2 ? f(c / 1.2) : c < 2.7 ? 1 : c < 3.9 ? 1 - f((c - 2.7) / 1.2) : 0) : 181; const q = [x, lerp(181, yy, fade), 59, 39, 9], z = [...to[i], 14], d = io((m - i * 0.06) / 0.88), r = q.map((v, n) => lerp(v, z[n], d)); rr(g, ...r, C.paper);
-      const lx = lerp(w[0] + w[2] / 2, to[i][0] + to[i][2] / 2, d), ly = lerp(380, to[i][1] + 33, d); text(g, names[i], lx, ly, lerp(23, 24.5, d), 600, d > 0.62 ? C.ink : C.paper, { track: -0.025, align: "center" }); });
+      const lx = lerp(w[0] + w[2] / 2, to[i][0] + to[i][2] / 2, d), ly = lerp(380, to[i][1] + 33, d); const na = Math.max(1 - ramp(m, 0, 0.25), ramp(m, 0.72, 0.95)); if (na > 0) { g.globalAlpha = na; text(g, names[i], lx, ly, lerp(23, 24.5, d), 600, d > 0.62 ? C.ink : C.paper, { track: -0.025, align: "center" }); g.globalAlpha = 1; } });
     const w = ramp(m, 0.7, 1); if (w > 0) { g.globalAlpha = w; text(g, tx.web, 41, 391, 21.5, 600, "#B4B1A7", { track: -0.015 }); text(g, tx.app, 302.5, 391, 21.5, 600, "#B4B1A7", { track: -0.015, align: "center" }); g.globalAlpha = 1; }
   },
   // Der Tipp unterbricht die Fahrt, die Bewegung kehrt um

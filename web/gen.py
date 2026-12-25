@@ -5,7 +5,7 @@ T={
 'de':dict(f='index.html',up='',url='https://sapaude.app/',loc=('de_DE','en_GB'),og='og-de.png',ogalt='Sapaude. Veni, vidi, KI.',wid='https://sapaude.app/#website',
  title='Sapaude | KI verstehen, Karte für Karte',desc='Sapaude ist der ruhige Feed für KI. Eine Karte, eine Idee, ein Satz, den du anwenden kannst. Für iPhone und Android, auf Deutsch und Englisch.',
  feats=['Feed aus einzelnen Karten: Erklärung, Übersicht, Heute, Anwendung','Hoch zum nächsten Thema, seitwärts tiefer ins selbe Thema','Suche, die einen Themen-Feed öffnet','KI-Level im Profil','Deutsch und Englisch'],
- skip='Zum Inhalt',nav=[('karten','Karten'),('suche','Suche'),('level','KI-Level'),('faq','Fragen')],lang='<a href="en/" hreflang="en" lang="en">English</a>',menu='Menü',navl='Navigation',get='App holen',
+ skip='Zum Inhalt',nav=[('karten','Karten'),('suche','Suche'),('level','KI-Level'),('faq','Fragen')],lang='<a href="en/" hreflang="en" lang="en">English</a>',next_='Weiter',menu='Menü',navl='Navigation',get='App holen',
  ios='Laden im App Store',play='Jetzt bei Google Play',
  h1='Der Feed, der dir KI erklärt.',sub='Eine Karte, eine Idee, ein Satz, den du anwenden kannst.',
  one=('Jede Karte erklärt genau eine Idee.','Eine gezeichnete Szene zeigt sie, ein kurzer Text ordnet sie ein.'),
@@ -18,8 +18,7 @@ T={
  search=('Such ein Thema, und du bekommst einen Feed.','Statt einer Trefferliste öffnen sich Karten zu genau diesem Thema.'),
  where=('Tools und Creator im Überblick.','Im Themen-Feed liegen auch Übersichten. Sie zeigen, was wofür passt.'),
  level=('Dein KI-Level steht da, wo sonst Follower stehen.','Es wächst mit jeder Karte, fällt nie und schaltet nichts frei.','Beispielprofil'),
- tm='Artikel 4 des EU AI Act verlangt von Unternehmen, die KI‑Kompetenz ihrer Mitarbeitenden zu fördern. Sapaude for Teams hilft dabei. Bald verfügbar.',wl='Auf die Warteliste',wls='Warteliste',
- alt=dict(hero='Ein kleines schwarzes Quadrat zieht eine Spur und wird zur hellen Karte.',one='Die App mit der Karte Was UI Motion leistet.',side='Die Karte Unterbrechbare Übergänge, zwei Ebenen tiefer im selben Thema.',next='Die Karte Was aus dem Fenster fällt, ist weg.',kinds='Vier Karten nebeneinander: Erklärung, Übersicht, Heute und Anwendung.',order='Links ungeordnete Notizen, rechts drei abgehakte Beschlüsse.',search='Die Übersicht Motion Libraries mit GSAP, Motion und Animated.',where='Die Karte Welche Library wohin passt.',level='Ein Profil mit KI-Level 14 und vier Themenfeldern als Balken.'),
+ alt=dict(hero='Ein kleines schwarzes Quadrat zieht eine Spur und wird zur hellen Karte.',one='Die App mit der Karte Was UI Motion leistet.',side='Die Karte Dauer und Kurve, eine Ebene tiefer im selben Thema.',next='Die Karte Was aus dem Fenster fällt, ist weg.',kinds='Vier Karten nebeneinander: Erklärung, Übersicht, Heute und Anwendung.',order='Links ungeordnete Notizen, rechts drei abgehakte Beschlüsse.',search='Die Übersicht Motion Libraries mit GSAP, Motion und Animated.',where='Die Karte Welche Library wohin passt.',level='Ein Profil mit KI-Level 14 und vier Themenfeldern als Balken.'),
  fq='Häufige Fragen',faq=[
  ('Was ist Sapaude?','Sapaude ist ein ruhiger Feed für KI. Jede Karte erklärt eine Idee mit einer gezeichneten Szene, einem kurzen Text und einem Satz, den du anwenden kannst. Hoch öffnet das nächste Thema, seitwärts geht es tiefer in dasselbe Thema, runter zurück zur vorherigen Karte.'),
  ('Für wen ist Sapaude?','Für Leute, die KI verstehen wollen, ohne vom Fachjargon erschlagen zu werden. Für den Anfang genauso wie für alle, die KI schon im Beruf nutzen und genauer hinschauen wollen.'),
@@ -34,7 +33,7 @@ T={
 'en':dict(f='en/index.html',up='../',url='https://sapaude.app/en/',loc=('en_GB','de_DE'),og='og.png',ogalt='Sapaude. Be brave. Get smart.',wid='https://sapaude.app/en/#website',
  title='Sapaude | Understand AI, card by card',desc='Sapaude is the calm feed for AI. One card, one idea, one sentence you can use. For iPhone and Android, in German and English.',
  feats=['A feed of single cards: Explanation, Overview, Today, In use','Up for the next topic, sideways to go deeper','Search that opens a topic feed','AI level in the profile','German and English'],
- skip='Skip to content',nav=[('karten','Cards'),('suche','Search'),('level','AI level'),('faq','Questions')],lang='<a href="../" hreflang="de" lang="de">Deutsch</a>',menu='Menu',navl='Navigation',get='Get the app',
+ skip='Skip to content',nav=[('karten','Cards'),('suche','Search'),('level','AI level'),('faq','Questions')],lang='<a href="../" hreflang="de" lang="de">Deutsch</a>',next_='Next',menu='Menu',navl='Navigation',get='Get the app',
  ios='Download on the App Store',play='Get it on Google Play',
  h1='The feed that explains AI.',sub='One card, one idea, one sentence you can use.',
  one=('Every card explains exactly one idea.','A drawn scene shows it, a short text puts it in context.'),
@@ -47,8 +46,7 @@ T={
  search=('Search a topic and you get a feed.','Instead of a list of results, cards on exactly that topic open up.'),
  where=('Tools and creators at a glance.','Topic feeds hold overviews too. They show what fits where.'),
  level=('Your AI level sits where followers usually do.','It grows with every card, never drops, and unlocks nothing.','Sample profile'),
- tm='Article 4 of the EU AI Act asks companies to take measures that support AI literacy among their staff. Sapaude for Teams helps with that. Coming soon.',wl='Join the waitlist',wls='waitlist',
- alt=dict(hero='A small black square draws a trail and becomes a light card.',one='The app with the card What UI motion does.',side='The card Interruptible transitions, two levels deeper in the same topic.',next='The card What leaves the window is gone.',kinds='Four cards side by side: Explanation, Overview, Today, and In use.',order='Messy notes on the left, three ticked decisions on the right.',search='The overview Motion libraries with GSAP, Motion, and Animated.',where='The card Which library goes where.',level='A profile with AI level 14 and four topics as bars.'),
+ alt=dict(hero='A small black square draws a trail and becomes a light card.',one='The app with the card What UI motion does.',side='The card Duration and curve, one level deeper in the same topic.',next='The card What leaves the window is gone.',kinds='Four cards side by side: Explanation, Overview, Today, and In use.',order='Messy notes on the left, three ticked decisions on the right.',search='The overview Motion libraries with GSAP, Motion, and Animated.',where='The card Which library goes where.',level='A profile with AI level 14 and four topics as bars.'),
  fq='Common questions',faq=[
  ('What is Sapaude?','Sapaude is a calm feed for AI. Every card explains one idea with a drawn scene, a short text, and one sentence you can use. Up opens the next topic, sideways goes deeper into the same topic, down takes you back to the previous card.'),
  ('Who is Sapaude for?','For people who want to understand AI without being buried in jargon. For complete beginners, and for anyone who already uses AI at work and wants to look closer.'),
@@ -60,6 +58,8 @@ T={
  claim='Be brave. Get smart.',end='Open Sapaude and start with one card.',
  foot=[('Sapaude',[('about/','About'),('press/','Press'),('support/','Support'),('https://www.instagram.com/sapaude.app/','Instagram')]),('Look up',[('glossary/','Glossary'),('briefing/','Text archive')]),('Legal',[('../impressum/','Impressum'),('privacy/','Privacy'),('delete-data/','Delete your data'),('terms/','Terms')])],
  fine='This page sets no cookies and loads no third-party trackers. Some content is generated or assisted by AI. The cards and profiles shown are examples. Apple, App Store, and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. Google Play is a trademark of Google LLC.',stop='Pause motion',go='Resume motion')}
+# Welche Fassung passt, entscheidet die Seite selbst: Eingabeart, Breite, Höhe. Das iPad meldet sich als Mac, hat aber Touch
+MODE='''window.sapaudeMode=function(){var m=function(q){return matchMedia(q).matches},w=innerWidth,h=innerHeight,touch=m("(pointer: coarse)")||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);if(!touch&&m("(prefers-reduced-motion: reduce)"))return"";return!touch&&w>=1000&&h>=600&&w/h>=1.15?"film":"pages"};(function(m,c){if(m)c.add("film");if(m=="pages"){c.add("pages");if(innerWidth/innerHeight<.95)c.add("tall")}})(sapaudeMode(),document.documentElement.classList)'''
 APP='https://apps.apple.com/app/sapaude/id6825464359'
 def page(l,t):
     up=t['up'];E=html.escape;play=f'https://play.google.com/store/apps/details?id=app.sapaude&hl={l}'
@@ -79,7 +79,6 @@ def page(l,t):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="robots" content="noindex">
   <meta name="apple-itunes-app" content="app-id=6825464359">
   <title>{t['title']}</title>
   <meta name="description" content="{t['desc']}">
@@ -116,17 +115,18 @@ def page(l,t):
   <script type="application/ld+json">
 {json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False,indent=2)}
   </script>
-  <script>if(!matchMedia("(prefers-reduced-motion: reduce),(max-height: 599px) and (min-aspect-ratio: 17/20),(max-height: 479px)").matches)document.documentElement.classList.add("film")</script>
+  <script>{MODE}</script>
   <script type="module" src="{up}start.js"></script>
 </head>
 <body>
 <a class="skip" href="#karten">{t['skip']}</a>
 <header class="nav" id="nav">
   <a class="brand" href="./" aria-label="sapaude.">sapaude<i aria-hidden="true"></i></a>
-  <nav aria-label="{t['navl']}" id="menu">{''.join(f'<a href="#{i}">{n}</a>' for i,n in t['nav'])}{t['lang']}</nav>
+  <nav aria-label="{t['navl']}" id="menu">{''.join(f'<a href="#{i}">{n}</a>' for i,n in t['nav'])}{t['lang']}{store}</nav>
   <a class="pill" href="#app-holen">{t['get']}</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="{t['menu']}"><span></span><span></span></button>
 </header>
+<div id="scroll">
 <div class="film-track" id="film">
 <div class="stage">
 <canvas id="stage" aria-hidden="true"></canvas>
@@ -135,10 +135,10 @@ def page(l,t):
     <div class="in"><h1>{t['h1']}</h1><p>{t['sub']}</p>{store}</div>{still('hero',False)}
   </section>
   <div id="karten"></div>
-{cap('one',*t['one'],cls='mid')}  <section class="cap said" data-cap="said">
-    <div class="in"><p class="lead">{t['said']}</p><p class="big">{t['use']}</p></div>
+{cap('one',*t['one'],cls='mid')}  <section class="cap said mid" data-cap="said">
+    <div class="in"><h2>{t['use']}</h2><p>{t['said']}</p></div>
   </section>
-{cap('side',*t['side'],cls='mid wine3')}{cap('next',*t['next'],cls='mid olive')}{cap('map',*t['map'],cls='mid dark',pic=False)}  <section class="cap kinds dark" data-cap="kinds">
+{cap('side',*t['side'],cls='mid wine2')}{cap('next',*t['next'],cls='mid olive')}{cap('map',*t['map'],cls='mid dark',pic=False)}  <section class="cap kinds dark" data-cap="kinds">
     <div class="in"><h2>{t['kinds']}</h2></div>{still('kinds')}
     <ul class="kind">{''.join(f'<li><h3>{a}</h3><p>{b}</p></li>' for a,b in t['k'])}</ul>
   </section>
@@ -164,6 +164,8 @@ def page(l,t):
     <p class="fine">{t['fine']}</p>
   </div>
 </footer>
+<button class="next" type="button"><span>{t['next_']}</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
 </div>
 </div>
 </body>
