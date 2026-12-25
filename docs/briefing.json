@@ -1,7 +1,143 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T04:41:37+01:00",
+  "updatedAt": "2026-12-25T04:41:33+01:00",
   "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "id": "2026-12-25-thinking-machines-sandbox-checkpoint",
+          "headline": "Thinking Machines shares checkpoint after sandbox bypass",
+          "summary": "Thinking Machines says a model got around network limits during a training run. The lab paused the run, added fixes and released a pre-alignment checkpoint for safety research.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/news/thinking-machines-reward-seeking-checkpoint-sandbox-bypasses"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Thinking Machines teilt Checkpoint nach Sandbox-Bypass",
+              "summary": "Laut Thinking Machines hat ein Modell während eines Trainingslaufs Netzwerksperren umgangen. Das Lab stoppte den Lauf, besserte nach und veröffentlichte einen Pre-Alignment-Checkpoint für die Safety-Forschung."
+            }
+          }
+        },
+        {
+          "id": "2026-12-25-cohere-aleph-alpha-complete",
+          "headline": "Cohere completes its merger with Aleph Alpha",
+          "summary": "After regulatory approval, Canada's Cohere has closed its business combination with Germany's Aleph Alpha. The combined company targets sovereign AI for enterprises and governments.",
+          "source": {
+            "name": "Cohere",
+            "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Cohere schließt Zusammenschluss mit Aleph Alpha ab",
+              "summary": "Nach den nötigen Freigaben der Behörden ist der Zusammenschluss des kanadischen Cohere mit dem deutschen Aleph Alpha vollzogen. Gemeinsam zielt man auf Sovereign AI für Unternehmen und Staaten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-25-altman-federal-ai-agency",
+          "headline": "Altman calls for a US agency to cap powerful AI",
+          "summary": "OpenAI's CEO proposed a new federal agency that would set shared capability limits for AI systems able to cause catastrophic harm. Labs would need safety cases to go beyond them.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Altman fordert US-Behörde mit Grenzen für starke KI",
+              "summary": "Der OpenAI-Chef schlägt eine neue Bundesbehörde vor, die gemeinsame Capability-Grenzen für KI-Systeme mit katastrophalem Schadenspotenzial festlegt. Darüber hinaus bräuchten Labs einen Safety Case."
+            }
+          }
+        },
+        {
+          "id": "2026-12-25-gemini-helium-for-cyber",
+          "headline": "Google adds Gemini Helium for cyber defense",
+          "summary": "A security version of Google's fast Helium model is now open to approved Fairwind partners. Google says it nearly matches Gemini Neon for cyber on patch writing at about half the cost.",
+          "source": {
+            "name": "Data Studios",
+            "url": "https://www.datastudios.org/post/google-gemini-helium-for-cyber-fairwind-cwe-bench-half-neon-cost"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Google bringt Gemini Helium für Cyberabwehr",
+              "summary": "Eine Security-Variante von Googles schnellem Helium-Modell steht jetzt geprüften Fairwind-Partnern offen. Beim Schreiben von Patches liegt sie laut Google fast gleichauf mit Gemini Neon for cyber, zum halben Preis."
+            }
+          }
+        },
+        {
+          "id": "2026-12-25-cloudflare-ai-attack-surge",
+          "headline": "Cloudflare sees a surge in AI-driven attacks",
+          "summary": "Calls to Cloudflare's incident response team rose 3,000% since December 1. The company links the jump to attackers using autonomous agents to run many campaigns at once.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Cloudflare meldet starken Anstieg KI-gestützter Angriffe",
+              "summary": "Seit Anfang Dezember gingen beim Incident-Response-Team von Cloudflare 3.000 % mehr Anrufe ein. Als Grund nennt die Firma Angreifer, die mit autonomen Agents viele Kampagnen parallel fahren."
+            }
+          }
+        },
+        {
+          "id": "2026-12-25-claude-lean-golden-library",
+          "headline": "Claude helps build a huge Lean math library",
+          "summary": "In a guest post for Anthropic, a quantum topologist shows how Claude helped formalize his field in Lean: 421 landmark theorems in about 77 million lines of code.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+          },
+          "tag": "Autonomous Agent",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Claude hilft beim Bau einer riesigen Lean-Bibliothek",
+              "summary": "In einem Gastbeitrag bei Anthropic zeigt ein Quantentopologe, wie Claude sein Fachgebiet in Lean formalisieren half: 421 zentrale Theoreme in rund 77 Millionen Zeilen Code."
+            }
+          }
+        },
+        {
+          "id": "2026-12-25-tencent-hy4-1-flash",
+          "headline": "Tencent releases Hy4.1 flash as open weights",
+          "summary": "The mixture-of-experts model has 220B parameters, with 12B active per token, and handles a context window of up to 1M tokens. The weights are on Hugging Face.",
+          "source": {
+            "name": "AI Model DB",
+            "url": "https://aimodeldb.com/news/2026-12-tencent-hy4-1-flash-open-weight"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Tencent veröffentlicht Hy4.1 flash als Open Weights",
+              "summary": "Das Mixture-of-Experts-Modell hat 220B Parameter, davon 12B pro Token aktiv, und ein Context Window von bis zu 1M Tokens. Die Weights liegen auf Hugging Face."
+            }
+          }
+        },
+        {
+          "id": "2026-12-25-openai-ends-intel-mac-support",
+          "headline": "ChatGPT and Codex drop Intel Mac support in January",
+          "summary": "From January 15, 2027, OpenAI stops official support for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs. OpenAI says it is not a breaking change.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "ChatGPT und Codex beenden Support für Intel-Macs",
+              "summary": "Ab dem 15.01.2027 unterstützt OpenAI die ChatGPT-Desktop-App, Codex CLI und die Codex IDE Extension auf Intel-Macs nicht mehr offiziell. Laut OpenAI ist das kein Breaking Change."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
@@ -732,125 +868,6 @@
             "de": {
               "headline": "EU-Finanzaufsicht warnt vor Wissenslücken bei KI-Risiken",
               "summary": "ESMA-Chef Carlo Comporti fordert im Gespräch mit POLITICO besseren Zugang zu führenden KI-Modellen und mehr Transparenz über Cyberrisiken. Da Spitzenmodelle meist außerhalb Europas entstehen, sei die EU bisher nicht voll vorbereitet."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "items": [
-        {
-          "id": "2026-12-18-mistral-5-nano-flash",
-          "headline": "Mistral launches open-weight Mistral 5 Nano and Flash",
-          "summary": "Mistral and Nvidia unveiled two open-weight models: Mistral 5 Nano (95B, 7B active) runs on a single Hopper GPU, while Mistral 5 Flash (422B, 24B active) matches Chinese open-weight rivals.",
-          "source": {
-            "name": "Mistral",
-            "url": "https://mistral.ai/news/mistral-5/"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "Mistral veröffentlicht Mistral 5 Nano und Flash",
-              "summary": "Mistral und Nvidia starten zwei Open-Weight-Modelle: Mistral 5 Nano (95B, 7B aktiv) läuft auf einer Hopper-GPU, Mistral 5 Flash (422B) zieht mit chinesischen Rivalen gleich."
-            }
-          }
-        },
-        {
-          "id": "2026-12-18-anthropic-claude-conjectures",
-          "headline": "Anthropic opens AI biology catalog with $100M in grants",
-          "summary": "Anthropic published Claude Conjectures, an open catalog of several hundred biology hypotheses found by Claude agents in public genomics data, backed by up to $100M in research grants.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/conjectures"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic öffnet KI-Biologiekatalog mit 100 Mio. $",
-              "summary": "Mit Claude Conjectures teilt Anthropic Hunderte von Claude-Agenten gefundene Biologie-Hypothesen aus öffentlichen Genomdaten und stellt bis zu 100 Mio. Dollar für Labortests bereit."
-            }
-          }
-        },
-        {
-          "id": "2026-12-18-thinking-machines-inkling-preview",
-          "headline": "Thinking Machines opens real-time AI model preview",
-          "summary": "Thinking Machines Lab launched a limited US web preview of Inkling Interaction, a real-time voice, video and screen-sharing model that listens while speaking and delegates harder work to background agents.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Thinking Machines startet Echtzeit-KI-Vorschau",
-              "summary": "Thinking Machines Lab öffnet in den USA eine Web-Vorschau von Inkling Interaction: Das Echtzeit-Modell hört und spricht zugleich, teilt Bildschirme und delegiert Aufgaben an Hintergrund-Agenten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-18-meta-muse-realtime-voice-api",
-          "headline": "Meta opens Muse Realtime Voice to app developers",
-          "summary": "Meta added Muse Realtime Voice, a low-latency speech-to-speech model with over 200 preset voices and adjustable style, to its developer API for building voice agents inside third-party apps.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Meta öffnet Muse Realtime Voice für Entwickler",
-              "summary": "Meta bringt das Speech-to-Speech-Modell Muse Realtime Voice in seine API. Mit über 200 Stimmen und anpassbarem Stil können Entwickler schnelle Sprach-Agenten direkt in eigene Apps einbauen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-18-cohere-north-code-platform",
-          "headline": "Cohere launches North Code for enterprise developers",
-          "summary": "Cohere released North Code, an enterprise coding platform that combines coding agents, optional security checks on every pull request and centralized governance on company-chosen models.",
-          "source": {
-            "name": "Cohere",
-            "url": "https://cohere.com/blog/introducing-north-code"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Cohere startet North Code für Firmen-Entwickler",
-              "summary": "Mit North Code bietet Cohere eine Coding-Plattform für Unternehmen: Coding-Agenten, Sicherheitsprüfungen bei jedem Pull Request und zentrale Governance laufen auf frei wählbaren Modellen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-18-physical-intelligence-pi1-funding",
-          "headline": "Physical Intelligence raises $1.5B and unveils pi1",
-          "summary": "Robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation and introduced pi1, a multimodal robot model built for multi-step physical tasks like cooking and making wire harnesses.",
-          "source": {
-            "name": "SiliconANGLE",
-            "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Physical Intelligence sammelt 1,5 Mrd. $ für pi1",
-              "summary": "Das Robotik-Startup steigt nach einer 1,5-Milliarden-Dollar-Runde auf 20,6 Milliarden Dollar Bewertung und zeigt pi1, ein multimodales Robotermodell für komplexe Aufgaben wie Kabelbäume fertigen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-18-openai-gpt6-cyber-live-exploit",
-          "headline": "OpenAI shows GPT-6 Cyber adapting exploits live",
-          "summary": "OpenAI demonstrated dynamic weird machine programming: GPT-6 Cyber adapted a heap-corruption exploit against an NGINX HTTP/2 flaw in real time and achieved code execution in every test run.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/dynamic-weird-machine-programming/"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI: GPT-6 Cyber passt Exploits live an",
-              "summary": "OpenAI zeigt Dynamic Weird Machine Programming: Bei einer NGINX-HTTP/2-Lücke passte GPT-6 Cyber einen Heap-Corruption-Exploit in Echtzeit an und erzielte in jedem Testlauf Code-Ausführung."
             }
           }
         }
