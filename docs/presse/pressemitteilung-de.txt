@@ -15,7 +15,7 @@ Sapaude ist eine eigenständige Lern-App, kein Chatbot und kein Nachrichten-Tick
 
 - Plattform: iPhone (iOS), App Store; Android, Google Play
 - Sprachen: Deutsch, Englisch
-- Preis der App: kostenlos mit optionalem Abo „Sapaude Premium“ (Preise in der App)
+- Preis der App: Download ohne Kaufpreis, mit optionalem Abo „Sapaude Premium“ (Preise in der App)
 - Kontakt: support@sapaude.app
 - Website und Pressekit: https://sapaude.app/presse/
 - App Store: https://apps.apple.com/app/sapaude/id6825464359

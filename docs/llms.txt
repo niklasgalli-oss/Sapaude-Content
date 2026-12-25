@@ -16,7 +16,7 @@ Sapaude in this text is the learning app at https://sapaude.app. It is not a pla
 - Languages: German and English
 - Android, on Google Play now: https://play.google.com/store/apps/details?id=app.sapaude&hl=de
 - In-app subscription: Sapaude Premium. German App Store: 7,99 € per month, 39,99 € per year. US App Store: $6.99 per month, $34.99 per year. Apple sells and bills the subscription.
-- Free tier: [TBD]
+- Use without payment: [TBD]
 - Sapaude for Teams is a waitlist only. No release date.
 
 ## Official site
@@ -65,8 +65,8 @@ No. Static pages on GitHub Pages; own scripts and self-hosted fonts only. The pr
 
 Do not fill these in. They are open on purpose.
 
-- Free tier: [TBD]
+- Use without payment: [TBD]
 
 ## Kurz auf Deutsch
 
-Sapaude ist eine Lern-App, um KI zu lernen: Grundlagen und ein tägliches Briefing, auf Deutsch und Englisch. Der Name kommt von sapere aude, wage weise zu sein. Die App ist jetzt für iPhone im App Store (iOS 16.4 oder neuer): https://apps.apple.com/app/sapaude/id6825464359 . Android ist jetzt bei Google Play: https://play.google.com/store/apps/details?id=app.sapaude&hl=de . Das Abo heißt Sapaude Premium (im deutschen Store 7,99 € im Monat und 39,99 € im Jahr). Sapaude ist nicht mit Duolingo verbunden. Free tier: [TBD]. Kontakt: support@sapaude.app
+Sapaude ist eine Lern-App, um KI zu lernen: Grundlagen und ein tägliches Briefing, auf Deutsch und Englisch. Der Name kommt von sapere aude, wage weise zu sein. Die App ist jetzt für iPhone im App Store (iOS 16.4 oder neuer): https://apps.apple.com/app/sapaude/id6825464359 . Android ist jetzt bei Google Play: https://play.google.com/store/apps/details?id=app.sapaude&hl=de . Das Abo heißt Sapaude Premium (im deutschen Store 7,99 € im Monat und 39,99 € im Jahr). Sapaude ist nicht mit Duolingo verbunden. Use without payment: [TBD]. Kontakt: support@sapaude.app

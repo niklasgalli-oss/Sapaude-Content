@@ -45,6 +45,13 @@ test("the price question and Sapaude for Teams stay off the homepage", () => {
   for (const path of Object.values(PAGES)) assert.doesNotMatch(read(path), /Was kostet Sapaude|What does Sapaude Premium cost|for Teams|EU AI Act/, path);
 });
 
+test("no public page of our own calls anything free, gratis or kostenlos, the trial terms stay", () => {
+  const pages = ["impressum/index.html", "nutzungsbedingungen/index.html", "en/terms/index.html", "privacy/index.html", "en/privacy/index.html", "presse/index.html", "en/press/index.html", "presse/faktenblatt.md", "en/press/fact-sheet.md", "presse/pressemitteilung-de.md", "presse/pressemitteilung-de.txt", "en/press/press-release-en.md", "en/press/press-release-en.txt", "support/index.html", "en/support/index.html", "ueber/index.html", "en/about/index.html", "duolingo-fuer-ki/index.html", "en/duolingo-for-ai/index.html", "ki-lernen-app/index.html", "llms.txt"];
+  for (const page of pages) assert.doesNotMatch(read(`docs/${page}`), /kostenlos|kostenfrei|gratis|\bfree\b/i, page);
+  for (const page of ["impressum/index.html", "nutzungsbedingungen/index.html", "privacy/index.html"]) assert.match(read(`docs/${page}`), /Testphase von einer Woche, in der nichts berechnet wird/, page);
+  for (const page of ["impressum/index.html", "en/terms/index.html", "en/privacy/index.html"]) assert.match(read(`docs/${page}`), /one-week trial with no charge/, page);
+});
+
 test("legal information stays on the page", () => {
   const must = {
     de: ["impressum/", "privacy/", "daten-loeschen/", "nutzungsbedingungen/", "mailto:support@sapaude.app", "setzt keine Cookies", "keine Tracker von Dritten", "mit KI erstellt oder unterstützt", "Marken von Apple Inc.", "Google Play ist eine Marke von Google LLC"],

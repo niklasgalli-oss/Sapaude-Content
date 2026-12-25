@@ -1,9 +1,9 @@
 // Eine Seite, zwei Fassungen. film: Scrollfilm für Maus und Trackpad. pages: ganze Szenen zum Wischen für Handy und iPad.
 import { SCENES, GOTO, INNER, filmPlan, nearest, share } from "./time.js";
 import { createStage } from "./scene.js";
-import { clamp, smooth, ramp, lum } from "./draw.js";
+import { clamp, lerp, smooth, ramp, lum } from "./draw.js";
 const root = document.documentElement, $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
-const nav = $("#nav"), btn = $(".menu-btn"), scroller = $("#scroll"), track = $("#film"), stageEl = $(".stage"), next = $(".next"), N = SCENES.length;
+const nav = $("#nav"), btn = $(".menu-btn"), scroller = $("#scroll"), track = $("#film"), stageEl = $(".stage"), next = $(".next"), N = SCENES.length, SEARCH = SCENES.indexOf("search");
 
 /* Menü */
 const menu = (on) => { nav.classList.toggle("open", on); btn.setAttribute("aria-expanded", String(on)); };
@@ -18,7 +18,7 @@ function start() {
   // Der Nutzensatz baut sich Wort für Wort auf. Der Platz steht von Anfang an, Screenreader lesen ihn am Stück
   const words = (() => { const el = $("h2", caps.said), str = el.textContent, sr = document.createElement("span"), vis = document.createElement("span"); sr.className = "sr"; sr.textContent = str; vis.setAttribute("aria-hidden", "true"); str.split(" ").forEach((w, i) => { if (i) vis.append(" "); const s = document.createElement("span"); s.textContent = w; vis.append(s); }); el.replaceChildren(sr, vis); return $$("span", vis); })();
 
-  let mode, still, tall = false, vw = 0, vh = 0, cover = false, footH = 0, x = 0, u = {}, clock = 0, calm = false, raw = 0, idle = 0, hold = null, busy = false, anim = null, drag = null;
+  let mode, still, tall = false, vw = 0, vh = 0, cover = false, footH = 0, small = 1, lift = 0, x = 0, u = {}, clock = 0, calm = false, raw = 0, idle = 0, hold = null, busy = false, anim = null, drag = null;
   const max = Math.min(devicePixelRatio || 1, 2), st = createStage({ canvas: $("#stage"), lang: root.lang, dpr: max }); let dpr = max;
 
   /* ---------- Maße und Fassung ---------- */
@@ -27,11 +27,13 @@ function start() {
     mode = wants(); if (!mode) return location.reload();
     still = mode === "pages" && reduced.matches; const pages = mode === "pages"; root.classList.add("film"); root.classList.toggle("pages", pages); root.classList.toggle("still", still); st.setStill(still || calm);
     vw = stageEl.clientWidth; vh = stageEl.clientHeight; tall = pages && vw / vh < 0.95; root.classList.toggle("tall", tall); root.classList.toggle("flat", !tall && vh < 520);
-    SCENES.forEach((n) => { inner[n].style.transform = ""; }); caps.foot.style.transform = "none";
+    SCENES.forEach((n) => { inner[n].style.transform = ""; }); root.classList.remove("cover"); caps.foot.style.transform = "none"; caps.foot.style.paddingTop = ""; [...inner.claim.children].forEach((e) => { e.style.transform = ""; });
     const o = stageEl.getBoundingClientRect(), box = (el) => { const r = el.getBoundingClientRect(); return { x: r.left - o.left, y: r.top - o.top, w: r.width, h: r.height, b: r.bottom - o.top }; }, foot = (n) => box(inner[n]).b;
     const most = (...n) => Math.max(...n.map(foot)), room = most("one", "said", "side", "next"), room2 = most("search", "where", "level"), content = $(".foot").scrollHeight + parseFloat(getComputedStyle(caps.foot).paddingTop) + parseFloat(getComputedStyle(caps.foot).paddingBottom), navH = nav.offsetHeight;
-    footH = Math.min(content, vh - navH); cover = footH > vh * 0.56; caps.foot.style.height = `${footH}px`;
-    const d = box(point), info = { pages, mirror: !pages, tall, nav: navH, edge: parseFloat(getComputedStyle(nav).paddingLeft), low: tall ? 78 : 74, room, room2, mapRoom: foot("map"), noteRoom: foot("order"), heroFoot: foot("hero"), heroLine: box($("h1", caps.hero)).b, claimFoot: foot("claim"), claimLine: box($("h2", caps.claim)).b, kindsTop: box($("h2", caps.kinds)).b + (tall ? 18 : 26), label: Math.max(...kinds.map((e) => e.offsetHeight)) + 14, dot: [d.x + d.w / 2, d.y + d.h / 2, d.w / 2], cover, foot: footH, rows: questions.slice(0, 4).map((q) => { const r = box(q); return [r.x, r.y + view.scrollTop, r.w]; }) };
+    // Schluss und Fuß stehen zusammen im Bild: große Zeile und Kartenfächer rücken in den Platz darüber. Reicht er nicht, wird der Fuß eine eigene Seite
+    const head = $("h2", caps.claim), line = box(head), wide = document.createRange(); wide.selectNodeContents(head); const rest = foot("claim") - line.b, free = vh - content, beside = !tall || vw >= 600, fit = (free - line.y - rest - (beside ? 26 : 42 + Math.max(150, vh * 0.17))) / line.h;
+    small = Math.min(!beside ? 1 : (vw * 0.5) / wide.getBoundingClientRect().width, fit); cover = small < (beside ? 0.36 : 0.6); if (cover) small = 1; lift = (1 - small) * line.h; root.classList.toggle("cover", cover); footH = cover ? vh : content; caps.foot.style.height = `${footH}px`; caps.foot.style.paddingTop = cover ? `${navH + 14}px` : "";
+    const d = box(point), info = { pages, mirror: !pages, tall, nav: navH, edge: parseFloat(getComputedStyle(nav).paddingLeft), low: tall ? 78 : 74, room, room2, mapRoom: foot("map"), noteRoom: foot("order"), heroFoot: foot("hero"), heroLine: box($("h1", caps.hero)).b, claimFoot: foot("claim"), claimLine: line.b, endFoot: foot("claim") - lift, beside, flat: !tall && vh < 520, kindsTop: box($("h2", caps.kinds)).b + (tall ? 18 : 26), label: Math.max(...kinds.map((e) => e.offsetHeight)) + 14, dot: [d.x + d.w / 2, d.y + d.h / 2, d.w / 2], cover, foot: footH, rows: questions.slice(0, 4).map((q) => { const r = box(q); return [r.x, r.y + view.scrollTop, r.w]; }) };
     for (let n = 0; n < 2; n++) { st.resize(vw, vh, info); st.layout.SLOTS.forEach((s, i) => { kinds[i].style.width = `${s.lw.toFixed(1)}px`; }); info.label = Math.max(...kinds.map((e) => e.offsetHeight)) + 14; delete info.under; } st.resize(vw, vh, info); // Beschriftung und Karten brauchen einander
     st.layout.SLOTS.forEach((s, i) => { const el = kinds[i]; el.style.left = `${s.lx.toFixed(1)}px`; el.style.top = `${(s.side ? s.ly - el.offsetHeight / 2 : s.ly).toFixed(1)}px`; });
     root.classList.toggle("under", tall && !!info.under); track.style.height = pages ? "" : `${Math.round((plan.end + 1) * vh)}px`; place(to);
@@ -39,7 +41,7 @@ function start() {
   const goal = () => plan.x(Math.max(0, -track.getBoundingClientRect().top / vh)), here = () => (mode === "film" ? nearest(x) : anim ? anim.to : Math.round(x));
   const top = (i) => track.offsetTop + (i ? plan.rest[i][0] + Math.min(0.24, (plan.rest[i][1] - plan.rest[i][0]) / 2) : 0) * vh;
   function place(i, smoothly) { if (mode === "film") scrollTo({ top: top(i), behavior: smoothly ? "smooth" : "instant" }); else if (smoothly) return slide(i); anim = drag = null; if (!smoothly) { x = raw = i; hold = null; for (const n in INNER) { const j = SCENES.indexOf(n); if (j < i) u[n] = 1; else if (j > i) u[n] = 0; } } }
-  const slide = (to, fast = 1) => { anim = { from: x, to, t: 0, d: Math.max(0.26, 0.78 * Math.sqrt(Math.abs(to - x))) / fast }; };
+  const slide = (to, fast = 1) => { anim = { from: x, to, t: 0, d: Math.max(0.26, (Math.max(x, to) > SEARCH - 1 && Math.min(x, to) < SEARCH && Math.abs(to - x) <= 1 ? 1.25 : 0.78) * Math.sqrt(Math.abs(to - x))) / fast }; };
   // Ein Schritt läuft durch den Übergang. Weite Sprünge blenden, statt alle Szenen dazwischen abzuspielen
   function go(i, wait) {
     i = clamp(i, 0, N - 1); const from = here(); if (busy || (i === from && Math.abs(x - i) < 0.01)) return; if (still || wait === false) return place(i);
@@ -58,7 +60,7 @@ function start() {
     const { i, k } = s, r = st.render(s, still || calm ? Math.max(clock, 3) : clock), name = SCENES[i], coming = SCENES[i + 1];
     for (const n of SCENES) { if (n === "foot") continue; let a = n === name ? 1 - ramp(k, 0, n === "hero" ? 0.18 : 0.28) : n === coming ? ramp(k, 0.7, 0.98) : 0; if (n === "claim" && (name === "foot" || (name === "claim" && k > 0))) a = cover ? 1 - (name === "foot" ? 1 : ramp(k, 0, 0.3)) : 1; const el = caps[n]; if (el.a !== a) { el.a = a; el.toggleAttribute("data-off", a <= 0.01); inner[n].style.opacity = a.toFixed(3); inner[n].style.transform = n === coming && a < 1 && !still ? `translate3d(0,${((1 - a) * 12).toFixed(1)}px,0)` : ""; if (n === "faq") $("h2", el).style.opacity = view.style.opacity = a.toFixed(3); } }
     { const p = name === "said" ? Math.max(s.u, clamp(k / 0.1)) : coming === "said" ? s.v : 0, m = words.length; words.forEach((el, j) => { el.style.opacity = smooth((p - (j / m) * 0.72) / 0.28).toFixed(3); }); }
-    { const f = name === "foot" ? 1 : coming === "foot" ? smooth(k) : 0; caps.foot.style.transform = `translate3d(0,${(vh - footH * f).toFixed(1)}px,0)`; caps.foot.toggleAttribute("data-off", f <= 0); }
+    { const f = name === "foot" ? 1 : coming === "foot" ? smooth(cover ? clamp((k - 0.22) / 0.78) : k) : 0; [...inner.claim.children].forEach((e, j) => { e.style.transform = f > 0 && !cover ? (j ? `translate3d(0,${(-lift * f).toFixed(1)}px,0)` : `scale(${lerp(1, small, f).toFixed(4)})`) : ""; }); caps.foot.style.transform = `translate3d(0,${(vh - footH * f).toFixed(1)}px,0)`; caps.foot.toggleAttribute("data-off", f <= 0); }
     const L = lum(r.bar(60)) < 0.2, R = lum(r.bar(vw - 90)) < 0.2, B = lum(r.page) < 0.2, key = `${L}${R}${B}`; if (key !== sides) { sides = key; left.classList.toggle("lit", L); right.forEach((e) => e.classList.toggle("lit", R)); next.classList.toggle("lit", B); }
     next.toggleAttribute("data-off", i >= N - 2 && (i === N - 1 || k > 0.06));
   }

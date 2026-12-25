@@ -8,7 +8,7 @@ const PAGE = { hero: C.wine, one: C.paper, said: C.paper, side: C.wine2, next: C
 
 export function createStage({ canvas, lang, dpr }) {
   const main = canvas.getContext("2d", { alpha: false }), tx = TEXT[lang] || TEXT.de, layer = document.createElement("canvas"), lg = layer.getContext("2d");
-  let g = main, W = 0, H = 0, tall = false, m, P, P2, HERO, NOTE, PILL, MAP, SLOTS, FAN, ratio = dpr, sprites = new Map(), ptr = [0, 0], aim = [0, 0], since = {}, still = false, now = 0;
+  let g = main, W = 0, H = 0, tall = false, m, P, P2, HERO, NOTE, PILL, MAP, SLOTS, FAN, END, ratio = dpr, sprites = new Map(), ptr = [0, 0], aim = [0, 0], since = {}, still = false, now = 0;
   const fill = (c, x = 0, y = 0, w = W, h = H) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
   const at = (x, y, k, fn) => { g.save(); g.translate(x, y); g.scale(k, k); fn(); g.restore(); };
   const age = (name) => (still ? 99 : name in since ? now - since[name] : 0);
@@ -36,7 +36,9 @@ export function createStage({ canvas, lang, dpr }) {
     const page = { x: m.edge, w: W - 2 * m.edge };
     const under = (line, share) => { const top = line + 38, foot = H - 42, k = Math.min((W * share) / 312, (foot - top) / 276); return { k, x: W - m.edge - 356 * k, y: (top + foot) / 2 - 279 * k }; }; // Kartenfächer mit Luft unter der großen Zeile
     HERO = tall ? box(page, m.heroFoot + 18, H - low - 10, 41, 164, 311, 246) : under(m.heroLine, 0.46);
+    if (!tall && !m.flat) { HERO.x0 = (m.edge + (m.pages ? 176 : 0) - HERO.x) / HERO.k; HERO.n = 4; }
     FAN = tall ? box(page, m.claimFoot + 18, H - low - 10, 41, 164, 311, 246) : under(m.claimLine, 0.4);
+    { const free = H - m.foot, top = m.nav + 14, foot = free - 30, k = Math.min((foot - top) / 276, (W * 0.36) / 312); END = m.cover ? FAN : !m.beside ? box(page, m.endFoot + 20, free - 22, 41, 141, 311, 276) : { k, x: W - m.edge - 356 * k, y: (top + foot) / 2 - 279 * k }; } // neben oder über dem Fuß, immer ganz
     NOTE = box(art, tall ? m.noteRoom + 20 : m.nav + 20, H - (tall ? low + 10 : 30), 17, 149, 357, 240);
     { const w = Math.min(720, art.w), h = tall ? clamp(W * 0.17, 60, 92) : clamp(H * 0.1, 56, 92), cy = tall ? (m.room2 + 20 + H - low) / 2 : H * 0.52; PILL = [mid(art) - w / 2, cy - h / 2, w, h]; }
     // Übersicht: drei Themen mal vier oder fünf Karten, alle ganz im Bild
@@ -84,7 +86,7 @@ export function createStage({ canvas, lang, dpr }) {
   const PLAY = {
     hero(k, r) { // Die ganze Seite ist die Karte, dann schrumpft sie auf das Gerät
       const e = io(span(k, 0.1, 1)), y0 = lerp(0, P.y, io(span(k, 0.1, 0.66))), R = [lerp(0, P.x, e), y0, lerp(W, SW * P.k, e), lerp(H, P.y + SH * P.k, e) - y0], bz = 9 * P.k * ramp(y0, m.nav * 0.7, m.nav), rad = SR * P.k * io(span(k, 0.1, 0.66)), zk = geo(HERO.k, P.k, e), q = Math.abs(HERO.k - P.k) < 0.02 ? e : (zk - HERO.k) / (P.k - HERO.k), top = lerp(H + 40, P.y + 467 * P.k, io(span(k, 0.1, 0.98)));
-      fill(C.paper); if (k > 0) rr(g, R[0] - bz, R[1] - bz, R[2] + 2 * bz, R[3] + 2 * bz, rad + bz, "#0B0A09"); g.save(); rr(g, ...R, rad, C.wine); g.clip(); at(lerp(HERO.x, P.x, q), lerp(HERO.y, P.y, q), zk, () => D.scene(g, "motion", tx, { t: now, floor: 5000, lean: aim.map((v) => v * 26 * (1 - k)) })); fill(C.paper, R[0], top, R[2], H); g.restore();
+      fill(C.paper); if (k > 0) rr(g, R[0] - bz, R[1] - bz, R[2] + 2 * bz, R[3] + 2 * bz, rad + bz, "#0B0A09"); g.save(); rr(g, ...R, rad, C.wine); g.clip(); at(lerp(HERO.x, P.x, q), lerp(HERO.y, P.y, q), zk, () => D.scene(g, "motion", tx, { p: still ? 1 : now < 1.7 ? spring(clamp(now / 1.7)) : 1, floor: 5000, wide: HERO.x0 === undefined ? undefined : { x0: HERO.x0, n: HERO.n, s: 1 - io(span(k, 0, 0.7)) }, lean: aim.map((v) => v * 26 * (1 - k)) })); fill(C.paper, R[0], top, R[2], H); g.restore();
       fade(ramp(k, 0.74, 0.99), frame(P), () => inside(P, () => { D.status(g, C.paper); D.header(g, tx.cards.motion, C.paper); D.panel(g, tx.cards.motion, 467, tx); D.buttons(g, tx); D.tabbar(g, tx, 0); }));
       r.bar = (x) => (y0 < m.nav / 2 && x > R[0] && x < R[0] + R[2] ? C.wine : C.paper);
     },
@@ -112,15 +114,15 @@ export function createStage({ canvas, lang, dpr }) {
       fade(a, slotBox(s), () => { g.save(); rr(g, s.x, s.y, SW * s.k, s.h * s.k, 42 * s.k); g.clip(); at(s.x, s.y, s.k, () => { D.header(g, tx.cards.notes, C.ink); D.status(g, C.ink); D.panel(g, tx.cards.notes, 467, tx); D.buttons(g, tx); D.tabbar(g, tx, 0); }); g.restore(); }); r.bar = (x) => (x > R[0] && x < R[0] + R[2] && R[1] < m.nav / 2 ? C.khaki : C.ink);
     },
     order(k, r, u) { // Aus dem Vergleich wird das Suchfeld
-      const L = H * (1 - io(span(k, 0.14, 0.86))), q = io(k); fill(C.khaki); if (k > 0) fill(C.green, 0, L, W, H - L + 1); r.bar = () => (L < m.nav / 2 ? C.green : C.khaki);
+      const L = H * (1 - io(span(k, 0.14, 0.86))), q = io(span(k, 0, 0.62)), h = io(span(k, 0.6, 0.97)); fill(C.khaki); if (k > 0) fill(C.green, 0, L, W, H - L + 1); r.bar = () => (L < m.nav / 2 ? C.green : C.khaki);
       if (k <= 0) return at(NOTE.x, NOTE.y, NOTE.k, () => D.scene(g, "notes", tx, { p: u, floor: 5000 }));
-      const B = rl([NOTE.x + 17 * NOTE.k, NOTE.y + 149 * NOTE.k, 357 * NOTE.k, 240 * NOTE.k], PILL, q), rad = lerp(24 * NOTE.k, PILL[3] / 2, q); g.save(); rr(g, ...B, rad, C.paper); g.clip(); fill(C.ink, B[0], B[1], B[2] * 0.5 * (1 - io(k * 1.25)), B[3]); g.restore();
-      fade(1 - ramp(k, 0, 0.22), [NOTE.x + 17 * NOTE.k, NOTE.y + 149 * NOTE.k, 357 * NOTE.k, 240 * NOTE.k], () => at(NOTE.x, NOTE.y, NOTE.k, () => D.scene(g, "notes", tx, { p: Math.max(u, span(k, 0, 0.12)), floor: 5000 }))); field(0, 0, ramp(k, 0.75, 1));
+      if (k < 0.62) { const B = rl([NOTE.x + 17 * NOTE.k, NOTE.y + 149 * NOTE.k, 357 * NOTE.k, 240 * NOTE.k], PILL, q), rad = lerp(24 * NOTE.k, PILL[3] / 2, q); g.save(); rr(g, ...B, rad, C.paper); g.clip(); fill(C.ink, B[0], B[1], B[2] * 0.5 * (1 - io(k * 2.7)), B[3]); g.restore(); }
+      fade(1 - ramp(k, 0, 0.22), [NOTE.x + 17 * NOTE.k, NOTE.y + 149 * NOTE.k, 357 * NOTE.k, 240 * NOTE.k], () => at(NOTE.x, NOTE.y, NOTE.k, () => D.scene(g, "notes", tx, { p: Math.max(u, span(k, 0, 0.12)), floor: 5000 })));
+      fade(ramp(h, 0.15, 0.8), frame(P2), () => cards2(0, 0, 1)); field(span(k, 0.36, 0.6), h, ramp(k, 0.34, 0.44)); // das Suchwort steht, der Themen-Feed öffnet sich noch im Übergang
     },
-    search(k, r, u) { // Tippen öffnet den Themen-Feed. Danach eine Karte tiefer: dieselben Bausteine ordnen sich neu
-      u = Math.max(u, span(k, 0, 0.12)); const L = W * (1 - io(span(k, 0.14, 0.86))), h = io(span(u, 0.5, 1)); fill(C.green); if (k > 0) fill(C.gold, L, 0, W - L + 1); r.bar = (x) => (x < L ? C.green : C.gold);
-      if (k <= 0 && h < 1) { fade(ramp(h, 0.2, 0.85), frame(P2), () => cards2(0, 0, 1)); return field(span(u, 0, 0.42), h, 1); }
-      cards2(k, L, 0); touch(P2, k);
+    search(k, r) { // Eine Karte tiefer: dieselben Bausteine ordnen sich neu
+      const L = W * (1 - io(span(k, 0.14, 0.86))); fill(C.green); if (k > 0) fill(C.gold, L, 0, W - L + 1); r.bar = (x) => (x < L ? C.green : C.gold);
+      cards2(k, L, 0); if (k > 0) touch(P2, k);
     },
     where(k, r) { // Vier Themenfelder füllen das Bild und werden zu den Balken im Profil
       if (k <= 0) { fill(C.gold); cards2(1, 0, 0); r.bar = () => C.gold; return; }
@@ -133,10 +135,13 @@ export function createStage({ canvas, lang, dpr }) {
       fade(1 - ramp(k, 0, 0.34), frame(P2), () => phone(P2, () => D.profile(g, tx, { bars: [0, 0, 0, 0], ...count() }))); D.BARS.forEach(([w, c], i) => { const d = io(span(k, 0.12 + i * 0.03, 0.9)), to = m.rows[i] || m.rows[0], R = rl(bar(i), [to[0], to[1], to[2], 1], d), rad = 14 * P2.k * (1 - d); rr(g, ...R, [0, rad, rad, 0], mix(c, "#D3CCBD", ramp(d, 0.7, 1))); }); barText(1 - ramp(k, 0, 0.14));
     },
     faq(k, r) { // Der blaue Punkt der Marke wird zur Bühne für das Ende
-      const [dx, dy, dr] = m.dot, far = Math.hypot(Math.max(dx, W - dx), Math.max(dy, H - dy)) + 20, a = span(k, 0.1, 0.72), R = lerp(dr, far, a * a * (2 - a)); fill(C.paper); if (k <= 0) return; a < 1 ? dot(g, dx, dy, R, C.blue) : fill(C.blue); fan(span(k, 0.5, 1), 0); r.bar = (x) => (Math.hypot(x - dx, m.nav / 2 - dy) < R ? C.blue : C.paper);
+      const [dx, dy, dr] = m.dot, far = Math.hypot(Math.max(dx, W - dx), Math.max(dy, H - dy)) + 20, a = span(k, 0.1, 0.72), R = lerp(dr, far, a * a * (2 - a)); fill(C.paper); if (k <= 0) return; a < 1 ? dot(g, dx, dy, R, C.blue) : fill(C.blue); fan(span(k, 0.5, 1), FAN); r.bar = (x) => (Math.hypot(x - dx, m.nav / 2 - dy) < R ? C.blue : C.paper);
     },
-    claim(k) { fill(C.blue); fan(1, 0); },
-    foot(k, r) { fill(C.blue); if (!m.cover) fan(1, 0); r.bar = () => (m.cover && m.foot >= H - m.nav / 2 ? C.ink : C.blue); },
+    claim(k, r) { // Der Fuß kommt dazu, die Schlussszene rückt zusammen und bleibt ganz. Wo beides nicht passt, blendet sie vorher aus
+      fill(C.blue); const e = smooth(k); if (!m.cover) return fan(1, { k: lerp(FAN.k, END.k, e), x: lerp(FAN.x, END.x, e), y: lerp(FAN.y, END.y, e) });
+      const a = 1 - ramp(k, 0, 0.3); fade(a, [FAN.x + 20 * FAN.k, FAN.y + 120 * FAN.k, 356 * FAN.k, 320 * FAN.k], () => fan(1, FAN)); r.bar = () => (m.foot * smooth(span(k, 0.22, 1)) >= H - m.nav / 2 ? C.ink : C.blue);
+    },
+    foot(k, r) { fill(m.cover ? C.ink : C.blue); if (!m.cover) fan(1, END); r.bar = () => (m.cover ? C.ink : C.blue); },
   };
   const curve = () => smooth((age("side") - 0.15) / 1.5), slide = () => smooth((age("next") - 0.2) / 2.2), count = () => { const k = smooth((age("level") - 0.1) / 1.1); return { level: Math.round(14 * k), n: [Math.round(38 * k), Math.round(21 * k)], big: 1 + 0.5 * Math.sin(span(age("level"), 0.1, 1.7) * Math.PI) }; };
   const bar = (i) => [P2.x, P2.y + (221 + i * 64) * P2.k, D.BARS[i][0] * P2.k, 57 * P2.k];
@@ -152,9 +157,9 @@ export function createStage({ canvas, lang, dpr }) {
     g.globalAlpha = 1 - ramp(h, 0.35, 0.8); rr(g, ...B, B[3] / 2, C.paper); g.globalAlpha = a; D.icons.find(g, lerp(PILL[0] + PILL[3] * 0.55, P2.x + 27 * P2.k, h), lerp(PILL[1] + PILL[3] / 2, P2.y + 74 * P2.k, h), col, lerp(PILL[3] / 44, P2.k, h), 1.8);
     const n = Math.round(ty * tx.query.length), str = tx.query.slice(0, n); if (n) text(g, str, cx, cy, fs, 600, col, { track: -0.015 * (1 - h) }); if (h < 0.3) { g.font = D.font(fs, 600); const w = n ? g.measureText(str).width * 0.985 : 0; g.globalAlpha = a * (1 - h * 3.3); rr(g, cx + w + 4, cy - fs * 0.86, Math.max(2, fs * 0.1), fs * 1.12, 2, C.blue); } g.globalAlpha = 1;
   }
-  function fan(c) {
+  function fan(c, p) {
     if (c <= 0) return; const u = c >= 1 ? 1 : spring(c), colors = [C.ink, C.wine, C.green, C.gold, C.paper];
-    at(FAN.x, FAN.y, FAN.k, () => colors.forEach((col, i) => { if (i && u * 4 < i * 0.12) return; const b = D.trailBox(i === 4 ? u : Math.min(i / 4, u * 1.05)); b[0] += aim[0] * 14 * (i / 4); b[1] += aim[1] * 14 * (i / 4); rr(g, ...b, col); if (i < 4) return; const k = ramp(u, 0.5, 0.95); g.globalAlpha = k; dot(g, b[0] + b[2] * 0.255, b[1] + b[3] * 0.213, b[2] * 0.12, C.blue); rr(g, b[0] + b[2] * 0.13, b[1] + b[3] * 0.77, b[2] * 0.735 * k, b[3] * 0.055, 9, C.ink); rr(g, b[0] + b[2] * 0.13, b[1] + b[3] * 0.864, b[2] * 0.465 * k, b[3] * 0.055, 9, C.mute); g.globalAlpha = 1; }));
+    at(p.x, p.y, p.k, () => colors.forEach((col, i) => { if (i && u * 4 < i * 0.12) return; const b = D.trailBox(i === 4 ? u : Math.min(i / 4, u * 1.05)); b[0] += aim[0] * 14 * (i / 4); b[1] += aim[1] * 14 * (i / 4); rr(g, ...b, col); if (i < 4) return; const k = ramp(u, 0.5, 0.95); g.globalAlpha = k; dot(g, b[0] + b[2] * 0.255, b[1] + b[3] * 0.213, b[2] * 0.12, C.blue); rr(g, b[0] + b[2] * 0.13, b[1] + b[3] * 0.77, b[2] * 0.735 * k, b[3] * 0.055, 9, C.ink); rr(g, b[0] + b[2] * 0.13, b[1] + b[3] * 0.864, b[2] * 0.465 * k, b[3] * 0.055, 9, C.mute); g.globalAlpha = 1; }));
   }
 
   // i: Szene, k: Weg zur nächsten, u und v: Aufbau der Szene und der nächsten, t: Uhr
@@ -163,5 +168,5 @@ export function createStage({ canvas, lang, dpr }) {
     SCENES.forEach((n, j) => { const on = j === i || (j === i + 1 && k > 0.6); if (!on) delete since[n]; else if (!(n in since)) since[n] = t; });
     const r = { bar: () => PAGE[SCENES[i]], page: PAGE[SCENES[Math.min(SCENES.length - 1, i + (k > 0.5 ? 1 : 0))]] }; PLAY[SCENES[i]](k, r, u, v); return r;
   }
-  return { render, resize, setRatio(v) { ratio = v; }, setStill(v) { still = v; }, setPointer(p) { ptr = p ? [(p.x / W) * 2 - 1, (p.y / H) * 2 - 1] : [0, 0]; }, warm() { let todo = false; cells((r, c) => { if (!todo && !(r === 2 && c === 0) && !sprites.has(`${r},${c}`)) { sprite(r, c); todo = true; } }); return todo; }, get layout() { return { P, P2, HERO, NOTE, PILL, MAP, SLOTS, FAN }; } };
+  return { render, resize, setRatio(v) { ratio = v; }, setStill(v) { still = v; }, setPointer(p) { ptr = p ? [(p.x / W) * 2 - 1, (p.y / H) * 2 - 1] : [0, 0]; }, warm() { let todo = false; cells((r, c) => { if (!todo && !(r === 2 && c === 0) && !sprites.has(`${r},${c}`)) { sprite(r, c); todo = true; } }); return todo; }, get layout() { return { P, P2, HERO, NOTE, PILL, MAP, SLOTS, FAN, END }; } };
 }

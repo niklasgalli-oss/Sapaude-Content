@@ -38,10 +38,16 @@ const KEYS = [[41, 359, 62, 50, 14], [79, 318, 95, 103, 15], [114, 267, 125, 151
 export function trailBox(u) { const f = clamp(u) * 4, i = Math.min(3, Math.floor(f)), k = f - i; const b = KEYS[i].map((v, n) => lerp(v, KEYS[i + 1][n], k)); if (u > 1) { b[0] += (u - 1) * 60; b[1] -= (u - 1) * 70; b[2] += (u - 1) * 40; b[3] += (u - 1) * 60; } return b; }
 function face(g, [x, y, w, h], k, mark, a = 1) { g.globalAlpha *= a; dot(g, x + w * 0.255, y + h * 0.213, w * 0.12, mark); rr(g, x + w * 0.13, y + h * 0.77, w * 0.735 * k, h * 0.055, 9, C.ink); rr(g, x + w * 0.13, y + h * 0.864, w * 0.465 * k, h * 0.055, 9, C.mute); g.globalAlpha /= a || 1; }
 export const trailU = (t) => { const c = t % 7.5; return c < 1.5 ? spring(c / 1.5) : c > 6.4 ? 1 - io((c - 6.4) / 1) : 1; };
+function trail(g, u, bg, lean, { x0, s, n }) {
+  const put = (v) => { const b = trailBox(v), c = [lerp(x0, 174, v), 0, lerp(62, 177, v), lerp(62, 233, v), b[4]]; c[1] = 398 - c[3]; const q = b.map((a, i) => lerp(a, c[i], s)); if (v > 1) { q[2] = b[2]; q[3] = b[3]; q[0] = b[0]; q[1] = b[1]; } q[0] += lean[0] * v; q[1] += lean[1] * v; return q; };
+  for (let j = 0; j < n; j++) { const v = j / n, own = Math.abs(v * 4 - Math.round(v * 4)) < 0.01, a = (j ? lerp(0.1, 0.44, v) * ramp(u, v - 0.02, v + 0.14) : 1) * (own ? 1 : s); if (a <= 0) continue; g.globalAlpha *= a; rr(g, ...put(v), j ? C.paper : C.ink); g.globalAlpha /= a; }
+  const b = put(u), m = ramp(u, 0, 0.16), f = ramp(u, 0.55, 0.95); if (m > 0) rr(g, ...b, mix(C.ink, C.paper, m)); if (f > 0) face(g, b, f, bg, f);
+}
 const S = {
   // Das Element zieht seine Spur vom kleinen Quadrat zur Karte
-  motion(g, { t = 0, p, bg = C.wine, lean = [0, 0] }) {
-    const u = p ?? trailU(t);
+  // wide: im Querformat reicht die Spur über die ganze Breite, x0 ist ihr Anfang, s 1 = gestreckt, 0 = wie auf der Karte
+  motion(g, { t = 0, p, bg = C.wine, lean = [0, 0], wide }) {
+    const u = p ?? trailU(t); if (wide?.s > 0) return trail(g, u, bg, lean, wide);
     const L = (b, d) => [b[0] + lean[0] * d, b[1] + lean[1] * d, b[2], b[3], b[4]];
     rr(g, ...L(KEYS[0], 0), C.ink);
     [1, 2, 3].forEach((i) => { const a = [0, 0.15, 0.27, 0.41][i] * ramp(u, i / 4 - 0.02, i / 4 + 0.2); if (a <= 0) return; g.globalAlpha = a; rr(g, ...L(KEYS[i], i / 4), C.paper); g.globalAlpha = 1; });

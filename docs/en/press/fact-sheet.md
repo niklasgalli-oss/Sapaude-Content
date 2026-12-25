@@ -17,7 +17,7 @@
 | Sprachen | Deutsch, Englisch |
 | Lektionen | geführter Pfad Basics, Core, Depth; 5 / 10 / 15 Minuten |
 | News | täglicher Pulse / Briefing in eigenen Worten, mit Quelle |
-| Gratis | täglicher Pulse und erste Basics-Lektionen |
+| Ohne Bezahlung | täglicher Pulse und erste Basics-Lektionen |
 | Abo | Sapaude Premium (Preise nur in der App nennen, nie Euro im EN-Listing) |
 | Konto | keines |
 | Werbung in der App | keine |
