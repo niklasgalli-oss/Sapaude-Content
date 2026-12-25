@@ -94,9 +94,9 @@ test("homepage FAQ schema matches the visible questions", () => {
   for (const path of ["docs/index.html", "docs/en/index.html"]) {
     const html = read(path);
     const visible = visibleFaq(html);
-    assert.equal(visible.length, 8, path);
+    assert.equal(visible.length, 7, path);
     const faq = nodes(html).find((node) => node["@type"] === "FAQPage");
-    assert.equal(faq.mainEntity.length, 8, path);
+    assert.equal(faq.mainEntity.length, 7, path);
     faq.mainEntity.forEach((question, index) => {
       assert.equal(question.name, visible[index].name, path);
       assert.equal(question.acceptedAnswer.text.replace(/\s+/g, " ").trim(), visible[index].text, path);

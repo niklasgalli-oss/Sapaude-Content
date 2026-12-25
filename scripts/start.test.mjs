@@ -52,7 +52,7 @@ test("legal information stays on the page", () => {
 test("price, trial and cancellation name both stores", () => {
   for (const [lang, path] of Object.entries(PAGES)) {
     const html = read(path);
-    for (const q of { de: ["Was kostet Sapaude Premium?", "Wie kündige ich?"], en: ["What does Sapaude Premium cost?", "How do I cancel?"] }[lang]) {
+    for (const q of { de: ["Wie kündige ich?"], en: ["How do I cancel?"] }[lang]) {
       const answer = html.split(`<h3>${q}</h3>`)[1].split("</details>")[0];
       assert.match(answer, /Apple|iPhone/, q); assert.match(answer, /Google Play/, q);
     }

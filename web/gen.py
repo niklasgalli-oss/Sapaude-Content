@@ -5,7 +5,7 @@ T={
 'de':dict(f='index.html',up='',url='https://sapaude.app/',loc=('de_DE','en_GB'),og='og-de.png',ogalt='Sapaude. Veni, vidi, KI.',wid='https://sapaude.app/#website',
  title='Sapaude | KI verstehen, Karte für Karte',desc='Sapaude ist der ruhige Feed für KI. Eine Karte, eine Idee, ein Satz, den du anwenden kannst. Für iPhone und Android, auf Deutsch und Englisch.',
  feats=['Feed aus einzelnen Karten: Erklärung, Übersicht, Heute, Anwendung','Hoch zum nächsten Thema, seitwärts tiefer ins selbe Thema','Suche, die einen Themen-Feed öffnet','KI-Level im Profil','Deutsch und Englisch'],
- skip='Zum Inhalt',nav=[('karten','Karten'),('suche','Suche'),('level','KI-Level'),('teams','Teams'),('faq','Fragen')],lang='<a href="en/" hreflang="en" lang="en">English</a>',menu='Menü',navl='Navigation',get='App holen',
+ skip='Zum Inhalt',nav=[('karten','Karten'),('suche','Suche'),('level','KI-Level'),('faq','Fragen')],lang='<a href="en/" hreflang="en" lang="en">English</a>',menu='Menü',navl='Navigation',get='App holen',
  ios='Laden im App Store',play='Jetzt bei Google Play',
  h1='Der Feed, der dir KI erklärt.',sub='Eine Karte, eine Idee, ein Satz, den du anwenden kannst.',
  one=('Jede Karte erklärt genau eine Idee.','Eine gezeichnete Szene zeigt sie, ein kurzer Text ordnet sie ein.'),
@@ -24,7 +24,6 @@ T={
  ('Was ist Sapaude?','Sapaude ist ein ruhiger Feed für KI. Jede Karte erklärt eine Idee mit einer gezeichneten Szene, einem kurzen Text und einem Satz, den du anwenden kannst. Hoch öffnet das nächste Thema, seitwärts geht es tiefer in dasselbe Thema, runter zurück zur vorherigen Karte.'),
  ('Für wen ist Sapaude?','Für Leute, die KI verstehen wollen, ohne vom Fachjargon erschlagen zu werden. Für den Anfang genauso wie für alle, die KI schon im Beruf nutzen und genauer hinschauen wollen.'),
  ('Welche App eignet sich am besten, um KI zu lernen?','Es gibt nicht die eine App für alle. Sapaude passt, wenn du KI Karte für Karte verstehen willst, ohne Kursplan und ohne feste Reihenfolge. Wenn du einen Kurs mit Prüfung oder Zertifikat suchst, passt ein anderes Angebot besser.'),
- ('Was kostet Sapaude Premium?','Sapaude Premium ist ein Abo, monatlich oder jährlich. Es verlängert sich automatisch, wenn du nicht kündigst. Die Preise siehst du in der App, bevor du kaufst. Nur das Jahresabo hat eine Probezeit von einer Woche. Ob sie für dich gilt, zeigt der Store vor dem Kauf. Danach rechnet der Store automatisch ab, wenn du nicht mindestens 24 Stunden vor Ende der Probezeit kündigst. Das Monatsabo hat keine Probezeit und wird sofort abgerechnet. Auf dem iPhone laufen Verkauf und Abrechnung über Apple, auf Android über Google Play, nicht über diese Website.'),
  ('Wie kündige ich?','In dem Store, in dem du gekauft hast. Auf dem iPhone: Öffne Einstellungen, tippe auf deinen Namen, dann auf Abonnements, und kündige Sapaude Premium dort. Auf Android: Öffne Google Play, tippe auf dein Profilbild, dann auf Zahlungen und Abos, dann auf Abos, und kündige Sapaude Premium dort. Eine E-Mail an uns beendet das Abo bei Apple oder Google Play nicht, und das Löschen der App auch nicht.'),
  ('Welche Sprachen gibt es?','Deutsch und Englisch. Du stellst die Sprache in der App um.'),
  ('Auf welchen Geräten läuft Sapaude?','Auf dem iPhone über den App Store und auf Android über Google Play.'),
@@ -35,7 +34,7 @@ T={
 'en':dict(f='en/index.html',up='../',url='https://sapaude.app/en/',loc=('en_GB','de_DE'),og='og.png',ogalt='Sapaude. Be brave. Get smart.',wid='https://sapaude.app/en/#website',
  title='Sapaude | Understand AI, card by card',desc='Sapaude is the calm feed for AI. One card, one idea, one sentence you can use. For iPhone and Android, in German and English.',
  feats=['A feed of single cards: Explanation, Overview, Today, In use','Up for the next topic, sideways to go deeper','Search that opens a topic feed','AI level in the profile','German and English'],
- skip='Skip to content',nav=[('karten','Cards'),('suche','Search'),('level','AI level'),('teams','Teams'),('faq','Questions')],lang='<a href="../" hreflang="de" lang="de">Deutsch</a>',menu='Menu',navl='Navigation',get='Get the app',
+ skip='Skip to content',nav=[('karten','Cards'),('suche','Search'),('level','AI level'),('faq','Questions')],lang='<a href="../" hreflang="de" lang="de">Deutsch</a>',menu='Menu',navl='Navigation',get='Get the app',
  ios='Download on the App Store',play='Get it on Google Play',
  h1='The feed that explains AI.',sub='One card, one idea, one sentence you can use.',
  one=('Every card explains exactly one idea.','A drawn scene shows it, a short text puts it in context.'),
@@ -54,7 +53,6 @@ T={
  ('What is Sapaude?','Sapaude is a calm feed for AI. Every card explains one idea with a drawn scene, a short text, and one sentence you can use. Up opens the next topic, sideways goes deeper into the same topic, down takes you back to the previous card.'),
  ('Who is Sapaude for?','For people who want to understand AI without being buried in jargon. For complete beginners, and for anyone who already uses AI at work and wants to look closer.'),
  ('What is the best app to learn AI?','There is no single app for everyone. Sapaude fits if you want to understand AI card by card, without a course plan and without a fixed order. If you need a course with an exam or a certificate, another offer fits better.'),
- ('What does Sapaude Premium cost?','Sapaude Premium is a subscription, monthly or yearly. It renews automatically unless you cancel. You see the prices in the app before you buy. Only the yearly plan has a one-week trial. The store shows whether it applies to you before you buy. After that, the store bills automatically unless you cancel at least 24 hours before the trial ends. The monthly plan has no trial and is billed immediately. On iPhone, Apple sells and bills it. On Android, Google Play does. This website does not.'),
  ('How do I cancel?','In the store where you bought it. On iPhone: open Settings, tap your name, then Subscriptions, and cancel Sapaude Premium there. On Android: open Google Play, tap your profile picture, then Payments and subscriptions, then Subscriptions, and cancel Sapaude Premium there. An email to us does not end a subscription with Apple or Google Play, and neither does deleting the app.'),
  ('Which languages are there?','German and English. You switch the language in the app.'),
  ('Which devices does Sapaude run on?','On iPhone through the App Store and on Android through Google Play.'),
@@ -146,10 +144,7 @@ def page(l,t):
   </section>
 {cap('order',*t['order'],cls='mid alt khaki')}  <div id="suche"></div>
 {cap('search',*t['search'],cls='mid alt green')}{cap('where',*t['where'],cls='mid alt gold')}  <div id="level"></div>
-{cap('level',t['level'][0],t['level'][1],f'<p class="note">{t["level"][2]}</p>',cls='mid alt')}  <section class="cap mid petrol" id="teams" data-cap="teams">
-    <div class="in"><h2>Sapaude for Teams</h2><p>{t['tm']}</p><a class="pill light" href="mailto:support@sapaude.app?subject=Sapaude%20for%20Teams%20{t['wls']}">{t['wl']}</a></div>
-  </section>
-  <section class="cap faq" id="faq" data-cap="faq">
+{cap('level',t['level'][0],t['level'][1],f'<p class="note">{t["level"][2]}</p>',cls='mid alt')}  <section class="cap faq" id="faq" data-cap="faq">
     <h2>{t['fq']}<i class="dot" aria-hidden="true"></i></h2>
     <div class="faq-view"><div class="faq-list">
 {chr(10).join(f"""<details>
