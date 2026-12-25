@@ -34,8 +34,9 @@ export function createStage({ canvas, lang, dpr }) {
     P2 = tall ? stand(m.room2) : { ...P, x: mid(art) - (SW * P.k) / 2 };
     const low = !m.pages ? 0 : tall && W < 600 && !m.under ? 98 : m.low, box = (r, top, bottom, bx, by, bw, bh, cap = 9) => { const k = Math.min(r.w / bw, (bottom - top) / bh, cap); return { k, x: mid(r) - (bx + bw / 2) * k, y: (top + bottom) / 2 - (by + bh / 2) * k }; };
     const page = { x: m.edge, w: W - 2 * m.edge };
-    HERO = tall ? box(page, m.heroFoot + 18, H - low - 10, 41, 164, 311, 246) : (() => { const k = Math.min((W * 0.46) / 312, (H - m.heroLine - 60) / 262); return { k, x: W - m.edge - 356 * k, y: (m.heroLine + 20 + H - 36) / 2 - 287 * k }; })();
-    FAN = tall ? box(page, m.claimFoot + 18, H - low - 10, 41, 164, 311, 246) : (() => { const top = m.claimLine + 10, k = Math.min((W * 0.4) / 312, (H - top - 40) / 262); return { k, x: W - m.edge - 356 * k, y: (top + H - 30) / 2 - 287 * k }; })();
+    const under = (line, share) => { const top = line + 38, foot = H - 42, k = Math.min((W * share) / 312, (foot - top) / 276); return { k, x: W - m.edge - 356 * k, y: (top + foot) / 2 - 279 * k }; }; // Kartenfächer mit Luft unter der großen Zeile
+    HERO = tall ? box(page, m.heroFoot + 18, H - low - 10, 41, 164, 311, 246) : under(m.heroLine, 0.46);
+    FAN = tall ? box(page, m.claimFoot + 18, H - low - 10, 41, 164, 311, 246) : under(m.claimLine, 0.4);
     NOTE = box(art, tall ? m.noteRoom + 20 : m.nav + 20, H - (tall ? low + 10 : 30), 17, 149, 357, 240);
     { const w = Math.min(720, art.w), h = tall ? clamp(W * 0.17, 60, 92) : clamp(H * 0.1, 56, 92), cy = tall ? (m.room2 + 20 + H - low) / 2 : H * 0.52; PILL = [mid(art) - w / 2, cy - h / 2, w, h]; }
     // Übersicht: drei Themen mal vier oder fünf Karten, alle ganz im Bild
