@@ -8,6 +8,15 @@ Die Seite wählt ihre Fassung selbst, anhand von Eingabeart, Breite und Höhe (`
 - **pages**: Handy, iPad und schmale Fenster. Eine Geste oder ein Tipp auf Weiter, eine Szene. Quer steht der Text links und das Gerät rechts, im Hochformat der Text oben.
 - Wenig Bewegung: am PC eine ruhige Seite mit Standbildern, auf Handy und iPad ein einfaches Blenden.
 
+Bewegung und Reaktionen:
+
+- Szenenwechsel: Die nächste Fläche kommt als leicht gekippte Karte herein (`sheets` in `scene.js`), Texte und Karten folgen nacheinander (`parts`, `FROM`).
+- Seitenwechsel: View Transitions nur mit CSS in `docs/start.css` und `docs/styles.css`. Unterseiten schieben sich als Karte darüber, zur Startseite gleiten sie wieder weg. Andere Browser wechseln wie gewohnt.
+- Tiefe: Am PC laufen Gerät und Text verschieden schnell (`deep`), auf Handy und iPad nur im Übergang.
+- Zeiger: nur mit Maus oder Trackpad. Gerät und Karten reagieren, der Vergleich lässt sich schieben, Knöpfe kommen entgegen.
+- Tipp: Knöpfe, Links und Gerät geben nach. Ein Tipp auf das Gerät blättert weiter.
+- Zurück von einer Unterseite führt zur selben Szene. Die Stelle steht im Verlaufseintrag (`history.state`), nicht in einem Speicher.
+
 Dateien:
 
 - `time.js` Szenen, Sprungmarken, Zeitstrahl des Films

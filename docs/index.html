@@ -176,14 +176,15 @@
 }
   </script>
   <script>window.sapaudeMode=function(){var m=function(q){return matchMedia(q).matches},w=innerWidth,h=innerHeight,touch=m("(pointer: coarse)")||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);if(!touch&&m("(prefers-reduced-motion: reduce)"))return"";return!touch&&w>=1000&&h>=600&&w/h>=1.15?"film":"pages"};(function(m,c){if(m)c.add("film");if(m=="pages"){c.add("pages");if(innerWidth/innerHeight<.95)c.add("tall")}})(sapaudeMode(),document.documentElement.classList)</script>
+  <script>addEventListener("pagereveal",function(e){var a=window.navigation&&navigation.activation,h=/^\/(en\/|de\/)?(index\.html)?$/;if(e.viewTransition&&e.viewTransition.types&&a&&a.from&&h.test(new URL(a.from.url).pathname))e.viewTransition.types.add("swap")})</script>
   <script type="module" src="start.js"></script>
 </head>
 <body>
 <a class="skip" href="#karten">Zum Inhalt</a>
 <header class="nav" id="nav">
-  <a class="brand" href="./" aria-label="sapaude.">sapaude<i aria-hidden="true"></i></a>
+  <a class="brand lit" href="./" aria-label="sapaude.">sapaude<i aria-hidden="true"></i></a>
   <nav aria-label="Navigation" id="menu"><a href="#karten">Karten</a><a href="#suche">Suche</a><a href="#level">KI-Level</a><a href="#faq">Fragen</a><a href="en/" hreflang="en" lang="en">English</a><div class="store"><a class="badge ios" href="https://apps.apple.com/app/sapaude/id6825464359"><img src="assets/app-store-badge-de.svg" alt="Laden im App Store" width="144" height="48"></a><a class="badge play" href="https://play.google.com/store/apps/details?id=app.sapaude&amp;hl=de"><img src="assets/start/google-play-badge-de.png" alt="Jetzt bei Google Play" width="186" height="72"></a></div></nav>
-  <a class="pill" href="#app-holen">App holen</a>
+  <a class="pill lit" href="#app-holen">App holen</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü"><span></span><span></span></button>
 </header>
 <div id="scroll">

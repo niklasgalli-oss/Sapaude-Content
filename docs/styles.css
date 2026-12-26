@@ -93,7 +93,7 @@ body {
   position: absolute;
   left: 0.75rem;
   top: 0;
-  transform: translateY(calc(-100% - 12px));
+  transform: translateY(calc(-100% - 48px));
   background: var(--text);
   color: var(--bg);
   padding: 0.4rem 0.7rem;
@@ -463,5 +463,106 @@ body::after {
 
   .skip {
     display: none;
+  }
+}
+
+/* Page changes feel like the app: this page slides up as a card over the one before.
+   Back on the homepage start.css lets it slide down again. Other browsers change pages as usual. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  a {
+    transition: opacity 0.12s linear, text-underline-offset 0.24s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .brand-dot,
+  .store-link img {
+    transition: transform 0.28s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:active {
+  opacity: 0.55;
+}
+
+.store-link:active {
+  opacity: 1;
+}
+
+.store-link:active img {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  a:hover {
+    text-underline-offset: 0.3em;
+  }
+
+  .brand:hover .brand-dot {
+    transform: rotate(90deg) scale(1.25);
+  }
+
+  .store-link:hover:not(:active) img {
+    transform: translateY(-2px) scale(1.025);
+  }
+}
+
+.site-header .brand {
+  view-transition-name: brand;
+}
+
+::view-transition {
+  background: #141211;
+}
+
+::view-transition-group(*) {
+  animation-duration: 0.46s;
+  animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+::view-transition-image-pair(root) {
+  isolation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  mix-blend-mode: normal;
+  animation: 0.46s cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+::view-transition-old(root) {
+  animation-name: step-back;
+}
+
+::view-transition-new(root) {
+  animation-name: card-on;
+}
+
+@keyframes step-back {
+  to {
+    transform: scale(0.94);
+    opacity: 0.6;
+    clip-path: inset(0 round 32px);
+  }
+}
+
+@keyframes card-on {
+  from {
+    transform: translateY(100%);
+    clip-path: inset(0 round 32px);
+  }
+
+  70% {
+    clip-path: inset(0 round 32px);
+  }
+
+  to {
+    clip-path: inset(0 round 0);
   }
 }

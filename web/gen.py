@@ -60,6 +60,8 @@ T={
  fine='This page sets no cookies and loads no third-party trackers. Some content is generated or assisted by AI. The cards and profiles shown are examples. Apple, App Store, and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. Google Play is a trademark of Google LLC.',stop='Pause motion',go='Resume motion')}
 # Welche Fassung passt, entscheidet die Seite selbst: Eingabeart, Breite, Höhe. Das iPad meldet sich als Mac, hat aber Touch
 MODE='''window.sapaudeMode=function(){var m=function(q){return matchMedia(q).matches},w=innerWidth,h=innerHeight,touch=m("(pointer: coarse)")||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);if(!touch&&m("(prefers-reduced-motion: reduce)"))return"";return!touch&&w>=1000&&h>=600&&w/h>=1.15?"film":"pages"};(function(m,c){if(m)c.add("film");if(m=="pages"){c.add("pages");if(innerWidth/innerHeight<.95)c.add("tall")}})(sapaudeMode(),document.documentElement.classList)'''
+# Sprachwechsel zwischen den beiden Startseiten blendet nur, alles andere kommt und geht als Karte (start.css)
+SWAP='''addEventListener("pagereveal",function(e){var a=window.navigation&&navigation.activation,h=/^\\/(en\\/|de\\/)?(index\\.html)?$/;if(e.viewTransition&&e.viewTransition.types&&a&&a.from&&h.test(new URL(a.from.url).pathname))e.viewTransition.types.add("swap")})'''
 APP='https://apps.apple.com/app/sapaude/id6825464359'
 def page(l,t):
     up=t['up'];E=html.escape;play=f'https://play.google.com/store/apps/details?id=app.sapaude&hl={l}'
@@ -116,14 +118,15 @@ def page(l,t):
 {json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False,indent=2)}
   </script>
   <script>{MODE}</script>
+  <script>{SWAP}</script>
   <script type="module" src="{up}start.js"></script>
 </head>
 <body>
 <a class="skip" href="#karten">{t['skip']}</a>
 <header class="nav" id="nav">
-  <a class="brand" href="./" aria-label="sapaude.">sapaude<i aria-hidden="true"></i></a>
+  <a class="brand lit" href="./" aria-label="sapaude.">sapaude<i aria-hidden="true"></i></a>
   <nav aria-label="{t['navl']}" id="menu">{''.join(f'<a href="#{i}">{n}</a>' for i,n in t['nav'])}{t['lang']}{store}</nav>
-  <a class="pill" href="#app-holen">{t['get']}</a>
+  <a class="pill lit" href="#app-holen">{t['get']}</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="{t['menu']}"><span></span><span></span></button>
 </header>
 <div id="scroll">

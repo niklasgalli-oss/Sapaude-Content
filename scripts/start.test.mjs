@@ -101,3 +101,25 @@ test("both languages share one structure, no gradients, no external files", () =
   assert.equal(shape(read(PAGES.de)), shape(read(PAGES.en)));
   assert.doesNotMatch(read("docs/start.css"), /gradient|https?:\/\//);
 });
+
+test("page changes: every page slides in as a card, the logo stays, nothing moves for people who ask for less motion", () => {
+  for (const path of ["docs/start.css", "docs/styles.css"]) {
+    const css = read(path).replace(/\s+/g, " ");
+    assert.match(css, /@media ?\(prefers-reduced-motion: ?no-preference\) ?\{ ?@view-transition ?\{ ?navigation: ?auto/, path);
+    assert.equal(css.split("@view-transition").length - 1, 1, path);
+    assert.equal(css.split("view-transition-name:").length - 1, 1, path);
+  }
+  for (const path of Object.values(PAGES)) assert.match(read(path), /pagereveal/, path);
+});
+
+test("hover needs a real mouse, touch gets a pressed state, no web storage", () => {
+  const css = read("docs/start.css"), [before, mouse] = css.split("@media(hover:hover) and (pointer:fine){");
+  assert.doesNotMatch(before, /:hover/); assert.match(mouse, /\.pill:hover/);
+  for (const part of [".pill:active", ".badge:active", "summary:active", ".next:active"]) assert.ok(css.includes(part), part);
+  assert.doesNotMatch(read("docs/start.js"), /localStorage|sessionStorage|document\.cookie/);
+});
+
+test("depth while a scene rests: runs from -1 to 1, starts and ends level, never jumps", () => {
+  const plan = filmPlan(); assert.equal(plan.deep(0), 0); assert.ok(Math.abs(plan.deep(plan.end)) < 1e-6);
+  let last = 0; for (let s = 0; s <= plan.end; s += 0.005) { const d = plan.deep(s); assert.ok(Math.abs(d) <= 1 + 1e-9); assert.ok(Math.abs(d - last) < 0.09, `${s}`); last = d; }
+});
