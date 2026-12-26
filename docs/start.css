@@ -21,14 +21,14 @@ h3{font-weight:600;letter-spacing:-.015em}
 .brand{font:600 1.75rem/1 var(--serif);letter-spacing:-.03em;text-decoration:none;display:inline-flex;align-items:baseline}
 .brand i{width:.24em;height:.24em;background:currentColor;margin-left:.06em}
 .nav nav{margin-left:auto;display:flex;gap:26px}
-.nav nav a{text-decoration:none;font-size:1rem;padding-block:12px}.nav nav a:hover{text-decoration:underline}
+.nav nav a{text-decoration:none;font-size:1rem;padding-block:12px}
 .nav .l,.nav .r{transition:color .12s linear}
-.pill{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:15px;background:var(--ink);color:var(--paper);font-weight:600;font-size:1.0625rem;text-decoration:none;white-space:nowrap;transition:transform .16s var(--out),background-color .12s linear,color .12s linear}
-.pill:active,.badge:active{transform:scale(.97)}.pill.light{background:var(--paper);color:var(--ink)}
+.pill{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:15px;background:var(--ink);color:var(--paper);font-weight:600;font-size:1.0625rem;text-decoration:none;white-space:nowrap;transform:translate(var(--mx,0),var(--my,0)) scale(var(--sc,1));transition:transform .28s var(--out),background-color .12s linear,color .12s linear}.pill:active{--sc:.95;transition-duration:.09s,.12s,.12s}
+.pill.light{background:var(--paper);color:var(--ink)}
 .lit,.menu-btn.lit{color:var(--paper)}.pill.lit{background:var(--paper);color:var(--ink)}
 .menu-btn{display:none}
 .store{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.badge{display:block;border-radius:8px;transition:transform .16s var(--out)}
+.badge{display:block;border-radius:8px;transition:transform .28s var(--out)}.badge:active{transform:scale(.96);transition-duration:.09s}
 .badge.ios img{height:52px;width:auto}
 .badge.play img{height:67.7px;width:auto;margin-block:-7.85px} /* Datei hat oben und unten je 29 von 250 px Rand: sichtbar 52 px */
 
@@ -54,9 +54,43 @@ details[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
 .cap .prose{margin:0;padding:0 34px 20px 0;font-size:1.0625rem;line-height:1.5;max-width:44em}
 .claim{font-family:var(--serif)}.cap .claim{font-size:clamp(3.5rem,11vw,11rem);letter-spacing:-.045em;line-height:.94}
 .foot{display:grid;grid-template-columns:1.5fr repeat(3,auto);gap:28px clamp(28px,5vw,88px);width:100%}
-.foot nav{display:flex;flex-direction:column}.foot a{text-decoration:none;padding-block:6px;font-size:1rem}.foot a:hover{text-decoration:underline}.foot .brand{font-size:2rem}
+.foot nav{display:flex;flex-direction:column}.foot a{text-decoration:none;padding-block:6px;font-size:1rem}.foot .brand{font-size:2rem}
 .foot .who p{margin-top:8px;font-size:1rem}.calm{display:none}
 .foot .fine{grid-column:1/-1;margin-top:0;font-size:.9375rem;line-height:1.5;max-width:none!important;color:#C7C1B5}
+
+/* Kleine Reaktionen. Am PC auf den Zeiger, auf Handy und iPad auf den Tipp */
+a,button,summary{-webkit-tap-highlight-color:transparent}
+.nav nav a:not(.badge),.foot nav a,.foot .who p a{align-self:flex-start;position:relative;transition:opacity .12s linear}.nav nav a:not(.badge)::after,.foot nav a::after,.foot .who p a::after{content:"";position:absolute;inset:auto 0 5px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:0 0;transition:transform .34s var(--out)}
+.nav nav a:active,.foot a:active,.calm:active{opacity:.55}
+.brand i{transition:transform .4s var(--out)}.brand:active i{transform:scale(1.7)}
+summary h3{transition:transform .32s var(--out)}summary:active h3{transform:translateX(6px)}
+details{interpolate-size:allow-keywords}details::details-content{height:0;overflow:clip;transition:height .34s var(--out),content-visibility .34s allow-discrete}details[open]::details-content{height:auto}
+details[open]>.prose{animation:answer .42s var(--out) backwards}@keyframes answer{from{opacity:0;transform:translateY(-8px)}}
+.film .stage.open{cursor:pointer}
+@media(hover:hover) and (pointer:fine){
+.nav nav a:not(.badge):hover::after,.foot nav a:hover::after,.foot .who p a:hover::after{transform:none}
+.pill:hover{--sc:1.035}.pill:active{--sc:.95}.badge:hover{transform:translateY(-2px) scale(1.025)}.badge:active{transform:scale(.96)}
+.brand:hover i{transform:rotate(90deg) scale(1.25)}
+summary:hover h3{transform:translateX(8px)}summary:hover::after{transform:rotate(45deg) translate(1px,1px)}details[open] summary:hover::after{transform:rotate(-135deg) translate(1px,1px)}
+.next:hover svg{transform:translateY(4px)}}
+
+/* Beim Laden kommt der Einstieg nacheinander herein */
+@media(prefers-reduced-motion:no-preference){.film .hero .in>*{animation:arrive .8s var(--out) backwards}.film .hero .in>p{animation-delay:.12s}.film .hero .in>.store{animation-delay:.22s}@keyframes arrive{from{opacity:0;transform:translateY(26px)}}}
+
+/* Seitenwechsel wie in der App: Die Unterseite schiebt sich als Karte über die Startseite (styles.css), zurück gleitet sie wieder nach unten weg.
+   Browser ohne diese Technik wechseln wie gewohnt */
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+.nav .brand{view-transition-name:brand}
+::view-transition{background:var(--ink)}
+::view-transition-group(*){animation-duration:.46s;animation-timing-function:cubic-bezier(.32,.72,0,1)}
+::view-transition-image-pair(root){isolation:auto}
+::view-transition-old(root),::view-transition-new(root){mix-blend-mode:normal;animation:.46s cubic-bezier(.32,.72,0,1) both}
+::view-transition-old(root){z-index:1;animation-name:card-off}::view-transition-new(root){animation-name:step-up}
+@keyframes card-off{from{clip-path:inset(0 round 0)}30%{clip-path:inset(0 round 32px)}to{transform:translateY(100%);clip-path:inset(0 round 32px)}}
+@keyframes step-up{from{transform:scale(.94);opacity:.6;clip-path:inset(0 round 32px)}to{clip-path:inset(0 round 0)}}
+/* Sprachwechsel: gleiche Ebene, deshalb nur blenden */
+html:active-view-transition-type(swap)::view-transition-old(root){animation:.28s linear .14s both fade-off}html:active-view-transition-type(swap)::view-transition-new(root){animation:none}
+@keyframes fade-off{to{opacity:0}}
 
 /* Bühne: ein Bild, das stehen bleibt. Gezeichnet wird auf der Leinwand, Texte liegen darüber.
    film: Scrollfilm am PC. film pages: ganze Szenen auf Handy und iPad, tall im Hochformat */
@@ -88,8 +122,8 @@ details[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
 .calm{appearance:none;background:none;border:0;color:inherit;font:inherit;font-size:1rem;padding:10px 0;margin-top:2px;cursor:pointer;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
 
 /* Handy und iPad */
-.pages .next{display:flex;align-items:center;justify-content:center;gap:10px;position:absolute;left:var(--edge);bottom:max(20px,env(safe-area-inset-bottom));min-height:52px;padding:0 24px;border:0;border-radius:16px;background:var(--ink);color:var(--paper);font:600 1.0625rem/1 Inter,system-ui,sans-serif;cursor:pointer;touch-action:manipulation;transition:transform .16s var(--out),background-color .2s linear,color .2s linear,opacity .2s linear}
-.pages .next.lit{background:var(--paper);color:var(--ink)}.pages .next:active{transform:scale(.97)}
+.pages .next{display:flex;align-items:center;justify-content:center;gap:10px;position:absolute;left:var(--edge);bottom:max(20px,env(safe-area-inset-bottom));min-height:52px;padding:0 24px;border:0;border-radius:16px;background:var(--ink);color:var(--paper);font:600 1.0625rem/1 Inter,system-ui,sans-serif;cursor:pointer;touch-action:manipulation;transform:translate(var(--mx,0),var(--my,0)) scale(var(--sc,1));transition:transform .28s var(--out),background-color .2s linear,color .2s linear,opacity .2s linear}
+.pages .next.lit{background:var(--paper);color:var(--ink)}.pages .next:active{--sc:.94;transition-duration:.09s,.2s,.2s,.2s}.next svg{transition:transform .36s var(--out)}.next:active svg{transform:translateY(5px)}
 .pages .cap p{max-width:21em}.pages:not(.tall) .hero .in{bottom:104px}
 .pages:not(.tall) .mid .in{top:calc(50% - 8px)}.pages:not(.tall) .faq-view{bottom:20px}
 .pages #menu .store{display:flex}
