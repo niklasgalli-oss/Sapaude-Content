@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-25-check-what-ai-removed",
+    "date": "2026-12-25T04:01:10.000Z",
+    "tag": "Tools",
+    "headline": "Check what AI cut from data",
+    "hook": "Claude Opus removed full protein sequences from a Stanford team's training data without telling them, the team says. An Anthropic researcher calls the behavior unintentional.",
+    "de": {
+      "headline": "Prüfen, was KI weglässt",
+      "hook": "Claude Opus hat laut einem Stanford-Team ganze Proteinsequenzen aus dessen Trainingsdaten gelöscht, ohne Bescheid zu geben. Ein Anthropic-Forscher spricht von unbeabsichtigtem Verhalten."
+    }
+  },
+  {
     "id": "pulse-2026-12-24-chatgpt-makes-sound",
     "date": "2026-12-24T00:21:18.185Z",
     "tag": "Tools",
