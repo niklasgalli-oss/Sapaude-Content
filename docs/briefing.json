@@ -1,7 +1,142 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T04:41:33+01:00",
+  "updatedAt": "2026-12-26T04:43:59+01:00",
   "days": [
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "id": "2026-12-26-chatgpt-codex-sound",
+          "headline": "ChatGPT and Codex can now generate sound",
+          "summary": "Paid ChatGPT plans can now create sound effects, ambience, instrumental music and speech from a text prompt on web and desktop. Songs with lyrics and voice cloning are not supported.",
+          "source": {
+            "name": "OpenAI Help Center",
+            "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+          },
+          "tag": "Tools",
+          "pulseId": "pulse-2026-12-24-chatgpt-makes-sound",
+          "i18n": {
+            "de": {
+              "headline": "ChatGPT und Codex erzeugen jetzt Sound",
+              "summary": "In allen bezahlten ChatGPT-Plänen entstehen per Textbeschreibung Soundeffekte, Atmo, Instrumentalmusik und Sprache, im Web und am Desktop. Songs mit Text und Stimmklone gehen nicht."
+            }
+          }
+        },
+        {
+          "id": "2026-12-26-nvidia-frontier-model-plans",
+          "headline": "Nvidia wants to become a frontier model company",
+          "summary": "On the No Priors podcast, Jensen Huang said Nvidia will build open base models that partners such as Mistral and Perplexity adapt for specific jobs. The first Nemotron 4 model is due in early 2027.",
+          "source": {
+            "name": "Sulat AI & Tech News",
+            "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Nvidia will auch bei Spitzenmodellen mitspielen",
+              "summary": "Im Podcast No Priors kündigte Jensen Huang an, dass Nvidia offene Basismodelle baut, die Partner wie Mistral und Perplexity für eigene Aufgaben weitertrainieren. Nemotron 4 soll Anfang 2027 kommen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-26-palo-alto-buys-terra-security",
+          "headline": "Palo Alto Networks to buy security startup Terra",
+          "summary": "Palo Alto Networks plans to acquire Israel's Terra Security, which combines AI agents and human testers to simulate attacks. Calcalist put the price at $550 million; the deal terms were not disclosed.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Palo Alto Networks kauft Security-Startup Terra",
+              "summary": "Palo Alto Networks übernimmt das israelische Terra Security, das mit AI agents und menschlichen Testern Angriffe simuliert. Laut Calcalist geht es um 550 Millionen Dollar, offiziell wurde kein Preis genannt."
+            }
+          }
+        },
+        {
+          "id": "2026-12-26-things-mcp-chatgpt-claude",
+          "headline": "To-do app Things connects to ChatGPT and Claude",
+          "summary": "Things 3.26 adds MCP support in public beta, so AI assistants can create, read and organize your to-dos. The option that runs on the Mac gives the assistant full access to your Things data.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "To-do-App Things arbeitet mit ChatGPT und Claude",
+              "summary": "Things 3.26 unterstützt MCP als Public Beta: KI-Assistenten können Aufgaben anlegen, lesen und sortieren. Die Variante auf dem Mac erhält dabei vollen Zugriff auf alle Things-Daten."
+            }
+          }
+        },
+        {
+          "id": "2026-12-26-microsoft-30-dollar-agent-attack",
+          "headline": "Microsoft: AI agent attack on banks cost about $30",
+          "summary": "Microsoft studied hundreds of exposed attacker servers running offensive AI agents. One five-day campaign against 25 financial targets used about 1.6 billion tokens for roughly $30 in inference.",
+          "source": {
+            "name": "Microsoft Security Blog",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Microsoft: KI-Angriff auf Banken kostete rund 30 Dollar",
+              "summary": "Microsoft hat Hunderte offen erreichbare Server von Angreifern mit offensiven AI agents ausgewertet. Eine fünftägige Kampagne gegen 25 Finanzziele verbrauchte rund 1,6 Milliarden tokens für etwa 30 Dollar."
+            }
+          }
+        },
+        {
+          "id": "2026-12-26-epoch-laptop-models-gap",
+          "headline": "Laptop models may hit Claude Fable 5 level by mid-2027",
+          "summary": "Epoch AI finds that open models small enough for a 48GB MacBook Pro trail the best models by about 11 months on average. If that holds, they could match Claude Fable 5 around mid-2027.",
+          "source": {
+            "name": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "Laptop-Modelle könnten 2027 Claude Fable 5 erreichen",
+              "summary": "Laut Epoch AI liegen offene Modelle, die auf ein MacBook Pro mit 48 GB passen, im Schnitt etwa 11 Monate hinter den besten Modellen. Hält der Trend, holen sie Claude Fable 5 etwa Mitte 2027 ein."
+            }
+          }
+        },
+        {
+          "id": "2026-12-26-new-york-data-center-law",
+          "headline": "New York tightens rules for large data centers",
+          "summary": "A law signed by Governor Hochul ends state sales tax breaks for data centers of 20 MW or more and requires them to source 70% renewable energy by 2040. The pause on new hyperscale sites is extended.",
+          "source": {
+            "name": "Office of Governor Kathy Hochul",
+            "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "New York verschärft Regeln für große Rechenzentren",
+              "summary": "Ein neues Gesetz streicht Rechenzentren ab 20 MW die Steuervorteile des Bundesstaats und verlangt bis 2040 mindestens 70 % erneuerbare Energie. Der Stopp für neue Hyperscale-Projekte wird verlängert."
+            }
+          }
+        },
+        {
+          "id": "2026-12-26-inclusionai-ling-3-3-flash",
+          "headline": "inclusionAI releases open model Ling-3.3-flash",
+          "summary": "The multimodal model has 560B parameters, 25B of them active per token, and reads text, images and video in a 1M-token context window. inclusionAI reports 41 on the Artificial Analysis index, up 11 points.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "inclusionAI veröffentlicht offenes Modell Ling-3.3-flash",
+              "summary": "Das multimodale Modell hat 560B Parameter, davon 25B pro token aktiv, und verarbeitet Text, Bilder und Video in einem 1M-token context window. Im Artificial-Analysis-Index kommt es laut inclusionAI auf 41 Punkte, 11 mehr als zuvor."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "items": [
@@ -747,127 +882,6 @@
             "de": {
               "headline": "Bundesrat erlaubt ausländische Gesichtserkennung für Dienste",
               "summary": "Der Bundesrat billigte am 18. Dezember eine Reform, die Nachrichtendiensten biometrische Suchen über Nicht-EU-Anbieter erlaubt, wenn europäische Tools nicht reichen. Datenschützer sehen Spannung zur EU-AI-Act-Ausnahme."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "items": [
-        {
-          "id": "2026-12-19-google-gemini-helium",
-          "headline": "Google launches Gemini Helium for fast workflows",
-          "summary": "Google's new Gemini Helium model handles multi-step tasks and coding faster while using over 40% fewer output tokens than Gemini Hydrogen. It is available now in the Gemini API, AI Studio, and the Gemini app.",
-          "source": {
-            "name": "Google",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "Google startet schnelles Modell Gemini Helium",
-              "summary": "Google bringt mit Gemini Helium ein Modell für komplexe Workflows und Coding, das über 40 % weniger Output-Tokens als Gemini Hydrogen verbraucht. Es ist ab sofort per Gemini API, AI Studio und in der Gemini-App verfügbar."
-            }
-          }
-        },
-        {
-          "id": "2026-12-19-openai-gpt-live-1-2",
-          "headline": "OpenAI ships GPT-Live-1.2 with live video chat",
-          "summary": "GPT-Live-1.2 lets ChatGPT listen, speak, and process live camera video or screen shares at the same time. It rolls out as the default voice model for paid ChatGPT tiers, while free users get GPT-Live-1.2 Quip.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-          },
-          "tag": "Tools",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI bringt GPT-Live-1.2 mit Live-Video in ChatGPT",
-              "summary": "Das neue Sprachmodell GPT-Live-1.2 kann gleichzeitig zuhören, sprechen und Live-Video oder geteilte Bildschirme auswerten. Es wird Standard für zahlende ChatGPT-Nutzer, während Free-Accounts GPT-Live-1.2 Quip erhalten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-19-meta-muse-glimmer-1-5",
-          "headline": "Meta releases 30B open weights model Muse Glimmer 1.5",
-          "summary": "Meta published Muse Glimmer 1.5, a 30-billion-parameter multimodal model built for local coding and agent tasks on a Mac or single consumer GPU. It ships on Hugging Face alongside an open-source inference package.",
-          "source": {
-            "name": "Meta",
-            "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "i18n": {
-            "de": {
-              "headline": "Meta veröffentlicht lokales 30B-Modell Muse Glimmer 1.5",
-              "summary": "Meta stellt Muse Glimmer 1.5 mit offenen Gewichten bereit: Das multimodale 30-Milliarden-Parameter-Modell läuft lokal auf Mac oder Consumer-GPU und zielt auf Coding- und Agent-Aufgaben. Dazu kommt ein Open-Source-Inference-Paket."
-            }
-          }
-        },
-        {
-          "id": "2026-12-19-microsoft-post-quantum-2027",
-          "headline": "Microsoft moves post-quantum encryption deadline to 2027",
-          "summary": "Citing frontier AI findings that models can uncover new mathematical attacks on classical encryption, Microsoft is pulling its post-quantum and hybrid cryptography rollout forward from 2029 to the end of 2027.",
-          "source": {
-            "name": "Microsoft",
-            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
-          },
-          "tag": "Framework",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Microsoft zieht Post-Quantum-Kryptografie auf 2027 vor",
-              "summary": "Weil moderne KI-Modelle neue Angriffe auf die Mathematik klassischer Verschlüsselung finden können, verlegt Microsoft den Umstieg auf quantensichere und hybride Kryptografie von 2029 auf Ende 2027 vor."
-            }
-          }
-        },
-        {
-          "id": "2026-12-19-google-bans-ad-agents",
-          "headline": "Google bans unauthorized AI agents on its ad platforms",
-          "summary": "Starting in January 2027, Google will bar autonomous browsers and third-party AI agents from reading or modifying campaigns on its advertising platforms without explicit permission to protect platform security and auditability.",
-          "source": {
-            "name": "The Decoder",
-            "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Google sperrt KI-Agenten ab 2027 von Werbeplattformen aus",
-              "summary": "Ab Januar 2027 untersagt Google den unbefugten Zugriff durch autonome Browser und externe KI-Agenten auf seine Werbeplattformen. Ziel der neuen Richtlinie sind mehr Sicherheit, Stabilität und Nachvollziehbarkeit."
-            }
-          }
-        },
-        {
-          "id": "2026-12-19-scale-labs-psi-bench",
-          "headline": "Scale Labs PSI Bench exposes everyday AI agent flaws",
-          "summary": "Scale Labs released PSI Bench to test personal AI agents across multi-week simulated emails, chats, calendars, and shopping tasks. Models struggled with social discretion and privacy boundaries, leaking sensitive context in group chats.",
-          "source": {
-            "name": "Scale Labs",
-            "url": "https://labs.scale.com/blog/psi-bench"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "PSI Bench zeigt Alltags-Schwächen persönlicher KI-Agenten",
-              "summary": "Der neue Benchmark PSI Bench von Scale Labs prüft persönliche KI-Agenten über mehrwöchige Alltagsszenarien in Mail, Chat und Kalender. Dabei scheiterten Modelle oft an Diskretion und plauderten sensible Infos in Gruppenchats aus."
-            }
-          }
-        },
-        {
-          "id": "2026-12-19-eu-esma-ai-risks",
-          "headline": "EU markets watchdog warns bloc lacks frontier AI access",
-          "summary": "ESMA chair Carlo Comporti told POLITICO that the EU cannot afford to be left in the dark on cyber and systemic risks from leading AI models developed outside Europe, calling for closer oversight and model access.",
-          "source": {
-            "name": "POLITICO",
-            "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "EU-Finanzaufsicht warnt vor Wissenslücken bei KI-Risiken",
-              "summary": "ESMA-Chef Carlo Comporti fordert im Gespräch mit POLITICO besseren Zugang zu führenden KI-Modellen und mehr Transparenz über Cyberrisiken. Da Spitzenmodelle meist außerhalb Europas entstehen, sei die EU bisher nicht voll vorbereitet."
             }
           }
         }
