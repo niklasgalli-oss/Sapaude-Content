@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-27-faster-ai-memory-chips",
+    "date": "2026-12-27T02:16:00.000Z",
+    "tag": "Hardware",
+    "headline": "AI memory starts early",
+    "hook": "SK hynix has started mass production of HBM4E, its next generation of high-bandwidth memory for AI chips, earlier than planned. First up is an 8-layer, 32 GB version.",
+    "de": {
+      "headline": "KI-Speicher startet früher",
+      "hook": "SK hynix hat die Serienfertigung von HBM4E gestartet, der nächsten Generation von High-Bandwidth Memory für KI-Chips, und zwar früher als geplant. Den Anfang macht eine Version mit acht Lagen und 32 GB."
+    }
+  },
+  {
     "id": "pulse-2026-12-25-check-what-ai-removed",
     "date": "2026-12-25T04:01:10.000Z",
     "tag": "Tools",
