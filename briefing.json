@@ -1,7 +1,140 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T04:43:59+01:00",
+  "updatedAt": "2026-12-27T04:41:54+01:00",
   "days": [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "id": "2026-12-27-dutch-court-halts-meta-glasses",
+          "headline": "Dutch court halts sales of Meta's AI glasses",
+          "summary": "In a preliminary ruling, an Amsterdam judge bars Meta from selling its camera glasses in the Netherlands and from using recordings of Dutch residents for AI training. Meta plans to appeal.",
+          "source": {
+            "name": "Rechtspraak",
+            "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Gericht stoppt Verkauf von Metas KI-Brille",
+              "summary": "In einem Eilverfahren untersagt ein Amsterdamer Gericht vorläufig den Verkauf der Kamerabrille in den Niederlanden und das AI-Training mit Aufnahmen dort lebender Menschen. Meta will Berufung einlegen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-27-north-korea-hackers-used-chatbots",
+          "headline": "North Korean hackers used US chatbots for crypto theft",
+          "summary": "According to a WSJ report, a hacking ring the FBI links to over $400 million in stolen crypto used ChatGPT, Claude, Gemini and Grok at almost every step, alongside classic social engineering.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Nordkoreas Hacker nutzten US-Chatbots für Krypto-Diebstahl",
+              "summary": "Laut WSJ setzte eine Hackergruppe, der das FBI über 400 Mio. Dollar Krypto-Diebstahl zuschreibt, fast durchgehend ChatGPT, Claude, Gemini und Grok ein, kombiniert mit klassischem Social Engineering."
+            }
+          }
+        },
+        {
+          "id": "2026-12-27-bbva-bans-passwords-for-agents",
+          "headline": "BBVA bars customers from giving agents bank passwords",
+          "summary": "From February 24, 2027, the Spanish bank's terms treat passwords as non-transferable, also to AI agents. Customers who share them anyway are bound by the resulting transactions.",
+          "source": {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "BBVA verbietet Bank-Passwörter für AI agents",
+              "summary": "Ab 24. Februar 2027 gelten Passwörter bei der spanischen Bank als nicht übertragbar, auch an AI agents. Wer sie trotzdem teilt, haftet für die daraus folgenden Transaktionen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-27-sk-hynix-hbm4e-mass-production",
+          "headline": "SK hynix starts mass production of HBM4E early",
+          "summary": "The chipmaker is now producing an 8-high, 32 GB version of its next AI memory ahead of schedule, with over 16 Gbps per pin and more than 20% better power efficiency.",
+          "source": {
+            "name": "SK hynix",
+            "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "SK hynix startet HBM4E-Massenfertigung früher",
+              "summary": "Der Chiphersteller produziert die nächste Speichergeneration für AI-Chips vorzeitig in Serie: 8 Lagen, 32 GB, über 16 Gbps pro Pin und mehr als 20 % bessere Energieeffizienz."
+            }
+          }
+        },
+        {
+          "id": "2026-12-27-deepmind-multiverse-benchmark",
+          "headline": "Top agents still fail about 30% of everyday tasks",
+          "summary": "Google DeepMind's MultiVerse benchmark tests 12 models in copies of apps like Gmail and Slack. The best one fails almost a third of tasks, often by guessing instead of asking the user.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+          },
+          "tag": "Benchmarks",
+          "i18n": {
+            "de": {
+              "headline": "Selbst beste AI agents scheitern an 30 % der Aufgaben",
+              "summary": "Googles neuer benchmark MultiVerse von DeepMind testet 12 Modelle in Nachbauten von Gmail, Slack und Co. Selbst das beste scheitert an fast jeder dritten Aufgabe, oft weil es rät statt nachzufragen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-27-tesla-fsd-grok-voice",
+          "headline": "Tesla FSD v15.2 lets Grok start self-driving by voice",
+          "summary": "Early access owners can now ask Grok to start FSD (Supervised), change the route or switch speed profiles. A new Tap to Go mode parks at a spot tapped on screen at low speed.",
+          "source": {
+            "name": "Not a Tesla App",
+            "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Tesla FSD v15.2: Grok startet das Fahren per Sprache",
+              "summary": "Early-Access-Fahrer können Grok jetzt bitten, FSD (Supervised) zu starten, die Route zu ändern oder das Fahrprofil zu wechseln. Neu ist auch Tap to Go zum Einparken per Fingertipp."
+            }
+          }
+        },
+        {
+          "id": "2026-12-27-china-speeds-up-training-data-rules",
+          "headline": "China speeds up rules for AI training data",
+          "summary": "China's National Data Administration plans to fast-track a policy backing the use of lawfully obtained data for training and running AI models, with more guidance on data ownership.",
+          "source": {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "China beschleunigt Regeln für AI-Trainingsdaten",
+              "summary": "Die nationale Datenbehörde will eine Regelung schneller umsetzen, die rechtmäßig erhobene Daten für Training und Betrieb von AI-Modellen freigibt, ergänzt um Vorgaben zu Dateneigentum."
+            }
+          }
+        },
+        {
+          "id": "2026-12-27-ai-pace-quitting-2026",
+          "headline": "2026 saw a wave of 'pace-quitting' at AI labs",
+          "summary": "TechCrunch counts at least 16 researchers who left or were pushed out of top labs since February, many warning that AI moves faster than safety work. Several now work at auditors like METR.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "2026 brachte eine Kündigungswelle an AI-Labs",
+              "summary": "TechCrunch zählt seit Februar mindestens 16 Forschende, die Top-Labs verlassen haben oder gehen mussten, oft mit der Warnung, AI sei schneller als die Sicherheitsforschung. Einige prüfen jetzt bei METR."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "items": [
@@ -764,124 +897,6 @@
             "de": {
               "headline": "BGH legt LAION-Urheberrechtsstreit dem EuGH vor",
               "summary": "Der Bundesgerichtshof hat das Verfahren eines Fotografen gegen LAION-5B ausgesetzt und bittet den EuGH um Klärung zu Text-and-Data-Mining-Ausnahmen und Opt-out-Vorbehalten. Ein Urteil steht noch aus."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "items": [
-        {
-          "id": "2026-12-20-anthropic-pretraining-safeguards",
-          "headline": "Anthropic to block LLM pretraining research in next Opus",
-          "summary": "Starting with its next Opus model, Anthropic will block work on LLM pretraining and slow AI R&D gains in public releases to keep capabilities near Opus 5.5. Regular coding and non-LLM machine learning remain allowed.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic blockiert LLM-Pretraining im nächsten Opus",
-              "summary": "Ab dem nächsten Opus-Modell sperrt Anthropic Forschung zum LLM-Pretraining und bremst gezielt KI-F&E-Fortschritte öffentlicher Modelle nahe dem Stand von Opus 5.5. Normales Coding und andere ML-Projekte bleiben erlaubt."
-            }
-          }
-        },
-        {
-          "id": "2026-12-20-prime-intellect-intellect-4",
-          "headline": "Prime Intellect releases 284B open agent model INTELLECT-4",
-          "summary": "Built on DeepSeek-V4-Flash, INTELLECT-4 is an open-weight 284B mixture-of-experts model with 13B active parameters and a 1M-token context window for long tasks. Weights and the full training stack are live on Hugging Face.",
-          "source": {
-            "name": "Prime Intellect",
-            "url": "https://www.primeintellect.ai/blog/intellect-4"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Prime Intellect veröffentlicht offenes Modell INTELLECT-4",
-              "summary": "Das Open-Weight-Modell INTELLECT-4 nutzt 284 Mrd. Parameter (13 Mrd. aktiv) und 1 Mio. Token Kontext für lange Agenten-Aufgaben. Gewichte und der komplette Trainings-Stack stehen auf Hugging Face bereit."
-            }
-          }
-        },
-        {
-          "id": "2026-12-20-nvidia-nemotron-cascade-3",
-          "headline": "NVIDIA opens 30B coding model Nemotron-Labs Cascade-3",
-          "summary": "NVIDIA released Nemotron-Labs Cascade-3, an open 30B mixture-of-experts model with 3B active parameters built for agentic coding. It trained across nearly one million coding, terminal, security, and 3D environments.",
-          "source": {
-            "name": "NVIDIA",
-            "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "NVIDIA öffnet 30B-Coding-Modell Nemotron-Labs Cascade-3",
-              "summary": "NVIDIA hat Nemotron-Labs Cascade-3 als offenes 30B-MoE-Modell mit 3 Mrd. aktiven Parametern für agentisches Coding freigegeben. Trainiert wurde es in fast einer Million Coding-, Terminal-, Security- und 3D-Umgebungen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-20-openai-codex-oversight-gap",
-          "headline": "OpenAI flags oversight gap as Codex makes research calls",
-          "summary": "OpenAI found research design calls by Codex agents grew 16x from April to November while traffic rose 8x. In an internal quiz on key agent choices, researchers identified what their agent actually did only 51% of the time.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/human-oversight-of-ai-research/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI-Studie: Forscher verlieren Überblick über Codex",
-              "summary": "Bei OpenAI stiegen Forschungs-Designentscheidungen von Codex-Agenten von April bis November um das 16-Fache. In einem internen Test zu wichtigen Agenten-Schritten erkannten Forscher nur 51 Prozent korrekt."
-            }
-          }
-        },
-        {
-          "id": "2026-12-20-openai-etched-chip-kernels",
-          "headline": "OpenAI models build fast Etched chip kernels in 28 hours",
-          "summary": "Using only hardware docs, OpenAI models wrote an inference kernel for Etched silicon unseen in training and reached 97% of theoretical peak speed in 28 hours. They also sped up Kimi-K3-2.8T and DeepSeek-V3.1 inference.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/faster-inference-with-etched/"
-          },
-          "tag": "Hardware",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI-Modelle optimieren Etched-Chip-Kernel in 28 Stunden",
-              "summary": "Allein anhand der Doku schrieben OpenAI-Modelle einen Inference-Kernel für Etched-Hardware und erreichten in 28 Stunden 97 Prozent der theoretischen Spitzenleistung. Auch Kimi-K3-2.8T und DeepSeek-V3.1 wurden beschleunigt."
-            }
-          }
-        },
-        {
-          "id": "2026-12-20-chatgpt-skydive-windows",
-          "headline": "ChatGPT Skydive voice control arrives on Windows",
-          "summary": "OpenAI brought its Skydive voice-driven computer control mode to the ChatGPT desktop app on Windows. Until January 2, Plus and Business Standard users can try it for one hour per week as part of the promotion alongside Pro plans.",
-          "source": {
-            "name": "The Verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "ChatGPT-Sprachsteuerung Skydive startet für Windows",
-              "summary": "OpenAI bringt die Sprach-Computersteuerung Skydive in die ChatGPT-Desktop-App für Windows. Bis zum 2. Januar können Plus- und Business-Standard-Nutzer das Feature eine Stunde pro Woche im Rahmen der Aktion testen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-20-germany-facial-recognition-reform",
-          "headline": "Germany backs foreign facial recognition for intelligence",
-          "summary": "Germany's Bundesrat passed an intelligence reform on December 18 allowing agencies to use non-EU biometric search firms when European tools fall short. Critics warn the rule tests the EU AI Act's national security carve-out.",
-          "source": {
-            "name": "Biometric Update",
-            "url": "https://www.biometricupdate.com/202612/germany-opens-door-to-foreign-facial-recognition-providers-under-intelligence-reforms"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Bundesrat erlaubt ausländische Gesichtserkennung für Dienste",
-              "summary": "Der Bundesrat billigte am 18. Dezember eine Reform, die Nachrichtendiensten biometrische Suchen über Nicht-EU-Anbieter erlaubt, wenn europäische Tools nicht reichen. Datenschützer sehen Spannung zur EU-AI-Act-Ausnahme."
             }
           }
         }
