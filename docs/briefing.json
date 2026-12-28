@@ -1,7 +1,143 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T04:41:54+01:00",
+  "updatedAt": "2026-12-28T04:46:13+01:00",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": "2026-12-28-gemini-cryptanalysis-safeguards",
+          "headline": "Google blocks Gemini from helping break encryption",
+          "summary": "Google DeepMind is rolling out safeguards on its newest Gemini models, Carbon and Neon, so they can't be used to crack widely used cryptography. It points to a US advisory urging a faster move to post-quantum encryption.",
+          "source": {
+            "name": "Google DeepMind",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Google sperrt Gemini fürs Knacken von Verschlüsselung",
+              "summary": "Google DeepMind führt bei den neuesten Gemini-Modellen Carbon und Neon Schutzmechanismen ein, damit sie nicht zum Brechen gängiger Kryptografie taugen. Anlass ist auch eine US-Warnung, schneller auf Post-Quanten-Verschlüsselung umzusteigen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-28-openai-strong-bsd-proof",
+          "headline": "OpenAI claims proof of the stronger BSD conjecture",
+          "summary": "Six days after its first claim, OpenAI posted manuscripts and Lean code it says prove the strong form of the Birch and Swinnerton-Dyer conjecture. Independent review of both proofs is still pending.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+          },
+          "tag": "Benchmarks",
+          "level": "advanced",
+          "pulseId": "pulse-2026-12-20-openai-bsd-lean-proof",
+          "i18n": {
+            "de": {
+              "headline": "OpenAI meldet Beweis der starken BSD-Vermutung",
+              "summary": "Sechs Tage nach dem ersten Anspruch hat OpenAI Manuskripte und Lean-Code veröffentlicht, die die starke Form der Birch-Swinnerton-Dyer-Vermutung beweisen sollen. Eine unabhängige Prüfung beider Beweise steht noch aus."
+            }
+          }
+        },
+        {
+          "id": "2026-12-28-chip-export-bill-becomes-law",
+          "headline": "Trump lets AI chip export bill become law unsigned",
+          "summary": "Trump said he won't sign the Export Controls Modernization Act, the sweeping chip export bill Congress passed, but will let it become law anyway. Without a veto, it is set to take effect on January 1.",
+          "source": {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Trump lässt Chip-Exportgesetz ohne Unterschrift durch",
+              "summary": "Trump will den Export Controls Modernization Act, das umfassende Chip-Exportgesetz des Kongresses, nicht unterschreiben, aber auch kein Veto einlegen. Damit soll es am 1. Januar automatisch Gesetz werden."
+            }
+          }
+        },
+        {
+          "id": "2026-12-28-ai-hack-chinese-payment-firms",
+          "headline": "AI-assisted hackers hit over 50 Chinese payment firms",
+          "summary": "Citing Caixin, attackers using AI tools broke into systems linking payment firms to banks and sent unauthorized transfer orders, most recently on Christmas Eve. At least one firm lost several million yuan.",
+          "source": {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "KI-Hacker treffen über 50 chinesische Zahlungsfirmen",
+              "summary": "Laut Caixin drangen Angreifer mit KI-Werkzeugen in Systeme ein, die Zahlungsdienstleister mit Banken verbinden, und schickten unerlaubte Überweisungsaufträge, zuletzt an Heiligabend. Eine Firma verlor mehrere Millionen Yuan."
+            }
+          }
+        },
+        {
+          "id": "2026-12-28-minimax-m4-designs-chip",
+          "headline": "MiniMax says its AI designed a full chip layout",
+          "summary": "MiniMax reports its M4 model took an attention accelerator from spec to a 55nm layout using Chinese design tools. It claims big efficiency gains, but the chip has only run on FPGAs, not in real silicon.",
+          "source": {
+            "name": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "MiniMax: KI entwirft komplettes Chip-Layout",
+              "summary": "Laut MiniMax hat sein Modell M4 einen Attention-Beschleuniger von der Spezifikation bis zum 55-nm-Layout mit chinesischen Design-Tools entworfen. Getestet wurde er bisher nur auf FPGAs, nicht als echter Chip."
+            }
+          }
+        },
+        {
+          "id": "2026-12-28-deepseek-search-api-images",
+          "headline": "DeepSeek's Search API can now find images",
+          "summary": "Developers can now query DeepSeek's Search API with text or a reference image and get back matching images along with text from the source pages.",
+          "source": {
+            "name": "DeepSeek",
+            "url": "https://api-docs.deepseek.com/guides/search/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "DeepSeeks Search API findet jetzt auch Bilder",
+              "summary": "Entwickler können die Search API von DeepSeek jetzt mit Text oder einem Beispielbild abfragen und bekommen passende Bilder samt Text der jeweiligen Webseite zurück."
+            }
+          }
+        },
+        {
+          "id": "2026-12-28-nii-llm-jp-4-2-8b",
+          "headline": "Japan's NII releases an open 8B reasoning model",
+          "summary": "Japan's National Institute of Informatics released llm-jp-4.2-8b-thinking, an open model tuned for Japanese. In its own tests it beats the institute's older 33B model and roughly matches Qwen3.5-9B.",
+          "source": {
+            "name": "NII LLMC",
+            "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Japans NII veröffentlicht offenes 8B-Reasoning-Modell",
+              "summary": "Das japanische National Institute of Informatics hat llm-jp-4.2-8b-thinking veröffentlicht, ein offenes Modell mit Fokus auf Japanisch. In eigenen Tests schlägt es das ältere 33B-Modell und liegt etwa gleichauf mit Qwen3.5-9B."
+            }
+          }
+        },
+        {
+          "id": "2026-12-28-openmoss-eta-rl-27b",
+          "headline": "OpenMOSS releases an open robot-control model",
+          "summary": "OpenMOSS published ETA-RL-27B under Apache 2.0, trained in simulation without human demonstrations. It reports 76% success on unfamiliar simulated tasks but warns real robots may do worse.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "OpenMOSS veröffentlicht offenes Modell für Roboter",
+              "summary": "OpenMOSS hat ETA-RL-27B unter Apache 2.0 veröffentlicht, trainiert in Simulation ohne menschliche Vorführungen. Bei unbekannten simulierten Aufgaben gelingen 76 %, auf echten Robotern muss das nicht so sein."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
@@ -774,129 +910,6 @@
             "de": {
               "headline": "Dalpha sammelt 35 Mio. Dollar für Verhaltens-KI",
               "summary": "Das Start-up Dalpha aus Seoul hat in einer Series-A-Runde 35 Millionen Dollar eingesammelt, unter anderem von Krafton. Es entwickelt social world models, die vorhersagen sollen, wie Menschen etwa auf Preiserhöhungen reagieren."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "items": [
-        {
-          "id": "2026-12-21-openai-bsd-math-proof",
-          "headline": "OpenAI claims AI proof for Millennium math problem",
-          "summary": "OpenAI posted an 896-page paper and Lean code claiming an internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture. Independent mathematicians have not yet verified the proof.",
-          "source": {
-            "name": "The Next Web",
-            "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
-          },
-          "tag": "Benchmarks",
-          "level": "advanced",
-          "pulseId": "pulse-2026-12-20-openai-bsd-lean-proof",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI beansprucht KI-Beweis für Millennium-Problem",
-              "summary": "OpenAI veröffentlichte ein 896-Seiten-Paper samt Lean-Code: Ein internes Modell soll den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben. Eine unabhängige Prüfung steht noch aus."
-            }
-          }
-        },
-        {
-          "id": "2026-12-21-neel-nanda-leaves-deepmind",
-          "headline": "DeepMind interpretability lead quits with AI warning",
-          "summary": "Neel Nanda resigned from Google DeepMind, warning that reading a model's internal reasoning to spot deception may fail as systems grow stronger. He urged regulators to slow down development.",
-          "source": {
-            "name": "The Washington Post",
-            "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "DeepMind-Interpretability-Chef kündigt mit KI-Warnung",
-              "summary": "Neel Nanda hat Google DeepMind verlassen und warnt, dass das Auslesen von Reasoning zur Erkennung von Täuschung bei stärkeren Modellen versagen könnte. Er fordert mehr Tempo bei Regulierung und Sicherheit."
-            }
-          }
-        },
-        {
-          "id": "2026-12-21-chatgpt-intelligent-ui",
-          "headline": "OpenAI details how ChatGPT builds live interfaces",
-          "summary": "OpenAI explained its Intelligent UI response system, which lets ChatGPT generate interactive diagrams, structured layouts, and small tools on the fly instead of relying only on plain text answers.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/how-we-built-intelligent-ui/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI zeigt, wie ChatGPT Live-Interfaces baut",
-              "summary": "Mit Intelligent UI generiert ChatGPT Antworten nicht mehr nur als Text, sondern erstellt je nach Aufgabe dynamische Diagramme, Layouts und kleine interaktive Tools direkt im Chat."
-            }
-          }
-        },
-        {
-          "id": "2026-12-21-morgan-stanley-claude-agents",
-          "headline": "Morgan Stanley runs Claude agents in finance ops",
-          "summary": "Morgan Stanley built Claude agents with Anthropic to trace accounting mismatches across systems, processing 18,000 discrepancies in the first month. Its fund services unit also uses them for rule checks.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
-          },
-          "tag": "Tools",
-          "pulseId": "pulse-2026-12-18-morgan-stanley-claude-agents",
-          "i18n": {
-            "de": {
-              "headline": "Morgan Stanley nutzt Claude-Agents im Finanzbereich",
-              "summary": "Zusammen mit Anthropic prüft Morgan Stanley Buchungsdifferenzen per Claude-Agent: Im ersten Monat bearbeitete das System 18.000 Fälle. Auch die Fondsverwaltung nutzt Agents für Kundenregeln."
-            }
-          }
-        },
-        {
-          "id": "2026-12-21-factory-cve-remediation",
-          "headline": "Factory launches agent fleet to patch security flaws",
-          "summary": "Factory introduced its CVE Remediation Workstream, combining frontier models and security scanners to verify whether reported vulnerabilities are truly exploitable and ship fixes automatically.",
-          "source": {
-            "name": "Factory",
-            "url": "https://factory.com/news/cve-remediation-workstream"
-          },
-          "tag": "Autonomous Agent",
-          "level": "advanced",
-          "pulseId": "pulse-2026-12-18-factory-cve-remediation",
-          "i18n": {
-            "de": {
-              "headline": "Factory startet Agent-System für Sicherheitslücken",
-              "summary": "Das neue CVE Remediation Workstream von Factory kombiniert Frontier-Modelle und Scanner, um Sicherheitsfunde auf echte Ausnutzbarkeit zu prüfen und Patches automatisiert vorzubereiten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-21-intelligence-index-v5-1",
-          "headline": "New physics tasks cut AI benchmark scores in v5.1",
-          "summary": "Artificial Analysis updated its Intelligence Index to v5.1 with FrontierPhysics and harder automation tests. Average model scores fell by about three points, while Claude Fable 5.2 narrowly leads GPT-6.3 Astra.",
-          "source": {
-            "name": "Artificial Analysis",
-            "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
-          },
-          "tag": "Benchmarks",
-          "pulseId": "pulse-2026-12-18-intelligence-index-v5-1",
-          "i18n": {
-            "de": {
-              "headline": "Neue Physik-Tests drücken KI-Benchmark-Werte in v5.1",
-              "summary": "Artificial Analysis ergänzt den Intelligence Index v5.1 um FrontierPhysics und härtere Automation-Tests. Die Schnittwerte sinken um rund drei Punkte; Claude Fable 5.2 liegt knapp vor GPT-6.3 Astra."
-            }
-          }
-        },
-        {
-          "id": "2026-12-21-bgh-laion-cjeu-referral",
-          "headline": "German top court refers LAION AI photo case to EU",
-          "summary": "Germany's Federal Court of Justice paused a photographer's copyright suit over LAION-5B and asked the EU top court to clarify text and data mining exceptions and opt-out rules. No final ruling exists yet.",
-          "source": {
-            "name": "DigWatch",
-            "url": "https://dig.watch/updates/laion-ai-training-dataset-cjeu-referral"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "BGH legt LAION-Urheberrechtsstreit dem EuGH vor",
-              "summary": "Der Bundesgerichtshof hat das Verfahren eines Fotografen gegen LAION-5B ausgesetzt und bittet den EuGH um Klärung zu Text-and-Data-Mining-Ausnahmen und Opt-out-Vorbehalten. Ein Urteil steht noch aus."
             }
           }
         }
