@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-27-gemini-refuses-code-breaking",
+    "date": "2026-12-27T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "Gemini won't break codes",
+    "hook": "Google DeepMind is rolling out safeguards on its latest Gemini models, presently Carbon and Neon, so they can't be used to break widely used encryption. Defensive security work, textbook study and math proofs stay allowed, the company says.",
+    "de": {
+      "headline": "Gemini knackt keine Codes",
+      "hook": "Google DeepMind rollt bei seinen neuesten Gemini-Modellen, derzeit Carbon und Neon, Schutzmechanismen aus: Gemini soll nicht mehr helfen, weit verbreitete Verschlüsselung zu brechen. Verteidigungsarbeit, Lehrbuchstudium und mathematische Beweise bleiben laut Google erlaubt."
+    }
+  },
+  {
     "id": "pulse-2026-12-27-faster-ai-memory-chips",
     "date": "2026-12-27T02:16:00.000Z",
     "tag": "Hardware",
@@ -8,6 +19,17 @@
     "de": {
       "headline": "KI-Speicher startet früher",
       "hook": "SK hynix hat die Serienfertigung von HBM4E gestartet, der nächsten Generation von High-Bandwidth Memory für KI-Chips, und zwar früher als geplant. Den Anfang macht eine Version mit acht Lagen und 32 GB."
+    }
+  },
+  {
+    "id": "pulse-2026-12-26-ai-hackers-hit-payments",
+    "date": "2026-12-26T12:00:00.000Z",
+    "tag": "Autonomous Agent",
+    "headline": "Hackers use AI on payments",
+    "hook": "Hackers using AI tools targeted settlement accounts linked to more than 50 payment firms in China, Caixin reports. They went through company software that sends payment orders straight to the bank.",
+    "de": {
+      "headline": "KI-Angriffe auf Zahlungen",
+      "hook": "Hacker haben mit KI-Werkzeugen Verrechnungskonten von mehr als 50 Zahlungsfirmen in China ins Visier genommen, berichtet Caixin. Der Weg führte über Firmensoftware, die Zahlungsaufträge direkt an die Bank schickt."
     }
   },
   {
