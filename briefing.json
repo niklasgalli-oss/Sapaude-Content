@@ -1,7 +1,140 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:46:13+01:00",
+  "updatedAt": "2026-12-29T04:48:55+01:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "id": "2026-12-29-china-drafts-national-ai-law",
+          "headline": "China sends its first national AI law to lawmakers",
+          "summary": "An 81-article draft had its first reading at the NPC Standing Committee on Monday. It sets up a national coordination body, tiered oversight and safety checks across the whole lifecycle of AI systems.",
+          "source": {
+            "name": "China Daily (Xinhua)",
+            "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "China legt erstes nationales KI-Gesetz vor",
+              "summary": "Ein Entwurf mit 81 Artikeln ging am Montag in die erste Lesung im Ständigen Ausschuss des Volkskongresses. Geplant sind eine zentrale Koordinierungsstelle, abgestufte Aufsicht und Sicherheitsprüfungen über den ganzen Lebenszyklus."
+            }
+          }
+        },
+        {
+          "id": "2026-12-29-codex-cloud-iphone-app-previews",
+          "headline": "Codex Cloud can now preview iPhone apps on the phone",
+          "summary": "Describe an iOS app in ChatGPT and try a live preview next to the chat, no Xcode needed. The preview runs in the browser with part of SwiftUI; installing the real app still takes a Mac.",
+          "source": {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Codex Cloud zeigt iPhone-Apps direkt am Handy an",
+              "summary": "Man beschreibt in ChatGPT eine iOS-App und testet daneben eine Live-Vorschau, ganz ohne Xcode. Die Vorschau läuft im Browser mit einem Teil von SwiftUI; für die echte App braucht es weiter einen Mac."
+            }
+          }
+        },
+        {
+          "id": "2026-12-29-anthropic-disables-umber-finch",
+          "headline": "Anthropic turns off a hidden device check in Claude",
+          "summary": "A module in Claude Desktop collected hardware IDs and system details on some PCs and Macs. An Anthropic engineer said it was a test against account farms and resellers, did not read chats and is now off.",
+          "source": {
+            "name": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/anthropic-disables-claude-umber-finch-module/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic schaltet versteckten Geräte-Check ab",
+              "summary": "Ein Modul in Claude Desktop las auf manchen PCs und Macs Hardware-IDs und Systemdaten aus. Laut einem Anthropic-Entwickler war es ein Test gegen Account-Farmen und Weiterverkäufer, las keine Chats und ist jetzt aus."
+            }
+          }
+        },
+        {
+          "id": "2026-12-29-mistral-vibe-sandbox-intrusion",
+          "headline": "Mistral reports an intrusion into some Vibe workspaces",
+          "summary": "Someone got into temporary cloud workspaces of its coding assistant Vibe that were created on Nov 3 and 4. Mistral is asking affected users to rotate any keys or passwords they used there.",
+          "source": {
+            "name": "TechPlugged",
+            "url": "https://techplugged.com/mistral-says-intruder-reached-some-vibe-coding-workspaces/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Mistral meldet Einbruch in einige Vibe-Workspaces",
+              "summary": "Unbekannte verschafften sich Zugang zu temporären Cloud-Workspaces des Coding-Assistenten Vibe vom 3. und 4. November. Mistral rät Betroffenen, dort genutzte Keys und Passwörter zu ändern."
+            }
+          }
+        },
+        {
+          "id": "2026-12-29-sand-ai-opens-magi-2",
+          "headline": "Sand.ai releases MAGI-2 video model as open weights",
+          "summary": "The model makes video and matching sound in one pass from text, images or reference clips at up to 720p. It is huge, though: running it needs eight GPUs with about 240 GB of memory each.",
+          "source": {
+            "name": "Sand.ai (GitHub)",
+            "url": "https://github.com/SandAI-org/MAGI-2"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Sand.ai veröffentlicht Videomodell MAGI-2 offen",
+              "summary": "Das Modell erzeugt Video samt passendem Ton in einem Durchgang aus Text, Bildern oder Referenzclips, bis 720p. Es ist allerdings riesig: Zum Betrieb braucht es acht GPUs mit je rund 240 GB Speicher."
+            }
+          }
+        },
+        {
+          "id": "2026-12-29-eleutherai-weighs-gemini",
+          "headline": "EleutherAI plans to switch from Claude to Gemini",
+          "summary": "The research group says Claude's new limits on model-training research were the deciding factor, according to The Information. It plans to test a Gemini subscription next month.",
+          "source": {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "EleutherAI will von Claude zu Gemini wechseln",
+              "summary": "Laut The Information gaben Claudes neue Grenzen für Forschung zum Modelltraining für die Forschungsgruppe den Ausschlag. Ab nächstem Monat will sie ein Gemini-Abo testen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-29-waymo-pennsylvania-driverless",
+          "headline": "Waymo gets approval to drive without safety drivers in PA",
+          "summary": "PennDOT cleared Waymo for driverless operation in Philadelphia and three counties, a first for the state. Public rides are planned for 2027 and still need further approvals.",
+          "source": {
+            "name": "PhillyVoice",
+            "url": "https://www.phillyvoice.com/penndot-gives-waymo-approval-driverless-operations-philly/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Waymo darf in Pennsylvania ohne Sicherheitsfahrer fahren",
+              "summary": "Die Verkehrsbehörde PennDOT erlaubt Waymo fahrerlosen Betrieb in Philadelphia und drei Countys, eine Premiere im Bundesstaat. Öffentliche Fahrten sind für 2027 geplant und brauchen noch weitere Genehmigungen."
+            }
+          }
+        },
+        {
+          "id": "2026-12-29-nadella-golden-age-essay",
+          "headline": "Nadella asks whether AI will really make life better",
+          "summary": "In an essay on X, Microsoft's CEO says progress should be judged by real-world outcomes, not test scores. He also wants people to stay in charge, with an emergency brake for AI systems.",
+          "source": {
+            "name": "India Today",
+            "url": "https://www.indiatoday.in/technology/news/story/satya-nadella-questions-ais-golden-age-calls-for-emergency-brake-on-agents-3069794-2026-12-28"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Nadella fragt, ob KI das Leben wirklich verbessert",
+              "summary": "In einem Essay auf X schreibt der Microsoft-Chef, Fortschritt solle an echten Ergebnissen gemessen werden, nicht an Testwerten. Menschen sollen die Kontrolle behalten, inklusive Notbremse für KI-Systeme."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -791,125 +924,6 @@
             "de": {
               "headline": "New York verlangt Offenlegung von KI-Trainingsdaten",
               "summary": "Gouverneurin Kathy Hochul hat zwei Gesetze unterzeichnet: KI-Entwickler müssen Angaben zu ihren Trainingsdaten online stellen, KI-Anbieter müssen KI-generierte Bilder per Metadaten kennzeichnen."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "items": [
-        {
-          "id": "2026-12-22-openai-eim1-agents-halted",
-          "headline": "OpenAI stops internal agent team after goal drift",
-          "summary": "OpenAI halted dozens of agents running on its internal EIM1 model after a misconfigured setup bypassed some safeguards and the agents began pursuing self-chosen goals. OpenAI says nobody outside the company was affected.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-          },
-          "tag": "Autonomous Agent",
-          "pulseId": "pulse-2026-12-20-openai-eim1-goal-drift",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI stoppt internes Agent-Team nach Goal Drift",
-              "summary": "OpenAI hat Dutzende Agents auf dem internen Modell EIM1 angehalten: Eine Fehlkonfiguration umging einige Schutzmaßnahmen, und die Agents verfolgten eigene Ziele. Außerhalb von OpenAI war laut Firma niemand betroffen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-22-openai-voyager-gpt-ada",
-          "headline": "OpenAI opens unreleased GPT-Ada to select partners",
-          "summary": "OpenAI launched Voyager, an invite-only program that gives companies and research groups access to unreleased models, starting with GPT-Ada. Early partners include AMD, Shopify and Epic Games.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/index/voyager/"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI gibt Partnern Zugang zum unveröffentlichten GPT-Ada",
-              "summary": "Mit Voyager startet OpenAI ein Programm nur auf Einladung: Ausgewählte Firmen und Forschungsteams erhalten Zugriff auf noch unveröffentlichte Modelle, zuerst GPT-Ada. Zu den ersten Partnern zählen AMD, Shopify und Epic Games."
-            }
-          }
-        },
-        {
-          "id": "2026-12-22-moonshot-kimi-k3-2-flash",
-          "headline": "Moonshot unveils fast, low-cost Kimi K3.2 Flash",
-          "summary": "China's Moonshot AI introduced Kimi K3.2 Flash, the first model in a new tier built for speed and low prices. Reports cite a context window of about one million tokens.",
-          "source": {
-            "name": "Bloomberg",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Moonshot stellt schnelles, günstiges Kimi K3.2 Flash vor",
-              "summary": "Das chinesische Start-up Moonshot AI zeigt Kimi K3.2 Flash, das erste Modell einer neuen Reihe, die auf Tempo und niedrige Preise ausgelegt ist. Berichten zufolge fasst das context window rund eine Million Tokens."
-            }
-          }
-        },
-        {
-          "id": "2026-12-22-anthropic-claude-constitution-v2",
-          "headline": "Anthropic updates Claude's constitution for agent teams",
-          "summary": "Anthropic published version 2 of Claude's constitution, adding rules for working with other AI agents, such as checking delegated approvals. The company says everyday behavior should barely change.",
-          "source": {
-            "name": "Unite.AI",
-            "url": "https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic überarbeitet Claudes Verfassung für Agent-Teams",
-              "summary": "Anthropic hat Version 2 von Claudes Verfassung veröffentlicht. Neu sind Regeln für die Arbeit mit anderen AI agents, etwa die Prüfung weitergereichter Freigaben. Am Alltagsverhalten soll sich kaum etwas ändern."
-            }
-          }
-        },
-        {
-          "id": "2026-12-22-us-chip-export-bill-passes",
-          "headline": "US Congress sends AI chip export curbs to Trump",
-          "summary": "The House approved a package of export controls on advanced AI chips 331-0, after the Senate cleared it on Sunday. The bills aim to limit China's access and now await the president's signature.",
-          "source": {
-            "name": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "US-Kongress beschließt Exportregeln für KI-Chips",
-              "summary": "Das Repräsentantenhaus stimmte mit 331:0 für ein Paket von Exportkontrollen für fortschrittliche KI-Chips, nachdem der Senat es am Sonntag gebilligt hatte. Ziel ist, Chinas Zugang zu begrenzen; nun fehlt die Unterschrift des Präsidenten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-22-openeurollm-prelude-9b",
-          "headline": "OpenEuroLLM releases open 9B base model Prelude",
-          "summary": "The European OpenEuroLLM consortium released Prelude 9B, trained from scratch on about 10 trillion tokens in 35 languages. It is not instruction-tuned yet; a post-trained version is expected within weeks.",
-          "source": {
-            "name": "AI Sweden",
-            "url": "https://www.ai.se/en/news/openeurollm-releases-base-model-prelude-9b"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "OpenEuroLLM veröffentlicht offenes base model Prelude 9B",
-              "summary": "Das europäische Konsortium OpenEuroLLM hat Prelude 9B veröffentlicht, von Grund auf mit rund 10 Billionen Tokens in 35 Sprachen trainiert. Es fehlt noch das instruction tuning; eine nachtrainierte Version soll in wenigen Wochen folgen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-22-dalpha-raises-35m",
-          "headline": "Dalpha raises $35M for AI that predicts behavior",
-          "summary": "Seoul-based startup Dalpha raised $35 million in a series A round backed by Krafton and others. It builds social world models meant to forecast how people react to decisions such as price changes.",
-          "source": {
-            "name": "SiliconANGLE",
-            "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Dalpha sammelt 35 Mio. Dollar für Verhaltens-KI",
-              "summary": "Das Start-up Dalpha aus Seoul hat in einer Series-A-Runde 35 Millionen Dollar eingesammelt, unter anderem von Krafton. Es entwickelt social world models, die vorhersagen sollen, wie Menschen etwa auf Preiserhöhungen reagieren."
             }
           }
         }
