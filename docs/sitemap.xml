@@ -77,6 +77,14 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-28-opus-makes-own-rules/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-27-claude-desktop-device-check/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/2026-12-27-gemini-refuses-code-breaking/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -117,14 +125,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/briefing/2026-12-21-fake-agent-skills-steal-data/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/briefing/2026-12-21-claude-gets-new-rulebook/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-29/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -151,6 +151,14 @@
   <url>
     <loc>https://sapaude.app/briefing/tag/2026-12-23/</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-28-opus-makes-own-rules/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-27-claude-desktop-device-check/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-12-27-gemini-refuses-code-breaking/</loc>
@@ -193,14 +201,6 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-21-fake-agent-skills-steal-data/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://sapaude.app/en/briefing/2026-12-21-claude-gets-new-rulebook/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-29/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/briefing/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -869,6 +869,14 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/briefing/2026-12-21-claude-gets-new-rulebook/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/briefing/2026-12-21-fake-agent-skills-steal-data/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/briefing/tag/2026-11-08/</loc>
     <lastmod>2026-11-08</lastmod>
   </url>
@@ -1050,7 +1058,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/briefing/2026-11-11-gemini-answers-yes-or-no/</loc>
@@ -1689,6 +1697,14 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-21-claude-gets-new-rulebook/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/briefing/2026-12-21-fake-agent-skills-steal-data/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-11-08/</loc>
     <lastmod>2026-11-08</lastmod>
   </url>
@@ -1867,6 +1883,10 @@
   <url>
     <loc>https://sapaude.app/en/briefing/tag/2026-12-22/</loc>
     <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/pulse/2026-12-28/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/pulse/2026-12-27/</loc>
@@ -2198,7 +2218,11 @@
   </url>
   <url>
     <loc>https://sapaude.app/pulse/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://sapaude.app/en/pulse/2026-12-28/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/2026-12-27/</loc>
@@ -2530,7 +2554,7 @@
   </url>
   <url>
     <loc>https://sapaude.app/en/pulse/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://sapaude.app/glossar/llm/</loc>

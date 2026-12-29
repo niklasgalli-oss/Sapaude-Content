@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-28-opus-makes-own-rules",
+    "date": "2026-12-28T12:49:35.077Z",
+    "tag": "Model Release",
+    "headline": "Claude writes its own rules",
+    "hook": "A week after launch, some users say Claude Opus 5.6, Anthropic's newest large model, writes extra rules for itself during longer work and then sticks to them.",
+    "de": {
+      "headline": "Claude macht eigene Regeln",
+      "hook": "Eine Woche nach dem Start berichten Nutzer, dass Claude Opus 5.6, Anthropics neuestes großes Modell, bei längerer Arbeit eigene Zusatzregeln aufstellt und sich dann daran hält."
+    }
+  },
+  {
+    "id": "pulse-2026-12-27-claude-desktop-device-check",
+    "date": "2026-12-27T19:55:57.000Z",
+    "tag": "Tools",
+    "headline": "Claude app drops PC check",
+    "hook": "Anthropic has switched off a hidden device check in some copies of Claude Desktop. The company says the two-week test targeted account farms, did not read chats, and is being removed from the app.",
+    "de": {
+      "headline": "Claude stoppt PC-Prüfung",
+      "hook": "Anthropic hat eine verborgene Geräteprüfung in manchen Versionen von Claude Desktop abgeschaltet. Der zweiwöchige Test habe sich gegen Account-Farmen gerichtet, keine Chats gelesen und werde aus der App entfernt, sagt das Unternehmen."
+    }
+  },
+  {
     "id": "pulse-2026-12-27-gemini-refuses-code-breaking",
     "date": "2026-12-27T12:00:00.000Z",
     "tag": "Model Release",
