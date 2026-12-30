@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2026-12-29-gemini-code-stolen",
+    "date": "2026-12-29T12:00:00.000Z",
+    "tag": "Model Release",
+    "headline": "Hacker copies Gemini code",
+    "hook": "Google says an attacker broke into a standalone Gemini testing environment over Christmas and copied code from two models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "de": {
+      "headline": "Hacker kopiert Gemini-Code",
+      "hook": "Google meldet einen Einbruch in eine eigenständige Gemini-Testumgebung über Weihnachten: Ein Angreifer habe Code von Gemini 4 Hydrogen und Gemini 4 Carbon kopiert."
+    }
+  },
+  {
+    "id": "pulse-2026-12-28-preview-iphone-apps-in-chat",
+    "date": "2026-12-28T18:38:40.000Z",
+    "tag": "Tools",
+    "headline": "Preview iPhone apps in chat",
+    "hook": "OpenAI's Codex Cloud can now show a live, playable preview of an iPhone or iPad app right next to the chat, with no Xcode setup.",
+    "de": {
+      "headline": "iPhone-Apps im Chat testen",
+      "hook": "OpenAI zeigt in Codex Cloud jetzt eine live bedienbare Vorschau von iPhone- und iPad-Apps direkt neben dem Chat, ohne dass Xcode eingerichtet werden muss."
+    }
+  },
+  {
     "id": "pulse-2026-12-28-opus-makes-own-rules",
     "date": "2026-12-28T12:49:35.077Z",
     "tag": "Model Release",
