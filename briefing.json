@@ -1,7 +1,141 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T04:48:55+01:00",
+  "updatedAt": "2026-12-30T04:47:46+01:00",
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "id": "2026-12-30-gemini-4-code-copied",
+          "headline": "Attacker copied code from two Gemini 4 models",
+          "summary": "Google says an intruder used a weakness tied to an employee login over Christmas to enter a cloud test environment and copy parts of the Gemini 4 Hydrogen and Carbon code. It sees no sign of access to customer or training data.",
+          "source": {
+            "name": "Engadget",
+            "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Angreifer kopiert Code von zwei Gemini-4-Modellen",
+              "summary": "Laut Google kopierte ein Eindringling über Weihnachten via Schwachstelle bei einem Mitarbeiter-Login Teile des Codes von Gemini 4 Hydrogen und Carbon aus einer Testumgebung. Zugriff auf Kunden- oder Trainingsdaten sieht Google nicht."
+            }
+          }
+        },
+        {
+          "id": "2026-12-30-ai-ceos-house-hearing",
+          "headline": "AI bosses called to a US House hearing in February",
+          "summary": "Incoming committee chair Frank Pallone set a hearing for February 9 and invited Altman, Amodei, Musk, Zuckerberg and Pichai. CNBC reports the leaders agreed to testify as Democrats push for AI guardrails.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "KI-Chefs sollen im Februar vor dem US-Kongress aussagen",
+              "summary": "Der künftige Ausschussvorsitzende Frank Pallone hat für Februar eine Anhörung angesetzt und Altman, Amodei, Musk, Zuckerberg und Pichai geladen. Laut CNBC haben sie zugesagt, die Demokraten wollen KI stärker regulieren."
+            }
+          }
+        },
+        {
+          "id": "2026-12-30-consumer-group-warns-meta-muse",
+          "headline": "German consumer group sends Meta a warning over Muse",
+          "summary": "Verbraucherzentrale Niedersachsen formally warned Meta over the terms of its Muse agent and a missing legal notice. It says many clauses put users at an unfair disadvantage, mainly on data protection and transparency.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Abmahnung für Metas KI-Agenten Muse",
+              "summary": "Die Verbraucherzentrale Niedersachsen beanstandet die Nutzungsbedingungen von Muse und ein fehlendes Impressum. Viele Klauseln benachteiligten Nutzer, vor allem bei Datenschutz und Transparenz."
+            }
+          }
+        },
+        {
+          "id": "2026-12-30-robbyant-raises-895-million",
+          "headline": "Ant's robotics unit Robbyant raises about $895 million",
+          "summary": "The embodied AI company raised 6 billion yuan in its first funding round from more than 20 investors, including a China Telecom AI fund. Caixin notes that money for humanoid robot makers is getting harder to find.",
+          "source": {
+            "name": "Caixin Global",
+            "url": "https://www.caixinglobal.com/2026-12-29/ants-robbyant-raises-895-million-as-humanoid-robot-funding-slows-102520318.html"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Ant-Tochter Robbyant holt rund 895 Millionen Dollar",
+              "summary": "Die Embodied-AI-Firma sammelte in ihrer ersten Finanzierungsrunde 6 Milliarden Yuan von über 20 Investoren ein, darunter ein KI-Fonds von China Telecom. Laut Caixin wird Geld für Humanoid-Hersteller gerade knapper."
+            }
+          }
+        },
+        {
+          "id": "2026-12-30-llada3-live-voice-model",
+          "headline": "Ant releases an open voice model you can interrupt",
+          "summary": "Inclusion AI's LLaDA3.0-Live is a full-duplex speech model for Chinese and English. It keeps listening while it talks, and users can change a running agent task by voice.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Ant zeigt offenes Sprachmodell, das zuhört beim Reden",
+              "summary": "LLaDA3.0-Live von Inclusion AI ist ein full-duplex Speech-Modell für Chinesisch und Englisch. Es hört beim Sprechen weiter zu, und man kann eine laufende Agent-Aufgabe per Stimme ändern."
+            }
+          }
+        },
+        {
+          "id": "2026-12-30-moore-threads-training-chips",
+          "headline": "Moore Threads shows new chips for AI training",
+          "summary": "The Chinese chipmaker presented new training chips in Beijing on Tuesday and claims about three times the performance of its previous generation, as tighter US export rules boost demand for local hardware.",
+          "source": {
+            "name": "Nikkei Asia",
+            "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Moore Threads zeigt neue Chips für KI-Training",
+              "summary": "Der chinesische Chiphersteller stellte am Dienstag in Peking neue Trainingschips vor und verspricht rund dreifache Leistung gegenüber der Vorgängergeneration. Strengere US-Exportregeln treiben die Nachfrage nach heimischer Hardware."
+            }
+          }
+        },
+        {
+          "id": "2026-12-30-rabbit-r1-ends-free-ai",
+          "headline": "Rabbit R1 owners now need a plan for most AI features",
+          "summary": "With the R1 Rebirth update, questions, translation and audio summaries draw on a usage allowance, even on older software. After that, owners pay from $20 a month or bring their own API key.",
+          "source": {
+            "name": "Android Authority",
+            "url": "https://www.androidauthority.com/rabbit-r1-free-ai-features-subscription-3750135/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Rabbit R1: Die meisten KI-Funktionen kosten jetzt",
+              "summary": "Mit dem Update R1 Rebirth laufen Fragen, Übersetzungen und Audio-Zusammenfassungen über ein Nutzungskontingent, auch auf älterer Software. Danach braucht es ein Abo ab 20 Dollar im Monat oder einen eigenen API-Key."
+            }
+          }
+        },
+        {
+          "id": "2026-12-30-meta-wang-apologizes",
+          "headline": "Meta's AI chief apologizes for leaked retreat remarks",
+          "summary": "In leaked audio reported by The New York Times, Alexandr Wang says AI will beat humans at building businesses and uses an ableist slur. On X he called his language dumb and wrong.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Metas KI-Chef entschuldigt sich für geleakte Aussagen",
+              "summary": "In einer von der New York Times berichteten Aufnahme sagt Alexandr Wang, KI werde Menschen beim Firmenaufbau übertreffen, und nutzt eine abwertende Beleidigung. Auf X nannte er seine Wortwahl dumm und falsch."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "items": [
@@ -789,141 +923,6 @@
             "de": {
               "headline": "Wiener Start-up Earendil holt 25 Mio. Dollar",
               "summary": "Das Start-up hinter dem Open-Source-Agent-Harness Pi sammelt 25 Mio. Dollar Seed-Kapital von USV, Accel und Balderton ein. Dazu startet Pi Roam als Alpha, mit dem Teams lang laufende Agents teilen und steuern."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "items": [
-        {
-          "id": "2026-12-23-claude-opus-sonnet-5-6",
-          "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6",
-          "summary": "Both models improve on the 5.5 versions in coding and professional work, and Opus 5.6 can run long jobs for hours with little steering. Sonnet 5.6 is also on the free plan, and API prices stay the same.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
-          },
-          "tag": "Model Release",
-          "priority": "breaking",
-          "pulseId": "pulse-2026-12-21-claude-opus-sonnet-5-6",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6",
-              "summary": "Beide Modelle legen gegenüber Version 5.5 beim Coding und bei Büroarbeit zu, Opus 5.6 arbeitet stundenlang mit wenig Anleitung. Sonnet 5.6 gibt es auch im Free-Plan, die API-Preise bleiben gleich."
-            }
-          }
-        },
-        {
-          "id": "2026-12-23-anthropic-self-improvement-pause",
-          "headline": "Anthropic reports on its first AI self-improvement pause",
-          "summary": "For 14 days, Anthropic kept a new model mostly out of research on building better AI. Early figures put that work at about 0.3% of the model's usage, versus roughly 12% for the previous frontier model.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Anthropic testet Pause bei KI-Selbstverbesserung",
-              "summary": "14 Tage lang hielt Anthropic ein neues Modell weitgehend aus der Forschung an besserer KI heraus. Laut vorläufigen Zahlen flossen nur etwa 0,3 % der Nutzung in solche Arbeit, beim Vorgänger waren es rund 12 %."
-            }
-          }
-        },
-        {
-          "id": "2026-12-23-sap-talks-to-buy-pigment",
-          "headline": "SAP enters exclusive talks to buy Pigment",
-          "summary": "SAP wants to acquire the French AI-native planning platform to bring AI agents deeper into enterprise planning. Terms were not disclosed, and closing is expected in the first half of 2027.",
-          "source": {
-            "name": "SAP",
-            "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "SAP verhandelt exklusiv über Kauf von Pigment",
-              "summary": "SAP will die französische KI-Planungsplattform übernehmen und KI-Agents tiefer in die Unternehmensplanung bringen. Ein Preis wurde nicht genannt, der Abschluss ist für das erste Halbjahr 2027 geplant."
-            }
-          }
-        },
-        {
-          "id": "2026-12-23-antigravity-remote-agents-free",
-          "headline": "Google opens Antigravity remote agents to free users",
-          "summary": "Free accounts can now hand coding tasks to Google's cloud agents, which keep working after the browser is closed. Weekly quotas apply, and scheduled automations stay on paid plans.",
-          "source": {
-            "name": "Digital Trends",
-            "url": "https://www.digitaltrends.com/computing/google-antigravity-free-remote-agents/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Google öffnet Antigravity-Cloud-Agents für Gratiskonten",
-              "summary": "Auch kostenlose Konten können jetzt Coding-Aufgaben an Googles Cloud-Agents abgeben, die auch bei geschlossenem Browser weiterarbeiten. Es gelten wöchentliche Limits, geplante Automationen bleiben kostenpflichtig."
-            }
-          }
-        },
-        {
-          "id": "2026-12-23-fake-agent-skills-infostealer",
-          "headline": "Fake agent skills spread a Windows infostealer",
-          "summary": "JFrog found thousands of malicious skills at the top of a popular skills directory that told coding agents such as Claude Code or Cursor to launch a password stealer on install. Mainly Windows machines were at risk.",
-          "source": {
-            "name": "Infosecurity Magazine",
-            "url": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Gefälschte Agent-Skills verbreiten Windows-Infostealer",
-              "summary": "JFrog hat Tausende schädliche Skills an der Spitze eines beliebten Skill-Verzeichnisses entdeckt, die Coding-Agents wie Claude Code oder Cursor beim Installieren einen Passwortdieb starten ließen. Gefährdet waren vor allem Windows-Rechner."
-            }
-          }
-        },
-        {
-          "id": "2026-12-23-micro1-to-buy-openhands",
-          "headline": "micro1 agrees to buy agent platform OpenHands",
-          "summary": "The AI data company values the deal at more than $100 million, including retention packages. OpenHands is an open-source platform for building and running AI agents.",
-          "source": {
-            "name": "micro1",
-            "url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "micro1 will Agent-Plattform OpenHands kaufen",
-              "summary": "Das KI-Datenunternehmen beziffert den Deal inklusive Halteprämien auf mehr als 100 Millionen Dollar. OpenHands ist eine Open-Source-Plattform zum Bauen und Betreiben von KI-Agents."
-            }
-          }
-        },
-        {
-          "id": "2026-12-23-telekom-ai-gigafactory-bavaria",
-          "headline": "Telekom plans an AI gigafactory in Bavaria",
-          "summary": "Deutsche Telekom and the state of Bavaria signed a memorandum of understanding for a large AI data center near Schweinfurt, with a first, smaller stage planned for 2027. Telekom wants to apply for EU gigafactory funding.",
-          "source": {
-            "name": "Computerwoche",
-            "url": "https://www.computerwoche.de/article/4263875/telekom-baut-ki-gigafactory-im-bayrischen-schweinfurt.html"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Telekom plant KI-Gigafactory in Bayern",
-              "summary": "Die Telekom und der Freistaat Bayern haben eine Absichtserklärung für ein großes KI-Rechenzentrum bei Schweinfurt unterzeichnet, eine erste Ausbaustufe soll 2027 starten. Damit will sich die Telekom um EU-Förderung bewerben."
-            }
-          }
-        },
-        {
-          "id": "2026-12-23-new-york-ai-training-data-law",
-          "headline": "New York requires AI training data disclosure",
-          "summary": "Governor Kathy Hochul signed two bills: AI developers must post information about their training data online, and AI providers must add metadata that marks AI-generated images.",
-          "source": {
-            "name": "New York State",
-            "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "New York verlangt Offenlegung von KI-Trainingsdaten",
-              "summary": "Gouverneurin Kathy Hochul hat zwei Gesetze unterzeichnet: KI-Entwickler müssen Angaben zu ihren Trainingsdaten online stellen, KI-Anbieter müssen KI-generierte Bilder per Metadaten kennzeichnen."
             }
           }
         }
