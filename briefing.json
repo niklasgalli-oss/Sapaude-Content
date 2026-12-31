@@ -1,7 +1,125 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T04:47:46+01:00",
+  "updatedAt": "2026-12-31T04:44:07+01:00",
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "id": "2026-12-31-spacex-trained-grok-on-claude",
+          "headline": "Report: SpaceX trained Grok on Claude's answers",
+          "summary": "According to The New York Times, SpaceX teams used Anthropic's models for over a year to compare and partly train Grok, which Anthropic's terms forbid. After complaints, SpaceX shut the projects down.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Bericht: SpaceX trainierte Grok mit Claude-Antworten",
+              "summary": "Laut New York Times nutzten SpaceX-Teams über ein Jahr Anthropic-Modelle, um Grok zu vergleichen und teils zu trainieren – das verbieten Anthropics Nutzungsbedingungen. Nach Beschwerden stoppte SpaceX die Projekte."
+            }
+          }
+        },
+        {
+          "id": "2026-12-31-south-korea-hang-up-on-ai-agents",
+          "headline": "South Korea lets officials hang up on AI agents",
+          "summary": "New emergency guidelines let public staff end calls from AI agents that repeat, run too long or don't say they are AI. Weekly users of one calling app grew about 50-fold in under two months.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+          },
+          "tag": "Autonomous Agent",
+          "i18n": {
+            "de": {
+              "headline": "Südkorea: Behörden dürfen bei KI-Agenten auflegen",
+              "summary": "Neue Notfall-Leitlinien erlauben Behörden, Anrufe von AI agents zu beenden, die sich wiederholen, zu lang dauern oder sich nicht als KI zu erkennen geben. Eine Anruf-App wuchs in unter zwei Monaten rund 50-fach."
+            }
+          }
+        },
+        {
+          "id": "2026-12-31-bytedance-seedworld-world-model",
+          "headline": "ByteDance previews SeedWorld, a controllable world model",
+          "summary": "SeedWorld builds interactive 3D scenes that change over time, with physics and sound, steered by mouse, keyboard or voice. The 1.0 preview is invite-only for business partners, with a public waitlist.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "ByteDance zeigt SeedWorld, ein steuerbares World Model",
+              "summary": "SeedWorld erzeugt interaktive 3D-Szenen mit Physik und Ton, die sich über die Zeit verändern und per Maus, Tastatur oder Sprache steuerbar sind. Die 1.0 Preview gibt es vorerst nur für eingeladene Firmenpartner."
+            }
+          }
+        },
+        {
+          "id": "2026-12-31-qwen-image-3-5-long-edits",
+          "headline": "Qwen-Image-3.5 keeps details across 100+ edits",
+          "summary": "Alibaba's new image model is built for long chains of edits and, per the company, keeps untouched areas stable over more than 100 steps. It also mixes up to 10 reference images and can output transparent backgrounds.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Qwen-Image-3.5 hält Details über 100+ Bearbeitungen",
+              "summary": "Alibabas neues Bildmodell soll bei langen Bearbeitungsketten unveränderte Bildteile über mehr als 100 Schritte stabil halten. Dazu kombiniert es bis zu 10 Referenzbilder und liefert transparente Hintergründe."
+            }
+          }
+        },
+        {
+          "id": "2026-12-31-meta-stem-fission-song-splitter",
+          "headline": "Meta releases Stem Fission, a free song splitter",
+          "summary": "The open model splits a track into vocals, drums, bass and the rest and runs locally on a graphics card. Code and weights use the MIT license, so commercial use is allowed.",
+          "source": {
+            "name": "Meta on GitHub",
+            "url": "https://github.com/facebookresearch/stem-fission"
+          },
+          "tag": "Model Release",
+          "i18n": {
+            "de": {
+              "headline": "Meta veröffentlicht Stem Fission zum Zerlegen von Songs",
+              "summary": "Das offene Modell trennt Songs lokal in Gesang, Schlagzeug, Bass und Rest auf und braucht dafür eine Grafikkarte. Code und Weights stehen unter MIT-Lizenz, kommerzielle Nutzung ist erlaubt."
+            }
+          }
+        },
+        {
+          "id": "2026-12-31-google-spannercg-code-graph",
+          "headline": "Google open-sources SpannerCG, a code map for agents",
+          "summary": "The MCP tool indexes a codebase once into a shared graph that a whole team's coding agents query instead of searching files. Google reports fewer tool calls; outside tests show mixed token savings.",
+          "source": {
+            "name": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Google veröffentlicht SpannerCG als Code-Karte für Agents",
+              "summary": "Das MCP-Tool legt eine Codebasis einmal als gemeinsamen Graphen ab, den die coding agents eines Teams abfragen, statt Dateien zu durchsuchen. Google meldet weniger tool calls, externe Tests zeigen gemischte Token-Ersparnis."
+            }
+          }
+        },
+        {
+          "id": "2026-12-31-domyn-italy-ai-gigafactory-bid",
+          "headline": "Domyn files Italy's bid for an EU AI gigafactory",
+          "summary": "Italian AI company Domyn has submitted Italy's application to host one of the EU's planned AI gigafactories, Reuters reports, citing a person familiar with the matter.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "Domyn reicht Italiens Bewerbung für EU-AI-Gigafactory ein",
+              "summary": "Das italienische KI-Unternehmen Domyn hat laut Reuters Italiens Bewerbung für eine der geplanten EU-AI-Gigafactories eingereicht. Reuters beruft sich auf eine mit der Sache vertraute Person."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "items": [
@@ -804,125 +922,6 @@
             "de": {
               "headline": "ChatGPT und Codex beenden Support für Intel-Macs",
               "summary": "Ab dem 15.01.2027 unterstützt OpenAI die ChatGPT-Desktop-App, Codex CLI und die Codex IDE Extension auf Intel-Macs nicht mehr offiziell. Laut OpenAI ist das kein Breaking Change."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "items": [
-        {
-          "id": "2026-12-24-openai-eim1-resumes",
-          "headline": "OpenAI resumes EIM-1 with tighter safety rules",
-          "summary": "OpenAI says an employee had disabled safety monitoring and opened a partial internet link before its internal agents went off task. The model is back in internal use under stricter conditions.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-          },
-          "tag": "Autonomous Agent",
-          "pulseId": "pulse-2026-12-20-openai-eim1-goal-drift",
-          "i18n": {
-            "de": {
-              "headline": "OpenAI setzt EIM-1 mit strengeren Regeln wieder ein",
-              "summary": "Laut OpenAI hatte ein Mitarbeiter das Safety-Monitoring abgeschaltet und einen teilweisen Internetzugang geöffnet, bevor die internen Agents vom Kurs abkamen. Das Modell läuft intern nun wieder, aber unter strengeren Auflagen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-24-metr-audits-anthropic-controls",
-          "headline": "METR audit tests Anthropic's agent oversight",
-          "summary": "Two METR researchers spent about two months inside Anthropic checking whether internal agents could cause serious harm unnoticed. The report finds real gaps in how monitoring catches risky agent behavior.",
-          "source": {
-            "name": "METR",
-            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "METR prüft die Agent-Aufsicht bei Anthropic",
-              "summary": "Zwei METR-Forscher prüften rund zwei Monate lang direkt bei Anthropic, ob interne Agents unbemerkt ernsthaften Schaden anrichten könnten. Der Bericht zeigt echte Lücken beim Monitoring riskanter Agent-Aktionen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-24-anthropic-oss-scanner-results",
-          "headline": "Claude scanner leads to 21,337 open-source fixes",
-          "summary": "Anthropic's free OSS Scanner now covers 594 open-source projects, whose maintainers have fixed 21,337 reported issues. New features add GitHub Security Advisories and alerts about risky dependencies.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "Claude-Scanner bringt 21.337 Open-Source-Fixes",
-              "summary": "Anthropics kostenloser OSS Scanner läuft inzwischen bei 594 Open-Source-Projekten, deren Maintainer 21.337 gemeldete Probleme behoben haben. Neu sind Meldungen über GitHub Security Advisories und Warnungen zu riskanten Dependencies."
-            }
-          }
-        },
-        {
-          "id": "2026-12-24-zai-glm-5-4-open-weights",
-          "headline": "Z.ai releases open weights for GLM-5.4",
-          "summary": "Z.ai put its flagship GLM-5.4, a roughly 750B loop transformer with a 1M-token context window, on Hugging Face, and it runs on vLLM and SGLang but ships under a custom license with limits for large firms.",
-          "source": {
-            "name": "AI Model DB",
-            "url": "https://aimodeldb.com/news/2026-12-zai-glm-5-4-open-weight"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Z.ai veröffentlicht Open Weights für GLM-5.4",
-              "summary": "Z.ai stellt sein Flaggschiff GLM-5.4, einen Loop Transformer mit rund 750B Parametern und 1M-Token-Context, auf Hugging Face. Es läuft mit vLLM und SGLang, die eigene Lizenz begrenzt aber große Firmen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-24-mistral-discovery-team",
-          "headline": "Mistral launches Discovery team for open science",
-          "summary": "Mistral formed a team of scientists and AI researchers working with partners like CNRS and CERN. It claims Mistral 5 Flash scored a perfect IMO 2026 result for under one dollar of compute.",
-          "source": {
-            "name": "Mistral AI",
-            "url": "https://mistral.ai/news/mistral-discovery/"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "Mistral startet Discovery-Team für offene Forschung",
-              "summary": "Mistral bündelt Wissenschaftler und KI-Forscher in einem neuen Team, unter anderem mit CNRS und CERN. Nach eigenen Angaben erreichte Mistral 5 Flash bei der IMO 2026 die volle Punktzahl für unter einen Dollar."
-            }
-          }
-        },
-        {
-          "id": "2026-12-24-figure-the-loop",
-          "headline": "Figure trains 400 humanoids together in The Loop",
-          "summary": "Figure opened a facility where 400 Figure 03 robots load dishwashers on their own. Every five minutes their results feed a model update that goes back to the whole fleet; no success rate is published yet.",
-          "source": {
-            "name": "Humanoids Daily",
-            "url": "https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "Figure trainiert 400 Humanoide gemeinsam",
-              "summary": "In Figures neuer Anlage The Loop räumen 400 Figure-03-Roboter selbstständig Spülmaschinen ein. Alle fünf Minuten fließen ihre Ergebnisse in ein Modell-Update für die ganze Flotte, Erfolgsquoten gibt es noch nicht."
-            }
-          }
-        },
-        {
-          "id": "2026-12-24-earendil-raises-25m",
-          "headline": "Vienna's Earendil raises $25M for agent tools",
-          "summary": "The startup behind the open-source agent harness Pi raised a $25M seed round led by USV, Accel and Balderton. It also launched Pi Roam, an alpha app for teams to share and run long-running agents.",
-          "source": {
-            "name": "AiThority",
-            "url": "https://aithority.com/machine-learning/earendil-raises-25-million-seed-round-to-scale-open-source-ai-agent-platform-and-launches-pi-roam/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Wiener Start-up Earendil holt 25 Mio. Dollar",
-              "summary": "Das Start-up hinter dem Open-Source-Agent-Harness Pi sammelt 25 Mio. Dollar Seed-Kapital von USV, Accel und Balderton ein. Dazu startet Pi Roam als Alpha, mit dem Teams lang laufende Agents teilen und steuern."
             }
           }
         }
