@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-30-qwen-image-edits",
+    "date": "2026-12-30T08:05:30.091Z",
+    "tag": "Model Release",
+    "headline": "Qwen promises stable edits",
+    "hook": "Alibaba's Qwen team has released Qwen-Image-3.5. The image model is built to change only what you ask for and, the company says, keep the rest intact for more than 100 edits.",
+    "de": {
+      "headline": "Qwen ändert Bilder gezielt",
+      "hook": "Alibabas Qwen-Team hat Qwen-Image-3.5 veröffentlicht. Das Bildmodell soll nur ändern, was man verlangt, und den Rest laut Alibaba über mehr als 100 Bearbeitungen unverändert lassen."
+    }
+  },
+  {
     "id": "pulse-2026-12-29-gemini-code-stolen",
     "date": "2026-12-29T12:00:00.000Z",
     "tag": "Model Release",
