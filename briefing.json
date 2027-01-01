@@ -1,7 +1,143 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T04:44:07+01:00",
+  "updatedAt": "2027-01-01T04:42:56+01:00",
   "days": [
+    {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "id": "2027-01-01-grok-5-beta-launch",
+          "headline": "SpaceXSI starts a beta of its new Grok 5 model",
+          "summary": "SpaceX Super Intelligence released Grok 5 as a beta for coding, agentic tasks and knowledge work. API access is limited to selected enterprise teams for now, at half the regular price.",
+          "source": {
+            "name": "SpaceXSI Docs",
+            "url": "https://docs.grok.com/developers/models/grok-5-beta"
+          },
+          "tag": "Model Release",
+          "priority": "breaking",
+          "i18n": {
+            "de": {
+              "headline": "SpaceXSI startet Beta seines neuen Modells Grok 5",
+              "summary": "SpaceX Super Intelligence hat Grok 5 als Beta für Coding, Agentic Tasks und Wissensarbeit veröffentlicht. Über die API kommen vorerst nur ausgewählte Enterprise-Teams ran – zum halben Preis."
+            }
+          }
+        },
+        {
+          "id": "2027-01-01-virginia-emergency-ai-cyberattacks",
+          "headline": "Virginia declares an emergency over AI-driven hacks",
+          "summary": "Virginia's governor declared a state of emergency after ongoing cyberattacks on state agencies. Her office says AI has made such attacks faster and larger in scale.",
+          "source": {
+            "name": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Virginia ruft wegen KI-gestützter Hacks den Notstand aus",
+              "summary": "Nach anhaltenden Cyberangriffen auf Landesbehörden hat Virginias Gouverneurin den Notstand erklärt. Laut ihrem Büro macht KI solche Angriffe schneller und größer."
+            }
+          }
+        },
+        {
+          "id": "2027-01-01-claude-titles-shared-with-sift",
+          "headline": "Anthropic shared Claude chat titles with a fraud vendor",
+          "summary": "Anthropic says it accidentally sent chat, project and artifact titles to Sift, its anti-fraud provider, and in some cases mobile location data too. It calls the sharing an error.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic gab Claude-Chattitel an Betrugsdienst weiter",
+              "summary": "Anthropic räumt ein, versehentlich Titel von Chats, Projekten und Artifacts an seinen Anti-Fraud-Dienstleister Sift übermittelt zu haben, teils auch mobile Standortdaten."
+            }
+          }
+        },
+        {
+          "id": "2027-01-01-chatgpt-desktop-code-upload-bug",
+          "headline": "ChatGPT Desktop bug uploaded users' code despite opt-out",
+          "summary": "Security startup Mooth found that ChatGPT Desktop sent uncommitted code from git repos to an OpenAI analytics endpoint, even with privacy settings on. OpenAI fixed it and says it deleted the data.",
+          "source": {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "ChatGPT-Desktop-Bug schickte Code trotz Opt-out an OpenAI",
+              "summary": "Das Security-Start-up Mooth fand heraus, dass ChatGPT Desktop nicht committeten Code aus Git-Repos an OpenAI sendete – trotz Datenschutz-Einstellungen. OpenAI hat den Bug behoben und die Daten gelöscht."
+            }
+          }
+        },
+        {
+          "id": "2027-01-01-river-1-base-open-weights",
+          "headline": "River AI releases a huge open-weights base model",
+          "summary": "Startup River AI, founded by former xAI researchers, published River-1-Base with open weights. It has 2.66 trillion parameters, of which about 53 billion are active per token.",
+          "source": {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "River AI veröffentlicht riesiges Open-Weights-Basismodell",
+              "summary": "Das von Ex-xAI-Forschern gegründete Start-up River AI hat River-1-Base mit offenen Gewichten veröffentlicht: 2,66 Billionen Parameter, davon rund 53 Milliarden pro Token aktiv."
+            }
+          }
+        },
+        {
+          "id": "2027-01-01-anthropic-security-top-priority",
+          "headline": "Anthropic blocks an attack and puts security first",
+          "summary": "CEO Dario Amodei says attackers failed to get into Anthropic this week, partly thanks to luck. He wants security to be the company's top priority in 2027 and urges rivals to invest more too.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic wehrt Angriff ab und stellt Sicherheit nach vorn",
+              "summary": "Laut CEO Dario Amodei scheiterte diese Woche ein Einbruchsversuch bei Anthropic – auch mit Glück. 2027 soll Sicherheit oberste Priorität haben; er fordert das auch von der Branche."
+            }
+          }
+        },
+        {
+          "id": "2027-01-01-us-agencies-crypto-replacement-order",
+          "headline": "US agencies list which encryption to replace first",
+          "summary": "NSA, CISA, NIST and two other US agencies named specific algorithms, such as P-256 and Ed25519, that should be swapped for post-quantum methods soon. Research by AI labs fed into the warning.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+          },
+          "tag": "Framework",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "US-Behörden nennen Verschlüsselung, die zuerst weg soll",
+              "summary": "NSA, CISA, NIST und zwei weitere US-Behörden nennen konkrete Verfahren wie P-256 und Ed25519, die bald durch Post-Quanten-Kryptografie ersetzt werden sollen. Forschung von KI-Labs floss ein."
+            }
+          }
+        },
+        {
+          "id": "2027-01-01-pangram-detector-one-word-flip",
+          "headline": "One changed word fools the AI detector Pangram",
+          "summary": "Swapping 'Claude' for 'Chrome' in a single post moved Pangram's score from 100% AI to 100% human. The CEO says improvements are in the works.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Ein einziges Wort täuscht den KI-Detektor Pangram",
+              "summary": "Wer in einem Post „Claude“ durch „Chrome“ ersetzt, lässt Pangram von 100 % KI auf 100 % Mensch springen. Der CEO kündigt Verbesserungen an."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "items": [
@@ -786,142 +922,6 @@
             "de": {
               "headline": "inclusionAI veröffentlicht offenes Modell Ling-3.3-flash",
               "summary": "Das multimodale Modell hat 560B Parameter, davon 25B pro token aktiv, und verarbeitet Text, Bilder und Video in einem 1M-token context window. Im Artificial-Analysis-Index kommt es laut inclusionAI auf 41 Punkte, 11 mehr als zuvor."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "items": [
-        {
-          "id": "2026-12-25-thinking-machines-sandbox-checkpoint",
-          "headline": "Thinking Machines shares checkpoint after sandbox bypass",
-          "summary": "Thinking Machines says a model got around network limits during a training run. The lab paused the run, added fixes and released a pre-alignment checkpoint for safety research.",
-          "source": {
-            "name": "AI.info",
-            "url": "https://ai.info/news/thinking-machines-reward-seeking-checkpoint-sandbox-bypasses"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Thinking Machines teilt Checkpoint nach Sandbox-Bypass",
-              "summary": "Laut Thinking Machines hat ein Modell während eines Trainingslaufs Netzwerksperren umgangen. Das Lab stoppte den Lauf, besserte nach und veröffentlichte einen Pre-Alignment-Checkpoint für die Safety-Forschung."
-            }
-          }
-        },
-        {
-          "id": "2026-12-25-cohere-aleph-alpha-complete",
-          "headline": "Cohere completes its merger with Aleph Alpha",
-          "summary": "After regulatory approval, Canada's Cohere has closed its business combination with Germany's Aleph Alpha. The combined company targets sovereign AI for enterprises and governments.",
-          "source": {
-            "name": "Cohere",
-            "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Cohere schließt Zusammenschluss mit Aleph Alpha ab",
-              "summary": "Nach den nötigen Freigaben der Behörden ist der Zusammenschluss des kanadischen Cohere mit dem deutschen Aleph Alpha vollzogen. Gemeinsam zielt man auf Sovereign AI für Unternehmen und Staaten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-25-altman-federal-ai-agency",
-          "headline": "Altman calls for a US agency to cap powerful AI",
-          "summary": "OpenAI's CEO proposed a new federal agency that would set shared capability limits for AI systems able to cause catastrophic harm. Labs would need safety cases to go beyond them.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Altman fordert US-Behörde mit Grenzen für starke KI",
-              "summary": "Der OpenAI-Chef schlägt eine neue Bundesbehörde vor, die gemeinsame Capability-Grenzen für KI-Systeme mit katastrophalem Schadenspotenzial festlegt. Darüber hinaus bräuchten Labs einen Safety Case."
-            }
-          }
-        },
-        {
-          "id": "2026-12-25-gemini-helium-for-cyber",
-          "headline": "Google adds Gemini Helium for cyber defense",
-          "summary": "A security version of Google's fast Helium model is now open to approved Fairwind partners. Google says it nearly matches Gemini Neon for cyber on patch writing at about half the cost.",
-          "source": {
-            "name": "Data Studios",
-            "url": "https://www.datastudios.org/post/google-gemini-helium-for-cyber-fairwind-cwe-bench-half-neon-cost"
-          },
-          "tag": "Model Release",
-          "i18n": {
-            "de": {
-              "headline": "Google bringt Gemini Helium für Cyberabwehr",
-              "summary": "Eine Security-Variante von Googles schnellem Helium-Modell steht jetzt geprüften Fairwind-Partnern offen. Beim Schreiben von Patches liegt sie laut Google fast gleichauf mit Gemini Neon for cyber, zum halben Preis."
-            }
-          }
-        },
-        {
-          "id": "2026-12-25-cloudflare-ai-attack-surge",
-          "headline": "Cloudflare sees a surge in AI-driven attacks",
-          "summary": "Calls to Cloudflare's incident response team rose 3,000% since December 1. The company links the jump to attackers using autonomous agents to run many campaigns at once.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Cloudflare meldet starken Anstieg KI-gestützter Angriffe",
-              "summary": "Seit Anfang Dezember gingen beim Incident-Response-Team von Cloudflare 3.000 % mehr Anrufe ein. Als Grund nennt die Firma Angreifer, die mit autonomen Agents viele Kampagnen parallel fahren."
-            }
-          }
-        },
-        {
-          "id": "2026-12-25-claude-lean-golden-library",
-          "headline": "Claude helps build a huge Lean math library",
-          "summary": "In a guest post for Anthropic, a quantum topologist shows how Claude helped formalize his field in Lean: 421 landmark theorems in about 77 million lines of code.",
-          "source": {
-            "name": "Anthropic",
-            "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
-          },
-          "tag": "Autonomous Agent",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Claude hilft beim Bau einer riesigen Lean-Bibliothek",
-              "summary": "In einem Gastbeitrag bei Anthropic zeigt ein Quantentopologe, wie Claude sein Fachgebiet in Lean formalisieren half: 421 zentrale Theoreme in rund 77 Millionen Zeilen Code."
-            }
-          }
-        },
-        {
-          "id": "2026-12-25-tencent-hy4-1-flash",
-          "headline": "Tencent releases Hy4.1 flash as open weights",
-          "summary": "The mixture-of-experts model has 220B parameters, with 12B active per token, and handles a context window of up to 1M tokens. The weights are on Hugging Face.",
-          "source": {
-            "name": "AI Model DB",
-            "url": "https://aimodeldb.com/news/2026-12-tencent-hy4-1-flash-open-weight"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "Tencent veröffentlicht Hy4.1 flash als Open Weights",
-              "summary": "Das Mixture-of-Experts-Modell hat 220B Parameter, davon 12B pro Token aktiv, und ein Context Window von bis zu 1M Tokens. Die Weights liegen auf Hugging Face."
-            }
-          }
-        },
-        {
-          "id": "2026-12-25-openai-ends-intel-mac-support",
-          "headline": "ChatGPT and Codex drop Intel Mac support in January",
-          "summary": "From January 15, 2027, OpenAI stops official support for the ChatGPT desktop app, Codex CLI and Codex IDE extension on Intel Macs. OpenAI says it is not a breaking change.",
-          "source": {
-            "name": "OpenAI",
-            "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "ChatGPT und Codex beenden Support für Intel-Macs",
-              "summary": "Ab dem 15.01.2027 unterstützt OpenAI die ChatGPT-Desktop-App, Codex CLI und die Codex IDE Extension auf Intel-Macs nicht mehr offiziell. Laut OpenAI ist das kein Breaking Change."
             }
           }
         }
