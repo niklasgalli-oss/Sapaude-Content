@@ -1,5 +1,16 @@
 [
   {
+    "id": "pulse-2026-12-31-ai-detector-flips",
+    "date": "2026-12-31T01:39:19.000Z",
+    "tag": "Tools",
+    "headline": "One word flips AI detector",
+    "hook": "Swapping \"Claude\" for \"Chrome\" in a short statement moved AI detector Pangram's verdict from 100 percent AI to 100 percent human, an X user showed on December 31.",
+    "de": {
+      "headline": "Ein Wort kippt KI-Detektor",
+      "hook": "Ein Nutzer auf X hat in einem kurzen Text zweimal „Claude“ durch „Chrome“ ersetzt. Der KI-Detektor Pangram stufte ihn daraufhin nicht mehr als zu 100 Prozent KI, sondern als zu 100 Prozent menschlich ein."
+    }
+  },
+  {
     "id": "pulse-2026-12-30-qwen-image-edits",
     "date": "2026-12-30T08:05:30.091Z",
     "tag": "Model Release",
