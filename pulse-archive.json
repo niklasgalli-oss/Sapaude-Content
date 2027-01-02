@@ -1,5 +1,27 @@
 [
   {
+    "id": "pulse-2027-01-01-claude-titles-went-to-sift",
+    "date": "2027-01-01T02:04:16.000Z",
+    "tag": "Tools",
+    "headline": "Claude shared chat titles",
+    "hook": "Anthropic says it sent the titles of Claude chats, projects and artifacts to Sift, the vendor it uses to catch fake accounts and fraud, from June 2024 until December 2026.",
+    "de": {
+      "headline": "Claude teilte Chat-Titel",
+      "hook": "Anthropic hat nach eigenen Angaben die Titel von Claude-Chats, Projekten und Artifacts an Sift geschickt, einen Dienstleister gegen Fake-Konten und Betrug, und zwar von Juni 2024 bis Dezember 2026."
+    }
+  },
+  {
+    "id": "pulse-2026-12-31-chatgpt-app-sent-code",
+    "date": "2026-12-31T18:33:28.000Z",
+    "tag": "Tools",
+    "headline": "ChatGPT sent code anyway",
+    "hook": "OpenAI says a bug in its ChatGPT desktop app sent local code changes to its servers since June, even when users had turned analytics off.",
+    "de": {
+      "headline": "ChatGPT-App lud Code hoch",
+      "hook": "Ein Fehler in der ChatGPT-Desktop-App hat laut OpenAI seit Juni lokale Codeänderungen an die eigenen Server geschickt, auch wenn Nutzer Analytics abgeschaltet hatten."
+    }
+  },
+  {
     "id": "pulse-2026-12-31-ai-detector-flips",
     "date": "2026-12-31T01:39:19.000Z",
     "tag": "Tools",
