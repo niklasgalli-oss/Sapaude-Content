@@ -1,7 +1,125 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T04:42:56+01:00",
+  "updatedAt": "2027-01-02T04:46:40+01:00",
   "days": [
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "id": "2027-01-02-jeffries-urges-ai-pause",
+          "headline": "Incoming House speaker Jeffries urges an AI pause",
+          "summary": "In a Financial Times interview, Hakeem Jeffries said work on the most advanced models should slow down and pause until safety is assured. It is a call, not a bill, days before Democrats take over Congress.",
+          "source": {
+            "name": "Politico",
+            "url": "https://www.politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Jeffries fordert Pause bei den stärksten KI-Modellen",
+              "summary": "Der künftige Sprecher des US-Repräsentantenhauses will laut Financial Times die Entwicklung der fortschrittlichsten Modelle bremsen, bis ihre Sicherheit geklärt ist. Ein Gesetz ist das bisher nicht."
+            }
+          }
+        },
+        {
+          "id": "2027-01-02-anthropic-apologizes-sift-data",
+          "headline": "Anthropic apologizes for sending Claude data to Sift",
+          "summary": "Besides chat titles, the fraud vendor Sift also got mobile location data in some cases, but no full conversations. Anthropic's engineering chief apologized, and the company is reviewing what it shares with vendors.",
+          "source": {
+            "name": "Quartz",
+            "url": "https://qz.com/anthropic-apologizes-claude-chat-titles-location-data-sift-010127"
+          },
+          "tag": "Tools",
+          "i18n": {
+            "de": {
+              "headline": "Anthropic entschuldigt sich für Datenweitergabe an Sift",
+              "summary": "Neben Chat-Titeln bekam der Anti-Fraud-Dienstleister Sift teils auch Standortdaten aus der Mobile App, ganze Chats aber nicht. Anthropics Engineering-Chef hat sich entschuldigt, Vendoren werden nun überprüft."
+            }
+          }
+        },
+        {
+          "id": "2027-01-02-new-york-raise-act-in-force",
+          "headline": "New York's AI safety law is now in force",
+          "summary": "Since January 1, developers of the most powerful models must publish safety plans and report serious incidents within 72 hours. Repeat violations can cost up to $3 million.",
+          "source": {
+            "name": "ZDNET",
+            "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "New Yorks KI-Sicherheitsgesetz gilt ab sofort",
+              "summary": "Seit 1. Januar müssen Entwickler der leistungsstärksten Modelle Sicherheitspläne veröffentlichen und schwere Vorfälle binnen 72 Stunden melden. Bei wiederholten Verstößen drohen bis zu 3 Mio. Dollar."
+            }
+          }
+        },
+        {
+          "id": "2027-01-02-bfv-warns-ai-cyberattacks",
+          "headline": "German spy agency warns of AI-powered cyberattacks",
+          "summary": "Germany's BfV says AI makes attacks far larger and faster, and lets attackers adjust to defenses in real time. Companies, critical infrastructure and public bodies are the main targets.",
+          "source": {
+            "name": "finanznachrichten.de",
+            "url": "https://www.finanznachrichten.de/nachrichten-2027-01/70501591-verfassungsschutz-warnt-vor-ki-cyberangriffen-003.htm"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "Verfassungsschutz warnt vor KI-gestützten Cyberangriffen",
+              "summary": "Laut BfV macht KI Cyberangriffe deutlich größer und schneller, Angreifer können ihre Taktik sogar live an die Abwehr anpassen. Im Visier: Firmen, kritische Infrastruktur und Behörden."
+            }
+          }
+        },
+        {
+          "id": "2027-01-02-starcloud-fcc-88000-satellites",
+          "headline": "FCC clears Starcloud for 88,000 data center satellites",
+          "summary": "The US regulator approved, with conditions, Starcloud's plan for up to 88,000 satellites that run AI computing in orbit. It is the second approval of this kind after SpaceX in November.",
+          "source": {
+            "name": "FCC",
+            "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
+          },
+          "tag": "Hardware",
+          "i18n": {
+            "de": {
+              "headline": "FCC erlaubt Starcloud 88.000 Rechenzentrums-Satelliten",
+              "summary": "Die US-Behörde hat Starclouds Plan für bis zu 88.000 Satelliten, die KI-Rechenlast im Orbit übernehmen, unter Auflagen genehmigt. Nach SpaceX im November ist es die zweite Genehmigung dieser Art."
+            }
+          }
+        },
+        {
+          "id": "2027-01-02-faa-option-on-asi-stake",
+          "headline": "FAA gets an option on a stake in air traffic AI firm",
+          "summary": "The US aviation agency may buy up to 10% of Air Space Intelligence, whose AI tool suggests better routes through busy airspace. The deal has no upfront cost, and the FAA does not have to use it.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+          },
+          "tag": "Framework",
+          "i18n": {
+            "de": {
+              "headline": "US-Flugaufsicht sichert sich Option auf KI-Firmenanteil",
+              "summary": "Die FAA darf bis zu 10 % an Air Space Intelligence kaufen, deren KI-Tool bessere Routen durch vollen Luftraum vorschlägt. Vorab kostet das nichts, und die FAA muss die Option nicht ziehen."
+            }
+          }
+        },
+        {
+          "id": "2027-01-02-agnes-3-1-flash-open-weights",
+          "headline": "Agnes 3.1 Flash arrives as an open coding model",
+          "summary": "Agnes AI released the mixture-of-experts model under Apache 2.0, with about 42B parameters, 4.4B active per token and a 1M-token context window. The benchmark scores come from the maker itself.",
+          "source": {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
+          },
+          "tag": "Model Release",
+          "level": "advanced",
+          "i18n": {
+            "de": {
+              "headline": "Agnes 3.1 Flash erscheint als offenes Coding-Modell",
+              "summary": "Agnes AI hat das Mixture-of-Experts-Modell unter Apache 2.0 veröffentlicht: rund 42B Parameter, 4,4B aktiv pro token und 1M token Kontext. Die Testwerte stammen vom Hersteller selbst."
+            }
+          }
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "items": [
@@ -787,141 +905,6 @@
             "de": {
               "headline": "2026 brachte eine Kündigungswelle an AI-Labs",
               "summary": "TechCrunch zählt seit Februar mindestens 16 Forschende, die Top-Labs verlassen haben oder gehen mussten, oft mit der Warnung, AI sei schneller als die Sicherheitsforschung. Einige prüfen jetzt bei METR."
-            }
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "items": [
-        {
-          "id": "2026-12-26-chatgpt-codex-sound",
-          "headline": "ChatGPT and Codex can now generate sound",
-          "summary": "Paid ChatGPT plans can now create sound effects, ambience, instrumental music and speech from a text prompt on web and desktop. Songs with lyrics and voice cloning are not supported.",
-          "source": {
-            "name": "OpenAI Help Center",
-            "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
-          },
-          "tag": "Tools",
-          "pulseId": "pulse-2026-12-24-chatgpt-makes-sound",
-          "i18n": {
-            "de": {
-              "headline": "ChatGPT und Codex erzeugen jetzt Sound",
-              "summary": "In allen bezahlten ChatGPT-Plänen entstehen per Textbeschreibung Soundeffekte, Atmo, Instrumentalmusik und Sprache, im Web und am Desktop. Songs mit Text und Stimmklone gehen nicht."
-            }
-          }
-        },
-        {
-          "id": "2026-12-26-nvidia-frontier-model-plans",
-          "headline": "Nvidia wants to become a frontier model company",
-          "summary": "On the No Priors podcast, Jensen Huang said Nvidia will build open base models that partners such as Mistral and Perplexity adapt for specific jobs. The first Nemotron 4 model is due in early 2027.",
-          "source": {
-            "name": "Sulat AI & Tech News",
-            "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Nvidia will auch bei Spitzenmodellen mitspielen",
-              "summary": "Im Podcast No Priors kündigte Jensen Huang an, dass Nvidia offene Basismodelle baut, die Partner wie Mistral und Perplexity für eigene Aufgaben weitertrainieren. Nemotron 4 soll Anfang 2027 kommen."
-            }
-          }
-        },
-        {
-          "id": "2026-12-26-palo-alto-buys-terra-security",
-          "headline": "Palo Alto Networks to buy security startup Terra",
-          "summary": "Palo Alto Networks plans to acquire Israel's Terra Security, which combines AI agents and human testers to simulate attacks. Calcalist put the price at $550 million; the deal terms were not disclosed.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-          },
-          "tag": "Framework",
-          "i18n": {
-            "de": {
-              "headline": "Palo Alto Networks kauft Security-Startup Terra",
-              "summary": "Palo Alto Networks übernimmt das israelische Terra Security, das mit AI agents und menschlichen Testern Angriffe simuliert. Laut Calcalist geht es um 550 Millionen Dollar, offiziell wurde kein Preis genannt."
-            }
-          }
-        },
-        {
-          "id": "2026-12-26-things-mcp-chatgpt-claude",
-          "headline": "To-do app Things connects to ChatGPT and Claude",
-          "summary": "Things 3.26 adds MCP support in public beta, so AI assistants can create, read and organize your to-dos. The option that runs on the Mac gives the assistant full access to your Things data.",
-          "source": {
-            "name": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-          },
-          "tag": "Tools",
-          "i18n": {
-            "de": {
-              "headline": "To-do-App Things arbeitet mit ChatGPT und Claude",
-              "summary": "Things 3.26 unterstützt MCP als Public Beta: KI-Assistenten können Aufgaben anlegen, lesen und sortieren. Die Variante auf dem Mac erhält dabei vollen Zugriff auf alle Things-Daten."
-            }
-          }
-        },
-        {
-          "id": "2026-12-26-microsoft-30-dollar-agent-attack",
-          "headline": "Microsoft: AI agent attack on banks cost about $30",
-          "summary": "Microsoft studied hundreds of exposed attacker servers running offensive AI agents. One five-day campaign against 25 financial targets used about 1.6 billion tokens for roughly $30 in inference.",
-          "source": {
-            "name": "Microsoft Security Blog",
-            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
-          },
-          "tag": "Autonomous Agent",
-          "i18n": {
-            "de": {
-              "headline": "Microsoft: KI-Angriff auf Banken kostete rund 30 Dollar",
-              "summary": "Microsoft hat Hunderte offen erreichbare Server von Angreifern mit offensiven AI agents ausgewertet. Eine fünftägige Kampagne gegen 25 Finanzziele verbrauchte rund 1,6 Milliarden tokens für etwa 30 Dollar."
-            }
-          }
-        },
-        {
-          "id": "2026-12-26-epoch-laptop-models-gap",
-          "headline": "Laptop models may hit Claude Fable 5 level by mid-2027",
-          "summary": "Epoch AI finds that open models small enough for a 48GB MacBook Pro trail the best models by about 11 months on average. If that holds, they could match Claude Fable 5 around mid-2027.",
-          "source": {
-            "name": "Tom's Hardware",
-            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts"
-          },
-          "tag": "Benchmarks",
-          "i18n": {
-            "de": {
-              "headline": "Laptop-Modelle könnten 2027 Claude Fable 5 erreichen",
-              "summary": "Laut Epoch AI liegen offene Modelle, die auf ein MacBook Pro mit 48 GB passen, im Schnitt etwa 11 Monate hinter den besten Modellen. Hält der Trend, holen sie Claude Fable 5 etwa Mitte 2027 ein."
-            }
-          }
-        },
-        {
-          "id": "2026-12-26-new-york-data-center-law",
-          "headline": "New York tightens rules for large data centers",
-          "summary": "A law signed by Governor Hochul ends state sales tax breaks for data centers of 20 MW or more and requires them to source 70% renewable energy by 2040. The pause on new hyperscale sites is extended.",
-          "source": {
-            "name": "Office of Governor Kathy Hochul",
-            "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
-          },
-          "tag": "Hardware",
-          "i18n": {
-            "de": {
-              "headline": "New York verschärft Regeln für große Rechenzentren",
-              "summary": "Ein neues Gesetz streicht Rechenzentren ab 20 MW die Steuervorteile des Bundesstaats und verlangt bis 2040 mindestens 70 % erneuerbare Energie. Der Stopp für neue Hyperscale-Projekte wird verlängert."
-            }
-          }
-        },
-        {
-          "id": "2026-12-26-inclusionai-ling-3-3-flash",
-          "headline": "inclusionAI releases open model Ling-3.3-flash",
-          "summary": "The multimodal model has 560B parameters, 25B of them active per token, and reads text, images and video in a 1M-token context window. inclusionAI reports 41 on the Artificial Analysis index, up 11 points.",
-          "source": {
-            "name": "Hugging Face",
-            "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
-          },
-          "tag": "Model Release",
-          "level": "advanced",
-          "i18n": {
-            "de": {
-              "headline": "inclusionAI veröffentlicht offenes Modell Ling-3.3-flash",
-              "summary": "Das multimodale Modell hat 560B Parameter, davon 25B pro token aktiv, und verarbeitet Text, Bilder und Video in einem 1M-token context window. Im Artificial-Analysis-Index kommt es laut inclusionAI auf 41 Punkte, 11 mehr als zuvor."
             }
           }
         }
