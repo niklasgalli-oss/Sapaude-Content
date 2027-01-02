@@ -1,0 +1,306 @@
+{
+  "schema": 1,
+  "version": "2027-01-02.viral-picks-draft",
+  "note": "App-ready card + quiz drafts matching AILA-Development/content/sapaude-content.json for Niklas's review before merge.",
+  "items": [
+    {
+      "pulseId": "pulse-2027-01-02-color-rule-ai-ui",
+      "card": {
+        "id": "ui-motion-viral-01-color-rule",
+        "type": "application",
+        "topicId": "ui-motion-intro",
+        "clusterId": "ui-motion",
+        "depthLevel": 0,
+        "title": "60-30-10 für KI-UIs",
+        "idea": "Gib deinem KI-Coding-Tool drei feste Farbrollen statt vager Stilwörter: 60 % Grundfläche, 30 % ruhige Struktur, 10 % ein einziger Akzent mit WCAG-AA-Kontrast.",
+        "useSentence": "Damit stoppst du generische KI-Verläufe schon im ersten UI-Prompt.",
+        "tags": [
+          "ui",
+          "color",
+          "60-30-10",
+          "prompting",
+          "contrast"
+        ],
+        "roleTags": [
+          "design",
+          "develop"
+        ],
+        "isProDepth": false,
+        "publishedAt": "2027-01-02",
+        "en": [
+          "60-30-10 for AI UIs",
+          "Give your AI coding tool three strict color roles instead of vague adjectives: 60% base neutral, 30% quiet structure, 10% one deliberate accent with WCAG AA contrast.",
+          "Now you can stop generic AI gradients in your very first UI prompt."
+        ]
+      },
+      "tryPrompt": {
+        "en": "Design a clean mobile settings screen using a strict 60-30-10 palette: 60% #F6F1E8 warm paper background, 30% #141311 text and 1px #DDD6C9 hairlines, 10% #3C9EC4 accent only for the primary CTA and active toggle. Zero gradients, zero glow shadows, WCAG AA 4.5:1 contrast everywhere.",
+        "de": "Entwirf einen ruhigen mobilen Einstellungs-Screen nach strikter 60-30-10-Regel: 60 % #F6F1E8 Warm-Papier-Hintergrund, 30 % #141311 Text und 1-px-#DDD6C9-Linien, 10 % #3C9EC4 Akzent nur für den Haupt-Button und aktive Schalter. Keine Verläufe, keine Glow-Schatten, überall WCAG-AA-Kontrast 4,5:1."
+      },
+      "quiz": {
+        "questionEn": "In the 60-30-10 UI color rule, where does the 10% accent color belong?",
+        "questionDe": "Wofür ist die 10-%-Akzentfarbe in der 60-30-10-Regel gedacht?",
+        "optionsEn": [
+          "Primary actions, active indicators, or one focal word",
+          "Full-screen backgrounds on every second section",
+          "All body paragraphs so text looks lively"
+        ],
+        "optionsDe": [
+          "Haupt-Buttons, aktive Marker oder ein einzelnes Fokus-Wort",
+          "Vollflächige Hintergründe in jeder zweiten Sektion",
+          "Alle Fließtexte, damit die Seite lebendiger wirkt"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "pulseId": "pulse-2027-01-02-vibe-coding-ui-libraries",
+      "card": {
+        "id": "ki-coding-viral-02-ui-libraries",
+        "type": "application",
+        "topicId": "ki-coding-prototype",
+        "clusterId": "ki-coding",
+        "depthLevel": 0,
+        "title": "Libraries statt Standard-CSS",
+        "idea": "Nenne im Prompt gezielt bewährte Libraries wie React Bits, KokonutUI, Apache ECharts oder Anime.js. Prüfe vor dem Einsatz immer Lizenz und Repo-Aktivität.",
+        "useSentence": "Damit liefert dir die KI stabile Komponenten und Diagramme statt wackeligem Eigenbau.",
+        "tags": [
+          "vibecoding",
+          "libraries",
+          "react",
+          "echarts",
+          "animejs"
+        ],
+        "roleTags": [
+          "develop",
+          "design"
+        ],
+        "isProDepth": false,
+        "publishedAt": "2027-01-02",
+        "en": [
+          "Name libraries, skip generic CSS",
+          "Point your coding prompt to proven libraries like React Bits, KokonutUI, Apache ECharts, or Anime.js, and always verify license and repo maintenance first.",
+          "Now your AI generates reliable components and charts instead of fragile custom code."
+        ]
+      },
+      "tryPrompt": {
+        "en": "Build a responsive monthly revenue chart using Apache ECharts (no other charting packages). Use our existing #141311, #F6F1E8, and #3C9EC4 tokens, clean axis labels, and a tooltip showing exact values on hover or tap.",
+        "de": "Bau ein responsives Monatsumsatz-Diagramm mit Apache ECharts (keine weiteren Chart-Pakete). Nutze unsere bestehenden Farben #141311, #F6F1E8 und #3C9EC4, klare Achsenbeschriftungen und einen Tooltip mit exakten Werten."
+      },
+      "quiz": {
+        "questionEn": "What should you check before adding a library from a viral reel into a real app?",
+        "questionDe": "Was solltest du prüfen, bevor du eine Library aus einem viralen Reel in eine echte App einbaust?",
+        "optionsEn": [
+          "Its license, GitHub maintenance activity, and whether it overlaps an existing library",
+          "Only how many views the Instagram reel got",
+          "Install all five libraries at once so the AI can choose"
+        ],
+        "optionsDe": [
+          "Lizenz, Pflegezustand auf GitHub und ob sie sich mit bestehenden Paketen doppelt",
+          "Nur wie viele Views das Instagram-Reel bekommen hat",
+          "Alle fünf Libraries gleichzeitig installieren, damit die KI wählen kann"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "pulseId": "pulse-2027-01-02-second-click-ai-ux",
+      "card": {
+        "id": "ui-motion-viral-03-second-click",
+        "type": "explanation",
+        "topicId": "ui-motion-intro",
+        "clusterId": "ui-motion",
+        "depthLevel": 0,
+        "title": "Nach dem ersten Klick",
+        "idea": "Ein schöner Startscreen reicht nicht. Gute Produkt-UI plant direkt den zweiten Klick samt Lade-, Leer- und Fehlerzustand.",
+        "useSentence": "Damit prüfst du jeden KI-Prototyp auf echten Nutzen statt nur auf Screenshot-Optik.",
+        "tags": [
+          "ux",
+          "flow",
+          "usability",
+          "product",
+          "states"
+        ],
+        "roleTags": [
+          "design",
+          "product"
+        ],
+        "isProDepth": false,
+        "publishedAt": "2027-01-02",
+        "en": [
+          "Design past the first click",
+          "A pretty first screen is never enough. Real product UI plans the second click along with loading, empty, and error states.",
+          "Now you can audit any AI prototype for real usability instead of screenshot appeal."
+        ]
+      },
+      "tryPrompt": {
+        "en": "Design a 3-step onboarding flow from first tap to first completed task. For every screen, include four explicit UI states: default, loading, empty, and network error with a single-tap retry button.",
+        "de": "Entwirf einen Drei-Schritt-Onboarding-Flow vom ersten Tipp bis zur ersten erledigten Aufgabe. Liefere für jeden Screen vier klare Zustände: Standard, Laden, Leerzustand und Netzwerkfehler mit Ein-Tipp-Neustart."
+      },
+      "quiz": {
+        "questionEn": "Which three states do AI UI prompts most often forget when you ask for a single screen?",
+        "questionDe": "Welche drei Zustände vergessen KI-UI-Prompts am häufigsten, wenn du nur nach einem einzelnen Screen fragst?",
+        "optionsEn": [
+          "Empty, loading, and error states",
+          "Logo size, font color, and headline",
+          "App Store badge, footer, and copyright year"
+        ],
+        "optionsDe": [
+          "Leer-, Lade- und Fehlerzustand",
+          "Logogröße, Schriftfarbe und Überschrift",
+          "App-Store-Badge, Footer und Jahreszahl"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "pulseId": "pulse-2027-01-02-claude-fable-motion-prompts",
+      "card": {
+        "id": "ui-motion-viral-04-fable-physics",
+        "type": "application",
+        "topicId": "ui-motion-tools",
+        "clusterId": "ui-motion",
+        "depthLevel": 0,
+        "title": "3D-Physik sauber prompten",
+        "idea": "Modelle wie Claude Fable 5.2 schreiben interaktive Three.js-Physik, wenn du Stack, Dämpfung, Masken-Kopplung und Reduced-Motion-Fallback klar vorgibst.",
+        "useSentence": "Damit werden Motion-Demos flüssig und mobil nutzbar statt ruckeliger Effekte.",
+        "tags": [
+          "claude",
+          "fable",
+          "threejs",
+          "motion",
+          "physics"
+        ],
+        "roleTags": [
+          "develop",
+          "design"
+        ],
+        "isProDepth": false,
+        "publishedAt": "2027-01-02",
+        "en": [
+          "Prompt 3D physics cleanly",
+          "Models like Claude Fable 5.2 can code interactive Three.js physics when you specify the stack, damping, mask sync, and reduced-motion fallback.",
+          "Now your motion demos stay smooth on mobile instead of dropping frames."
+        ]
+      },
+      "tryPrompt": {
+        "en": "Build an interactive pendulum hero in Next.js, Tailwind CSS, and Three.js. Pivot at top center, max angle 35 deg, damping 0.985, pointer drag-and-throw velocity. Sync a CSS clip-path wipe on the headline to the cord angle. Pause the loop off-screen and disable swing when prefers-reduced-motion is active.",
+        "de": "Bau einen interaktiven Pendel-Hero in Next.js, Tailwind CSS und Three.js. Aufhängung oben mittig, Maximalwinkel 35 Grad, Dämpfung 0,985, Ziehen-und-Werfen per Pointer. Kopple einen CSS-Clip-Path der Überschrift exakt an den Schnurwinkel. Pausiere außerhalb des Viewports und respektiere prefers-reduced-motion."
+      },
+      "quiz": {
+        "questionEn": "Why should every interactive 3D hero prompt include prefers-reduced-motion and off-screen pausing?",
+        "questionDe": "Warum sollte jeder interaktive 3D-Hero-Prompt prefers-reduced-motion und Pausieren außerhalb des Viewports enthalten?",
+        "optionsEn": [
+          "To protect accessibility, mobile battery life, and smooth scrolling",
+          "Because Three.js refuses to compile without it",
+          "To make the 3D object spin twice as fast"
+        ],
+        "optionsDe": [
+          "Für Barrierefreiheit, Akku-Schonung auf dem Handy und flüssiges Scrollen",
+          "Weil Three.js sonst gar nicht kompiliert",
+          "Damit sich das 3D-Objekt doppelt so schnell dreht"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "pulseId": "pulse-2027-01-02-punk-aesthetics-image-prompts",
+      "card": {
+        "id": "tools-workflows-viral-05-punk-genres",
+        "type": "application",
+        "topicId": "modelle-image",
+        "clusterId": "modelle-praxis",
+        "depthLevel": 0,
+        "title": "Stil-Genres im Bild-Prompt",
+        "idea": "Statt vager Wörter wie 'futuristisch' steuern klare Subgenres wie Solarpunk, Dieselpunk oder Silkpunk Licht, Epoche und Material präzise.",
+        "useSentence": "Damit erzeugst du sofort unverwechselbare Bildwelten statt KI-Standard-Neon.",
+        "tags": [
+          "image-ai",
+          "prompting",
+          "aesthetics",
+          "solarpunk",
+          "style"
+        ],
+        "roleTags": [
+          "design",
+          "create"
+        ],
+        "isProDepth": false,
+        "publishedAt": "2027-01-02",
+        "en": [
+          "Use visual genres in image prompts",
+          "Instead of vague words like 'futuristic', precise subgenres like solarpunk, dieselpunk, or silkpunk lock in era, materials, and lighting.",
+          "Now you can generate distinct visual worlds instead of generic neon AI slop."
+        ]
+      },
+      "tryPrompt": {
+        "en": "Architectural photograph of a neighborhood library, solarpunk aesthetic, warm morning sunlight, pale limestone and timber with integrated rooftop gardens, 35mm lens, uncluttered composition, calm editorial tone.",
+        "de": "Architekturfoto einer Stadtteil-Bibliothek, Solarpunk-Ästhetik, warmes Morgenlicht, heller Kalkstein und Holz mit Dachbegrünung, 35-mm-Objektiv, ruhiger Bildaufbau, redaktioneller Ton."
+      },
+      "quiz": {
+        "questionEn": "Why does 'solarpunk aesthetic, limestone and warm morning light' outperform 'cool futuristic building'?",
+        "questionDe": "Warum funktioniert 'Solarpunk-Ästhetik, Kalkstein und warmes Morgenlicht' besser als 'cooles futuristisches Gebäude'?",
+        "optionsEn": [
+          "It encodes concrete materials, lighting, and architectural references instead of averaging clichés",
+          "Image models cannot read the word futuristic",
+          "Longer prompts always produce sharper resolution"
+        ],
+        "optionsDe": [
+          "Es legt konkrete Materialien, Licht und Architektur fest statt Standard-Klischees zu mischen",
+          "Bildmodelle kennen das Wort futuristisch nicht",
+          "Längere Prompts erzeugen automatisch höhere Auflösung"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "pulseId": "pulse-2027-01-02-one-feature-micro-apps-ai",
+      "card": {
+        "id": "ki-coding-viral-06-micro-apps",
+        "type": "application",
+        "topicId": "ki-coding-plan",
+        "clusterId": "ki-coding",
+        "depthLevel": 0,
+        "title": "1-Feature-Apps mit KI",
+        "idea": "Eine App mit genau einer Eingabe, einer Formel und einem Screen baut dein KI-Agent sauber in einem Durchgang. Login und Cloud erst nach dem ersten Test.",
+        "useSentence": "Damit bringst du eigene App-Ideen an einem Abend aufs Handy statt sie abzubrechen.",
+        "tags": [
+          "vibecoding",
+          "scoping",
+          "micro-app",
+          "planning"
+        ],
+        "roleTags": [
+          "develop",
+          "product"
+        ],
+        "isProDepth": false,
+        "publishedAt": "2027-01-02",
+        "en": [
+          "Scope 1-feature AI micro-apps",
+          "An app with one input, one formula, and one screen lets your AI coding agent ship cleanly in one pass. Save login and cloud sync for v2.",
+          "Now you can ship a working utility to your phone in one evening instead of stalling."
+        ]
+      },
+      "tryPrompt": {
+        "en": "Build a single-screen Price-to-Hours web app in React. User enters net hourly wage (saved in localStorage) and item price. Show exact working hours needed in large editorial type plus a 1-sentence reflection. Zero login, zero backend, zero extra tabs.",
+        "de": "Bau eine Ein-Screen-Web-App 'Preis in Arbeitsstunden' in React. Nutzer gibt Netto-Stundenlohn (lokal in localStorage gespeichert) und Produktpreis ein. Zeige die nötigen Arbeitsstunden groß und klar plus einen kurzen Einordnungs-Satz. Kein Login, kein Backend, keine Zusatz-Tabs."
+      },
+      "quiz": {
+        "questionEn": "What is the best scope for v1 of an AI-built micro-app?",
+        "questionDe": "Welcher Umfang eignet sich am besten für Version 1 einer mit KI gebauten Mikro-App?",
+        "optionsEn": [
+          "One input, one core calculation or workflow, local storage, and zero login",
+          "Accounts, payments, social feed, and dark mode before testing the core feature",
+          "Five separate tabs so the app looks bigger"
+        ],
+        "optionsDe": [
+          "Eine Eingabe, eine Kernlogik, lokaler Speicher und kein Login",
+          "Konten, Zahlungen, Social-Feed und Dark Mode vor dem ersten Kerntest",
+          "Fünf getrennte Tabs, damit die App größer wirkt"
+        ],
+        "correctIndex": 0
+      }
+    }
+  ]
+}

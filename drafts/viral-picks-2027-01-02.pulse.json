@@ -1,0 +1,218 @@
+[
+  {
+    "id": "pulse-2027-01-02-color-rule-ai-ui",
+    "date": "2027-01-02T14:00:00.000Z",
+    "tag": "Tools",
+    "priority": "normal",
+    "readTimeMinutes": 4,
+    "listenTimeMinutes": 5,
+    "hook": "Giving an AI coding tool a strict 60-30-10 color split stops generic purple gradients and produces clean editorial interfaces.",
+    "headline": "Fix AI UI with three colors",
+    "shortTitle": "3-color rule for AI UI",
+    "summaryPoints": [
+      "Most AI-generated interfaces look interchangeable because prompts ask for a modern look instead of naming surface, secondary, and accent roles.",
+      "The 60-30-10 rule allocates 60 percent of the screen to one calm neutral, 30 percent to a supporting neutral, and 10 percent to a single high-contrast accent.",
+      "Adding a third bright color only works when text contrast stays above WCAG AA (4.5:1) and the accent stays restricted to buttons, signals, or one focal word."
+    ],
+    "takeaway": "Paste exact hex codes with 60-30-10 percentages into your next UI prompt, and explicitly forbid background gradients and extra accent hues.",
+    "deepDiveMarkdown": "## Why AI screens default to generic palettes\n\nWhen you ask an AI coding assistant to design a landing page or dashboard without color constraints, it averages thousands of SaaS templates. The result is usually a dark background covered in glowing gradients and four competing accent colors. Every element shouts for attention, so nothing reads as important.\n\n## How the 60-30-10 split creates hierarchy\n\nInterface designers avoid visual noise by assigning every color a strict surface budget. Sixty percent of the viewport stays on one dominant neutral such as deep charcoal (#141311) or warm paper (#F6F1E8). Thirty percent uses a quiet supporting surface for cards, dividers, or secondary text. Only ten percent carries a deliberate accent color, reserved for the primary action, an active state, or a single focal marker.\n\n## The catch with viral three-color demos\n\nShort design reels often show two muted colors followed by a sudden neon third color and claim the third color makes any layout unforgettable. In production interfaces, a bright accent only helps when the base surfaces carry high readability and the accent meets WCAG AA contrast (at least 4.5:1 for normal text). Without restraint, acid green or hot coral turns buttons unreadable on mobile screens.\n\n## Try this prompt on your next screen\n\nBefore generating a layout, add four lines to your prompt: 'Use a strict 60-30-10 palette. 60 percent warm paper (#F6F1E8) or deep charcoal (#141311) background. 30 percent neutral surface and hairlines. 10 percent accent (#3C9EC4) only for the primary CTA and active indicators. Zero decorative gradients, zero glow shadows, WCAG AA text contrast everywhere.' Compare the result side by side with an unconstrained prompt.",
+    "source": {
+      "name": "Mockitt UI Design Guide",
+      "url": "https://mockitt.com/ui-ux-design/60-30-10-color-rule.html"
+    },
+    "i18n": {
+      "de": {
+        "headline": "KI-UI mit 3 Farben retten",
+        "shortTitle": "3-Farben-Regel für KI-UI",
+        "hook": "Eine feste 60-30-10-Farbaufteilung im Prompt stoppt generische KI-Verläufe und sorgt sofort für ruhige Oberflächen.",
+        "summaryPoints": [
+          "Viele KI-Oberflächen wirken austauschbar, weil Prompts nach einem modernen Look fragen statt klare Rollen für Fläche, Struktur und Akzent zu nennen.",
+          "Die 60-30-10-Regel gibt 60 Prozent einer ruhigen Grundfläche, 30 Prozent einer stützenden Zweitfarbe und 10 Prozent einem einzigen klaren Akzent.",
+          "Eine dritte Signalfarbe funktioniert nur mit sauberem WCAG-AA-Kontrast (mindestens 4,5:1) und strenger Begrenzung auf Buttons oder ein Fokus-Element."
+        ],
+        "takeaway": "Gib im nächsten UI-Prompt feste Hex-Werte mit 60-30-10-Anteilen vor und verbiete dekorative Verläufe sowie zusätzliche Akzentfarben.",
+        "deepDiveMarkdown": "## Warum KI-Screens oft gleich aussehen\n\nWenn du ein KI-Coding-Tool ohne Farbvorgabe eine Landingpage oder App bauen lässt, mischt es tausende Standard-Vorlagen. Heraus kommen meist dunkle Flächen mit bunten Verläufen und mehreren konkurrierenden Signalfarben. Wenn alles leuchtet, fällt nichts mehr auf.\n\n## Wie die 60-30-10-Aufteilung Ruhe schafft\n\nErfahrene Designer vergeben jeder Farbe ein festes Flächenbudget. Sechzig Prozent gehören einer ruhigen Grundfläche wie Tiefschwarz (#141311) oder Warm-Papier (#F6F1E8). Dreißig Prozent tragen Karten, feine Linien und Nebentexte. Nur zehn Prozent bleiben für genau eine Akzentfarbe, etwa für den wichtigsten Button oder einen aktiven Zustand.\n\n## Der Haken an viralen Drei-Farben-Reels\n\nKurze Design-Videos zeigen zwei ruhige Farben plus einen knalligen dritten Ton und versprechen sofortigen Wiedererkennungswert. In echten Produkten funktioniert ein starker Akzent aber nur, wenn der Kontrast mindestens WCAG AA (4,5:1 bei Fließtext) erreicht und der Akzent selten bleibt. Auf kleinen Smartphone-Displays macht zu viel Neon den Text schnell unlesbar.\n\n## Prompt zum direkten Ausprobieren\n\nSchreib in deinen nächsten UI-Prompt vier feste Zeilen: 'Nutze strikt 60-30-10. 60 Prozent Grundfläche (#F6F1E8 oder #141311). 30 Prozent neutrale Karten und 1-px-Linien. 10 Prozent Akzent (#3C9EC4) nur für den Haupt-Button und aktive Marker. Keine dekorativen Verläufe, keine Glow-Schatten, überall WCAG-AA-Kontrast.' Vergleiche das Ergebnis direkt mit einem offenen Prompt."
+      }
+    }
+  },
+  {
+    "id": "pulse-2027-01-02-vibe-coding-ui-libraries",
+    "date": "2027-01-02T13:30:00.000Z",
+    "tag": "Tools",
+    "priority": "normal",
+    "readTimeMinutes": 4,
+    "listenTimeMinutes": 5,
+    "hook": "Naming proven open UI and motion libraries inside your coding prompt replaces fragile hand-rolled AI components.",
+    "headline": "5 libraries for AI builders",
+    "shortTitle": "5 UI libraries for AI",
+    "summaryPoints": [
+      "AI coding tools generate cleaner interfaces when you point them to established component and animation libraries instead of letting them invent CSS from scratch.",
+      "React Bits, KokonutUI, Apache ECharts, and Anime.js cover interactive React blocks, Tailwind UI cards, data charts, and lightweight JavaScript motion.",
+      "Viral tool lists often mix mature Apache or MIT projects with brand-new repositories like Watermelon UI, so always check license and maintenance before shipping."
+    ],
+    "takeaway": "Pick one library per job (UI blocks, charts, or motion), name it explicitly in your prompt, and inspect its GitHub activity before adding it to production.",
+    "deepDiveMarkdown": "## Why naming a library beats vague styling prompts\n\nWhen you ask an AI coding assistant to build a 3D gallery, a complex financial chart, or a timeline animation from zero, it writes brittle custom code that breaks on resize. Naming a specific library narrows the solution space to patterns the model has seen thousands of times.\n\n## Five libraries worth knowing and what each does\n\nReact Bits (reactbits.dev) supplies animated React components such as tilting cards and visual effects, with an open core and a paid Pro tier. KokonutUI (kokonutui.com, often misspelled as Coconut UI in auto-captions) provides over 200 React and Tailwind components built to paste into AI coding workflows. Apache ECharts (echarts.apache.org) is an Apache 2.0 charting engine covering almost any 2D or 3D data visualization. Anime.js (animejs.com) handles lightweight timeline and SVG animations in JavaScript. Watermelon UI (ui.watermelon.sh) offers landing page layouts, though its public GitHub repo is still very early.\n\n## The catch with viral vibe-coding tool lists\n\nShort reels rarely separate battle-tested open-source infrastructure like Apache ECharts from tiny new repos with zero community track record, and captions often garble library names or license tiers. Mixing three animation engines in one project also bloats bundle size and hurts mobile frame rates.\n\n## How to prompt with one library cleanly\n\nChoose at most one UI component kit and one motion or chart library per project. Tell your coding assistant: 'Use Apache ECharts for the revenue chart with responsive container sizing and no extra charting packages. Keep styling aligned to our existing Tailwind tokens.' Check the repository license and last commit date before merging.",
+    "source": {
+      "name": "Apache ECharts",
+      "url": "https://echarts.apache.org/examples/"
+    },
+    "i18n": {
+      "de": {
+        "headline": "5 Libraries für KI-Builder",
+        "shortTitle": "5 UI-Libraries für KI",
+        "hook": "Wer im Coding-Prompt konkrete UI- und Motion-Bibliotheken nennt, bekommt stabile Komponenten statt brüchigem Standard-CSS.",
+        "summaryPoints": [
+          "KI-Coding-Tools liefern deutlich sauberere Oberflächen, wenn du bestehende Komponenten- und Animations-Libraries vorgibst statt alles neu schreiben zu lassen.",
+          "React Bits, KokonutUI, Apache ECharts und Anime.js decken animierte React-Bausteine, Tailwind-Karten, Diagramme und schlanke JavaScript-Bewegungen ab.",
+          "Virale Listen mischen oft reife Open-Source-Projekte mit ganz jungen Repos wie Watermelon UI, daher immer Lizenz und Aktivität prüfen."
+        ],
+        "takeaway": "Wähle pro Aufgabe genau eine Library (UI, Charts oder Motion), nenne sie direkt im Prompt und prüfe vor dem Livegang Lizenz und Pflegezustand.",
+        "deepDiveMarkdown": "## Warum feste Libraries offene Prompts schlagen\n\nWenn ein KI-Assistent eine 3D-Galerie, ein komplexes Diagramm oder eine Timeline-Animation komplett selbst schreiben soll, entsteht oft anfälliger Code, der auf Mobilgeräten ruckelt. Eine konkret benannte Library lenkt das Modell auf bewährte Muster mit klarer Dokumentation.\n\n## Fünf Libraries und wofür sie sich eignen\n\nReact Bits (reactbits.dev) liefert animierte React-Komponenten wie kippende Karten, mit offenem Kern und einer Pro-Stufe. KokonutUI (kokonutui.com, in automatischen Untertiteln oft falsch als Coconut UI geschrieben) bietet über 200 React- und Tailwind-Bausteine für KI-Workflows. Apache ECharts (echarts.apache.org) ist eine ausgereifte Open-Source-Charting-Engine unter Apache-2.0-Lizenz. Anime.js (animejs.com) steuert kompakte JavaScript- und SVG-Animationen. Watermelon UI (ui.watermelon.sh) stellt Landingpage-Layouts bereit, steht auf GitHub aber noch ganz am Anfang.\n\n## Der Haken an viralen Tool-Listen\n\nKurze Reels trennen selten zwischen jahrzehntelang gepflegten Projekten wie Apache ECharts und winzigen neuen Repos ohne Community. Wer alle fünf Pakete gleichzeitig installiert, bläht außerdem das Bundle auf und verliert Flüssigkeit auf dem Smartphone.\n\n## So setzt du eine Library sauber im Prompt ein\n\nLege pro Projekt höchstens ein UI-Kit und eine Chart- oder Motion-Library fest. Formuliere klar: 'Nutze Apache ECharts für das Umsatz-Diagramm mit responsiver Breite und ohne weitere Chart-Pakete. Übernimm unsere bestehenden Tailwind-Farbwerte.' Prüfe vor dem Merge kurz Lizenz und letztes Update im Repo."
+      }
+    }
+  },
+  {
+    "id": "pulse-2027-01-02-second-click-ai-ux",
+    "date": "2027-01-02T13:00:00.000Z",
+    "tag": "Framework",
+    "priority": "normal",
+    "readTimeMinutes": 4,
+    "listenTimeMinutes": 5,
+    "hook": "A polished first screen gets a screenshot, but real products keep users through clarity, flow, and recovery on the second click.",
+    "headline": "Design past click one",
+    "shortTitle": "Beyond the first screen",
+    "summaryPoints": [
+      "AI design tools excel at generating impressive hero screens, yet users drop off when the second click hits dead buttons, missing states, or unclear feedback.",
+      "Usability fundamentals prioritize system status, predictable flow, error recovery, and clear hierarchy over decorative visuals.",
+      "Prompting AI for a full three-step user journey plus loading, empty, and error states turns a demo mockup into a usable product."
+    ],
+    "takeaway": "For every new screen you prompt with AI, specify the exact second click plus three non-ideal states: empty, loading, and error.",
+    "deepDiveMarkdown": "## Why pretty AI mockups lose users on click two\n\nModern AI tools can render a crisp hero section in seconds. That first impression looks great in a social clip, yet real users judge a product the moment they tap a button. If the next screen lacks clear feedback, hides the back path, or freezes without a loading state, trust disappears immediately.\n\n## Four pillars that happen after the first screen\n\nEstablished usability heuristics highlight what actually retains people: clarity of what a button will do before you tap it, smooth flow from one step to the next, visible system status so users know their action worked, and forgiving recovery when something goes wrong. None of these show up in a static screenshot, yet they decide whether someone returns tomorrow.\n\n## The catch with single-screen prompting\n\nWhen you ask an AI assistant to build one screen at a time, it optimizes for the happy path with fake placeholder data. Empty lists, slow network responses, long real-world text, and validation errors get skipped unless you demand them up front.\n\n## Prompt a flow instead of a poster\n\nReplace 'design a settings screen' with a flow prompt: 'Design the 3-step flow from tapping Save to seeing confirmation. Include four states for each view: default, loading, empty, and network error with a one-tap retry. Keep labels plain and under four words.' Test the second click yourself on a phone screen before calling it done.",
+    "source": {
+      "name": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "i18n": {
+      "de": {
+        "headline": "Design nach Klick eins",
+        "shortTitle": "Nach dem ersten Klick",
+        "hook": "Ein schöner Startscreen sorgt für Screenshots, doch echte Produkte halten Nutzer erst durch Klarheit und Flow beim zweiten Klick.",
+        "summaryPoints": [
+          "KI-Tools erzeugen heute beeindruckende Startscreens, verlieren Nutzer aber oft sofort, wenn beim zweiten Klick Feedback oder klare Pfade fehlen.",
+          "Bewährte Usability-Prinzipien stellen sichtbaren Systemstatus, klaren Ablauf und saubere Fehlerbehandlung über reine Dekoration.",
+          "Wer im Prompt direkt einen Drei-Schritt-Flow samt Lade-, Leer- und Fehlerzustand beschreibt, baut echte Produkte statt leerer Demos."
+        ],
+        "takeaway": "Definiere bei jedem KI-Screen-Prompt den genauen zweiten Klick plus drei Pflichtzustände: leer, ladend und Fehler mit Neustart.",
+        "deepDiveMarkdown": "## Warum hübsche KI-Screens beim zweiten Klick scheitern\n\nModerne KI-Tools bauen in Sekunden einen glatten Hero-Screen. Im Social-Clip sieht das stark aus, doch echte Nutzer bewerten eine App erst beim ersten Antippen. Wenn danach unklar bleibt, was passiert ist, oder der Rückweg fehlt, springen sie sofort ab.\n\n## Vier Dinge, die nach dem Startscreen zählen\n\nKlassische Usability-Regeln zeigen, woran Bindung wirklich hängt: klare Beschriftungen vor dem Klick, ein logischer Fluss zum nächsten Schritt, sichtbares Feedback nach jeder Aktion und eine ruhige Lösung bei Fehlern. Auf einem statischen Screenshot sieht man nichts davon, aber genau das entscheidet über Wiederkehr.\n\n## Der Haken am Einzel-Screen-Prompt\n\nWer eine KI nur nach einem einzelnen Screen fragt, bekommt fast immer den idealen Zustand mit kurzen Mustertexten. Leere Listen, langsame Verbindungen, lange deutsche Wörter und Eingabefehler fallen unter den Tisch, solange sie nicht ausdrücklich verlangt werden.\n\n## Flows statt Poster prompten\n\nErsetze 'bau einen Einstellungs-Screen' durch einen Flow-Prompt: 'Entwirf den Drei-Schritt-Ablauf vom Tippen auf Speichern bis zur Bestätigung. Liefere vier Zustände: Standard, Laden, Leerzustand und Verbindungsfehler mit Ein-Tipp-Wiederholung. Halte alle Beschriftungen kurz und klar.' Prüfe den zweiten Klick direkt auf dem Smartphone."
+      }
+    }
+  },
+  {
+    "id": "pulse-2027-01-02-claude-fable-motion-prompts",
+    "date": "2027-01-02T12:30:00.000Z",
+    "tag": "Model Release",
+    "priority": "normal",
+    "readTimeMinutes": 4,
+    "listenTimeMinutes": 5,
+    "hook": "Claude Fable 5.2 can code interactive 3D hero physics, but reliable motion still depends on specifying the stack and constraints.",
+    "headline": "Prompt 3D physics with AI",
+    "shortTitle": "3D motion prompts in AI",
+    "summaryPoints": [
+      "Anthropic launched Claude Fable 5.2 and Mythos 5.2 in November 2026 with major upgrades in complex coding, reasoning, and vision tasks.",
+      "Viral clips show Fable 5.2 building a swinging 3D logo pendulum that wipes between headlines using Next.js, Tailwind CSS, and Three.js.",
+      "One-line prompts rarely yield smooth 60 fps physics; naming the exact animation mechanic, damping behavior, and mobile fallback is what makes it work."
+    ],
+    "takeaway": "When prompting interactive motion, split your spec into stack, physics variables (angle, damping, trigger), and a reduced-motion fallback for mobile.",
+    "deepDiveMarkdown": "## What Claude Fable 5.2 actually unlocked\n\nIn November 2026, Anthropic released Claude Fable 5.2 alongside Mythos 5.2 for demanding software engineering, reasoning, and visual tasks. Builders quickly began demonstrating interactive web heroes that previously took a dedicated creative developer days to prototype, such as a 3D tile swinging on a cord and wiping one headline into the next.\n\n## How a swinging-wipe hero works under the hood\n\nThe popular Pendulum hero pattern combines a standard React or Next.js layout with a Three.js 3D object and a synchronized mask wipe. As the cord crosses the center axis, a clip-path updates at the same angle so the old headline disappears behind the cord while the new line reveals on the other side. Dragging and throwing the tile feeds velocity into a damped pendulum equation.\n\n## The catch behind one-prompt viral demos\n\nSocial clips often make it look like a single vague sentence generated a production-ready Three.js hero on the first try. In practice, leaving physics parameters open produces jittery frames, broken touch scrolling on phones, or heavy WebGL canvases that drain battery. Good prompts pin down the framework, frame-rate budget, and mobile touch behavior.\n\n## A four-part prompt spec for interactive UI\n\nStructure your motion prompt in four blocks: first, the exact stack (for example Next.js, Tailwind CSS, Three.js or plain Canvas); second, the physical rule (pivot point, max swing angle, damping factor); third, the visual sync (clip-path tracks cord angle every frame); fourth, accessibility and mobile rules (respect prefers-reduced-motion and pause physics off-screen).",
+    "source": {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    "i18n": {
+      "de": {
+        "headline": "3D-Physik mit KI prompten",
+        "shortTitle": "3D-Motion-Prompts mit KI",
+        "hook": "Claude Fable 5.2 programmiert interaktive 3D-Hero-Physik, doch saubere Bewegung entsteht erst durch klare Stack- und Physik-Vorgaben.",
+        "summaryPoints": [
+          "Anthropic hat Claude Fable 5.2 und Mythos 5.2 im November 2026 mit deutlichen Sprüngen bei komplexem Code, Reasoning und Vision veröffentlicht.",
+          "Virale Demos zeigen damit gebaute Pendel-Heros in Next.js, Tailwind CSS und Three.js, bei denen ein schwingendes 3D-Logo Überschriften wegwischt.",
+          "Ein Einzeiler liefert selten flüssige 60 fps: Erst klare Angaben zu Stack, Dämpfung, Masken-Sync und Mobil-Fallback machen die Demo produktionsreif."
+        ],
+        "takeaway": "Teile Motion-Prompts immer in vier Blöcke: Stack, Physik-Parameter (Winkel, Dämpfung, Trigger), Masken-Sync und Reduced-Motion-Fallback.",
+        "deepDiveMarkdown": "## Was Claude Fable 5.2 wirklich ermöglicht\n\nIm November 2026 stellte Anthropic Claude Fable 5.2 zusammen mit Mythos 5.2 für anspruchsvolles Coding, Reasoning und Vision vor. Kurz darauf gingen interaktive Web-Heros viral, für die sonst Tage an Spezialentwicklung nötig waren, etwa ein 3D-Logo an einer Schnur, das beim Schwingen eine Überschrift in die nächste verwandelt.\n\n## Wie der Pendel-Wisch-Effekt technisch funktioniert\n\nDas bekannte Pendulum-Muster kombiniert ein normales Next.js- oder React-Layout mit einem Three.js-Objekt und einer gekoppelten Maske. Wandert die Schnur über die Mitte, folgt ein CSS-Clip-Path exakt dem Winkel der Schnur: Auf der einen Seite verschwindet die alte Zeile, auf der anderen erscheint die neue. Werftempo beim Ziehen speist eine gedämpfte Pendelgleichung.\n\n## Der Haken hinter Ein-Prompt-Demos\n\nIm kurzen Video wirkt es oft, als reiche ein lockerer Satz für eine fertige Three.js-Szene. Ohne feste Grenzen entstehen aber ruckelnde Frames, blockiertes Scrollen auf Smartphones oder hungrige WebGL-Flächen. Erst klare Vorgaben zu Framework, Bildrate und Touch-Verhalten machen die Bewegung alltagstauglich.\n\n## Vier-Block-Prompt für interaktive UI\n\nGliedere deinen Motion-Prompt in vier Teile: erstens der feste Stack (etwa Next.js, Tailwind CSS, Three.js oder Canvas), zweitens die Physik (Aufhängung, maximaler Winkel, Dämpfung), drittens die Kopplung (Clip-Path folgt dem Schnurwinkel pro Frame) und viertens Barrierefreiheit samt Mobilregel (prefers-reduced-motion respektieren und außerhalb des Viewports pausieren)."
+      }
+    }
+  },
+  {
+    "id": "pulse-2027-01-02-punk-aesthetics-image-prompts",
+    "date": "2027-01-02T12:00:00.000Z",
+    "tag": "Tools",
+    "priority": "normal",
+    "readTimeMinutes": 4,
+    "listenTimeMinutes": 5,
+    "hook": "Naming a specific visual subgenre like solarpunk or dieselpunk gives image models sharper lighting and materials than generic adjectives.",
+    "headline": "Image prompts via genres",
+    "shortTitle": "Genres in image prompts",
+    "summaryPoints": [
+      "Vague prompts like futuristic city push AI image models toward the same glossy blue-and-orange cliché every time.",
+      "Speculative design subgenres such as cyberpunk, steampunk, dieselpunk, atompunk, biopunk, solarpunk, silkpunk, clockpunk, and teslapunk encode distinct eras, materials, and lighting.",
+      "Combining one precise aesthetic term with a concrete subject, camera lens, and color restraint creates consistent brand visuals without prompt bloat."
+    ],
+    "takeaway": "Swap generic words like futuristic or cool for one exact visual genre plus two material cues and one lighting direction.",
+    "deepDiveMarkdown": "## Why generic style words flatten AI images\n\nWords like futuristic, cinematic, or aesthetic carry almost no visual boundary for an image model. When a prompt leaves architecture, materials, and color temperature undefined, the model falls back to its statistical average: neon rain, plastic reflections, and overly symmetrical faces.\n\n## How the punk taxonomy acts as visual shorthand\n\nDesign and speculative-fiction subgenres compress decades of art direction into a single token. Cyberpunk signals rain-slicked neon and dense urban signage; steampunk points to brass, steam, and Victorian craft; dieselpunk shifts to 1940s steel and industrial grit; atompunk invokes mid-century retro-futurism; solarpunk pairs sunlit glass architecture with lush greenery; silkpunk draws on East Asian classical engineering and organic materials like bamboo and silk.\n\n## The catch when stacking too many style tags\n\nListing three genres at once confuses the model and produces visual mud. Similarly, relying on a genre word alone still lets the model pick chaotic colors or cluttered backgrounds unless you set a clean composition and lighting rule.\n\n## A three-part formula to test right now\n\nPick one subject and test two genres back to back using the same frame: 'Architectural photograph of a neighborhood train station, solarpunk aesthetic, warm morning sunlight, pale limestone and timber with integrated greenery, 35mm lens, clean uncluttered composition.' Then swap only the genre and material line to 'dieselpunk aesthetic, riveted steel and foggy tungsten streetlamps' to see how much heavy lifting one exact genre word does.",
+    "source": {
+      "name": "The Atlas Agenda",
+      "url": "https://the-atlas-agenda.debik.com/steampunk-cyberpunk-solarpunk-why-new-punk-genres-keep-emerging/"
+    },
+    "i18n": {
+      "de": {
+        "headline": "Bild-Prompts mit Genres",
+        "shortTitle": "Genres im Bild-Prompt",
+        "hook": "Ein genaues Stil-Genre wie Solarpunk oder Dieselpunk steuert Licht und Material in Bild-KIs viel präziser als vage Adjektive.",
+        "summaryPoints": [
+          "Offene Begriffe wie futuristische Stadt drücken Bildmodelle fast immer in dasselbe glänzende Blau-Orange-Klischee.",
+          "Etablierte Subgenres wie Cyberpunk, Steampunk, Dieselpunk, Atompunk, Biopunk, Solarpunk, Silkpunk, Clockpunk und Teslapunk bündeln klare Epochen, Materialien und Lichtstimmungen.",
+          "Ein einziges präzises Genre zusammen mit Motiv, Objektiv und ruhiger Farbwahl liefert konsistente Bilder ohne überladene Prompt-Ketten."
+        ],
+        "takeaway": "Ersetze vage Wörter wie futuristisch oder modern durch genau ein visuelles Genre, zwei Materialhinweise und eine klare Lichtrichtung.",
+        "deepDiveMarkdown": "## Warum vage Stilwörter KI-Bilder austauschbar machen\n\nWörter wie futuristisch, cineastisch oder ästhetisch geben einem Bildmodell kaum Grenzen vor. Bleiben Architektur, Material und Licht offen, greift das Modell auf seinen Durchschnitt zurück: nasser Neon-Asphalt, Plastikglanz und überzeichnete Kontraste.\n\n## Wie die Punk-Genres als visuelle Abkürzung wirken\n\nSubgenres aus Design und Science-Fiction verdichten eine ganze Welt in ein Wort. Cyberpunk steht für enge Neon-Städte, Steampunk für Messing und viktorianische Mechanik, Dieselpunk für Stahl der 1940er Jahre, Atompunk für Retro-Futurismus der Jahrhundertmitte, Solarpunk für sonnige Architektur mit viel Grün und Silkpunk für ostasiatisch geprägte Werkstoffe wie Bambus und Seide.\n\n## Der Haken bei gestapelten Stil-Wörtern\n\nWer drei Genres gleichzeitig in einen Prompt wirft, bekommt einen unruhigen Mischmasch. Auch ein einzelnes Genre allein reicht nicht, wenn Bildaufbau und Farbdisziplin fehlen.\n\n## Eine Drei-Teil-Formel zum direkten Vergleich\n\nTeste dasselbe Motiv mit zwei Genres direkt nacheinander: 'Architekturfoto eines Stadtbahnhofs, Solarpunk-Ästhetik, warmes Morgenlicht, heller Kalkstein und Holz mit integriertem Grün, 35-mm-Objektiv, ruhiger Bildaufbau.' Tausche dann nur die Genre- und Materialzeile gegen 'Dieselpunk-Ästhetik, genieteter Stahl, nebliges Kunstlicht' und vergleiche beide Bilder."
+      }
+    }
+  },
+  {
+    "id": "pulse-2027-01-02-one-feature-micro-apps-ai",
+    "date": "2027-01-02T11:30:00.000Z",
+    "tag": "Framework",
+    "priority": "normal",
+    "readTimeMinutes": 4,
+    "listenTimeMinutes": 5,
+    "hook": "Scoping an AI-built app down to one single calculation or habit makes it shippable in an evening instead of stalling in bugs.",
+    "headline": "One-feature AI micro-apps",
+    "shortTitle": "Scope 1-feature AI apps",
+    "summaryPoints": [
+      "Viral build-in-public series succeed with tiny, immediately relatable utilities, such as an impulse-buying app that converts any price tag into hours of work.",
+      "AI coding agents stay far more reliable when a project has one core input, one formula or workflow, and one clear output screen.",
+      "Asking for accounts, cloud sync, and five tabs in version one causes context drift and half-working code."
+    ],
+    "takeaway": "Write a 5-line scope card (1 input, 1 core logic, 1 output, local storage only, 0 login) before opening your AI coding tool.",
+    "deepDiveMarkdown": "## Why tiny single-purpose apps actually get finished\n\nWhen builders document an app from scratch in public, the hits are rarely sprawling platforms. One popular example solves a single everyday friction: enter your hourly wage and a product price, and the screen shows how many hours of your life that purchase costs. Anyone understands the value in three seconds.\n\n## Why AI coding agents love narrow scope\n\nLarge language models perform best when the entire logic fits cleanly inside one mental model. A one-feature micro-app needs only one state object, one calculation, and one primary screen. Without login flows, payment webhooks, and multi-tab navigation competing for attention, the model writes cleaner components and fixes edge cases in one pass.\n\n## The catch when expanding version one too early\n\nThe moment a builder adds user profiles, cloud databases, and social sharing to an initial prototype, small edits start breaking unrelated screens. Most unfinished vibe-coded apps stall not because the AI cannot code, but because the scope tripled before the core loop was tested on a real phone.\n\n## Use a five-line scope card before prompting\n\nStart your next build with five strict lines: '1. User enters one number or photo. 2. App runs one deterministic rule (price divided by net hourly rate). 3. Screen displays one unmistakable answer. 4. Save history locally on device only. 5. No login, no backend, no settings tab in v1.' Ship that core loop first, use it for three days, and only then decide what belongs in v2.",
+    "source": {
+      "name": "Anthropic Prompt Engineering Guide",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
+    },
+    "i18n": {
+      "de": {
+        "headline": "1-Feature-Apps mit KI",
+        "shortTitle": "1-Feature-Apps mit KI",
+        "hook": "Wer eine KI-App auf genau eine Rechnung oder Gewohnheit zuspitzt, baut sie an einem Abend fertig statt im Bug-Chaos steckenzubleiben.",
+        "summaryPoints": [
+          "Erfolgreiche Build-in-Public-Serien zeigen winzige Alltags-Tools, etwa eine App gegen Impulskäufe, die jeden Preis sofort in Arbeitsstunden umrechnet.",
+          "KI-Coding-Agenten arbeiten deutlich zuverlässiger, wenn ein Projekt genau eine Eingabe, eine Kernlogik und einen klaren Ergebnis-Screen hat.",
+          "Wer schon in Version 1 Login, Cloud-Sync und fünf Tabs verlangt, riskiert Kontextverlust und halbfertigen Code."
+        ],
+        "takeaway": "Schreib vor dem ersten Coding-Prompt eine 5-Zeilen-Scope-Karte (1 Eingabe, 1 Regel, 1 Ergebnis, lokal gespeichert, kein Login).",
+        "deepDiveMarkdown": "## Warum winzige Ein-Zweck-Apps wirklich fertig werden\n\nBei erfolgreichen App-Bau-Serien zünden selten riesige Plattformen. Ein starkes Beispiel löst genau ein Alltagsproblem: Netto-Stundenlohn und Kaufpreis eingeben, und die App zeigt, wie viele Arbeitsstunden dieser Kauf kostet. Jeder versteht den Nutzen in drei Sekunden.\n\n## Warum KI-Coding-Agenten engen Fokus brauchen\n\nSprachmodelle arbeiten am saubersten, wenn die komplette Logik überschaubar bleibt. Eine Ein-Feature-App braucht genau einen Zustand, eine klare Formel und einen Haupt-Screen. Ohne Login, Datenbank-Sync und fünf Navigations-Tabs entstehen weniger Folgefehler, und Korrekturen sitzen im ersten Anlauf.\n\n## Der Haken an zu frühen Extras in Version 1\n\nSobald Nutzerkonten, Cloud-Speicher und Zusatzseiten dazukommen, zerschießen kleine Änderungen schnell andere Bereiche. Viele KI-Prototypen scheitern nicht an den Fähigkeiten des Modells, sondern daran, dass sich der Umfang verdreifacht hat, bevor der Kern einmal echt getestet wurde.\n\n## Die Fünf-Zeilen-Scope-Karte für deinen Prompt\n\nStarte das nächste Projekt mit fünf festen Zeilen: '1. Nutzer gibt genau einen Wert ein. 2. App rechnet eine klare Regel (Preis durch Netto-Stundenlohn). 3. Screen zeigt genau eine deutliche Antwort. 4. Verlauf nur lokal auf dem Gerät speichern. 5. Kein Login, kein Backend, kein Einstellungs-Tab in v1.' Erst wenn dieser Kern drei Tage genutzt wird, folgt Version 2."
+      }
+    }
+  }
+]
